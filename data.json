@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30 15:37 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-11-30 16:00 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-11-30 15:37 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-11-30 16:00 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 93,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 108건(호재 38 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 109건(호재 36 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -42,12 +42,18 @@
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 10건 포착: AI·수주·환원, 강세 모멘텀, 실적 서프라이즈",
-          "핵심 기사: Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+          "미국 실시간 기사 12건 포착: AI·수주·환원, 강세 모멘텀, 실적 서프라이즈",
+          "핵심 기사: Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
           "미국 지수 반영: S&P500 +1.60% · 나스닥 +2.31% · 필라반도체 +4.69%"
         ],
         "score": 99,
         "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
+            "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
+            "date": "Mon, 30 Nov 2026"
+          },
           {
             "src": "Yahoo·US",
             "title": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
@@ -58,12 +64,6 @@
             "src": "Yahoo·US",
             "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
             "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-slides-amid-row-050742216.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
-            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-cathie-wood-sees-25-five-year-returns-ceo-jensen-huang-faces-congress-in-high-stakes-ai-week/cNR4TIsR9nv?.tsrc=rss",
             "date": "Mon, 30 Nov 2026"
           }
         ]
@@ -105,45 +105,6 @@
             "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings",
             "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
             "date": "Thu, 19 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "TSLA",
-        "name": "테슬라",
-        "sector": "전기차·로봇",
-        "px": 400.0,
-        "dayChg": 5.22,
-        "slPx": 376.0,
-        "tpPx": 448.0,
-        "posTags": [
-          "강세 모멘텀",
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 3건 포착: 강세 모멘텀, AI·수주·환원",
-          "핵심 기사: Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-          "미국 지수 반영: S&P500 +1.60% · 나스닥 +2.31% · 필라반도체 +4.69%"
-        ],
-        "score": 91,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-            "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "Samsung takes on Tesla over a 2-hour daily household problem",
-            "url": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
           }
         ]
       },
@@ -400,6 +361,38 @@
         ]
       },
       {
+        "code": "TSLA",
+        "name": "테슬라",
+        "sector": "전기차·로봇",
+        "px": 400.0,
+        "dayChg": 5.22,
+        "slPx": 376.0,
+        "tpPx": 448.0,
+        "posTags": [
+          "강세 모멘텀"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: 강세 모멘텀",
+          "핵심 기사: Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
+          "미국 지수 반영: S&P500 +1.60% · 나스닥 +2.31% · 필라반도체 +4.69%"
+        ],
+        "score": 66,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss",
+            "date": "Mon, 30 Nov 2026"
+          },
+          {
+            "src": "Yahoo·US",
+            "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+            "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
+            "date": "Mon, 30 Nov 2026"
+          }
+        ]
+      },
+      {
         "code": "IONQ",
         "name": "아이온큐",
         "sector": "양자컴퓨터",
@@ -493,12 +486,18 @@
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 10건 포착: AI·수주·환원, 강세 모멘텀, 실적 서프라이즈",
-          "핵심 기사: Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+          "미국 실시간 기사 12건 포착: AI·수주·환원, 강세 모멘텀, 실적 서프라이즈",
+          "핵심 기사: Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
           "미국 지수 반영: S&P500 +1.60% · 나스닥 +2.31% · 필라반도체 +4.69%"
         ],
         "score": 99,
         "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
+            "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
+            "date": "Mon, 30 Nov 2026"
+          },
           {
             "src": "Yahoo·US",
             "title": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
@@ -509,12 +508,6 @@
             "src": "Yahoo·US",
             "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
             "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-slides-amid-row-050742216.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
-            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-cathie-wood-sees-25-five-year-returns-ceo-jensen-huang-faces-congress-in-high-stakes-ai-week/cNR4TIsR9nv?.tsrc=rss",
             "date": "Mon, 30 Nov 2026"
           }
         ]
@@ -731,6 +724,18 @@
     "news": [
       {
         "src": "Yahoo·US",
+        "title": "Constellation Is No Longer Just a Nuclear Stock. Here's Where It Gets Its Power From.",
+        "url": "https://www.fool.com/investing/2026/11/30/constellation-is-no-longer-just-a-nuclear-stock-heres-where-it-gets-its-power-from/?.tsrc=rss",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
+        "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "Yahoo·US",
         "title": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
         "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
@@ -739,6 +744,12 @@
         "src": "Yahoo·US",
         "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
         "url": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/?.tsrc=rss",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -797,18 +808,6 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Samsung takes on Tesla over a 2-hour daily household problem",
-        "url": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "Yahoo·US",
         "title": "Bitcoin’s AI Security Debate Heats Up: Cathie Wood Backs ‘Anti-Fragile’ Thesis As Hackers Target Crypto Infrastructure",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-cathie-wood-ai-security-anti-fragile-crypto/cNR4d93R9Fc?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
@@ -817,12 +816,6 @@
         "src": "Yahoo·US",
         "title": "3 US Chip Stocks Facing Export Controls Investors Should Watch",
         "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-facing-061000107.html?.tsrc=rss",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today",
-        "url": "https://www.fool.com/investing/2026/11/29/if-you-invested-usd1-000-in-anthropic-at-its-ipo-price-here-s-what-you-d-have-today/?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -851,6 +844,12 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Jefferies upgrades L’Oreal stock to Buy on AI strategy, lifts price target to €520",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVZPOEJvaUlLZmsyMzduYjdjX1FyMmM2ZzQwV3poT0hCQnB3RFdjWGtYSUhET1gzNHRjMEMxVWtyemJTbmdOdHVONFQ2cE01a3ZKTTZfV3RFR08yZ3F3TTJVbHBZNU1RdFlXc2N0cjZsRG1xY2ZuR1gtdGZJODlHODh1S24xdk1DRHpMTW8wbDRrNEI5dWhKdGJzX0V5U2tzMHV5N1pqVW1xa3ZVUE9NSF9ZZzktdjFBWlJWWldQMzdWOHpZczM4cEo3VlM0R2ZHbVF2WjNIbw?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Weekly Recap: Grid costs rise 36.1% and UBS reiterates buy rating",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUFfOXVMUVdHR0MzUHl4Z0FndjY0XzF6UkhxcEtqajVjOGRycWttXzhSYzJXVTBhRk1Rd2QtSUlXeG43QTE2MGdydzFJWnJvNXV1UGNTY1BVRUNuRnJDUDFJa2RiT3pSakt2a0VvQVFmUk5QdElUQlZkVXU4SVgzZWdzQmFZb0lobm9tVEgtRHFTVTJHU1RTLUVDS0NYTDFiSjl4bWR3LXcwamYxb1pfakxncFltam9ZRVlNT3RFSFlkbWc?oc=5",
         "date": "Mon, 30 Nov 2026"
@@ -875,8 +874,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Weekly Recap: EU clears Caruna stake purchase and S&P affirms ratings",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVkFleEgwc2JaZmdhOHlGQWo4aG82bTBKUWltU1lXcFFRS1hTdUZlaGxmUVk3aU5laEhwV1pIMjhVVzlGVGtwQkU0em50Z2ZaeW5Wem5aZm85ZnZmLUZtSmhFSlNrV2tOT01KcDZQUUZFenRNWnhlNEQxTXl5Y2NFV05nWHNEWkRxSzlNNUNTUzFmUVNLaDM1Tkl1RHFjRVNQN2lPMWxIVmNHekFYamFwUU5mWTFkS21nZ3h2dmdCM1RJRkw2TlNpRWNB?oc=5",
+        "title": "Weekly Recap: Shares reach 52-week high and Emkay raises target to ₹9,400",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEtZM0E2SVBPSjBha0JHaXR4MlJpQUdPT2pYX1AzOVZvc0xnVWo1TW5nSlFnN0lvYV9NR2xoRC10QXZmcXM5TEk5TFpNXzh2WGNIT3k0cEJkc01uQndqdGhDWGZEbHc3eFcta012aDZQY08wQVJhYk5jMHBHRGpKWnE5N2ljbkltdnhjRjkxSXUwSnNjZHpONVl5UmxyT2FCLXFaRWd4d1M1cVVIMjlEd2FwOWZLdUg5cGMyb0gyeV82WlU4TllOWnZOMXR3Zw?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -893,27 +892,21 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Weekly Recap: Shares reach 52-week high and Emkay raises target to ₹9,400",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEtZM0E2SVBPSjBha0JHaXR4MlJpQUdPT2pYX1AzOVZvc0xnVWo1TW5nSlFnN0lvYV9NR2xoRC10QXZmcXM5TEk5TFpNXzh2WGNIT3k0cEJkc01uQndqdGhDWGZEbHc3eFcta012aDZQY08wQVJhYk5jMHBHRGpKWnE5N2ljbkltdnhjRjkxSXUwSnNjZHpONVl5UmxyT2FCLXFaRWd4d1M1cVVIMjlEd2FwOWZLdUg5cGMyb0gyeV82WlU4TllOWnZOMXR3Zw?oc=5",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnVxZG44c3RLMWlSWnJ6TGtPR3EycUswV0pvSHhBVXN1bFgxejJoZjMtdWlPTmN1emhzdkpnMmIxT25uQVN6R1VfTFl5ZkZGSzl0RzB0UHkxWG1ZSk9jRkpMU0ZXMlY3Q0NpYzFaN0lrUUt2QjNKRVdGV05fLUZBd2VfZFlhMUMxTjJxY0JjZEhGSmZvcEJLZmpkeUpSYW9TZ3Qxa1Z4T0tFVkpiVGt0ZEtMRENZODV4Vm9wdA?oc=5",
-        "date": "Sat, 28 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "Immunocore Holdings plc Stock 12‑Month Price Target Raised to $62.3, Implies 113% Upside",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa1llaGd1aEUyYlZCNjRJTzhJY0hJQ0xxSUVZcUw0dHBsc1MzT2pEdi1wU3FtbHdFTE5aV2c5Y2N4RzJzS0JvY1BBOFAtRmxDRU91Sm5wM2NFQnktT2IyZmk3Nld2cTBQSGxkSmZDLUZCczVUQWtyN052SlB3OTZ5c3VQMG5SQUpMX1VjVXp2YVVrcU5JNlVwWHJ2cnB6aUFDOUhzX19MMGVIczRZaGJPTnE4cnBBYVBUMHdlLThMbzM3c0MyVW5zdURWa0xjaGNiWTd4VUlITjZWU2VxOGZzMw?oc=5",
         "date": "Sat, 28 Nov 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Zee Business. . Stock Of The Day Buy ITC Hotels: - BAT will sell full 6.28% stake in company Floor price 175/sh - It's a cleanup trade Buy Tilaknagar Industries: SL 525 Tgt 545, 550, 555 - Motilal Oswal initiated coverage with target of 775 #StockOfTheDay #ITC",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVE1PbnJ6NVBnNkt1Q3JUa09NTnk3eFVBY0l5ZlE5amNvVGkwX2QxdHpoNHAtU2ZaYXlVcTlFMFZUUTZYRks5bUJnNldjRmFtX1ZiLTROOUJ0b0c3SUFSYmRWUmZRdDU5NXJmUGpVblpzZmp0SXh3NVo3YUd1ZmY5X1dCQmNxUkgyOVlNLVJraDR4V2JsVWFGeHlVb0VqdDR5ZFRja1RXdUNmTHNUT3RnYlk2MWxnUVNIQ3VWejN0enFJdmFoSGsxZkJXeGFJSHU2d2U5aG1PeUprcXhxY1M5eDFR?oc=5",
-        "date": "Mon, 30 Nov 2026"
+        "title": "CACI International (NYSE:CACI) Stock Rating Upgraded by Wall Street Zen",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2x5dkNRRHUxb0Z0cVQxYnpmUzVwWGxaSXJXU3JmWG5nakVzLXhEam04RmpXdDJneDNRREQtZkQ2YnRwYWNIZXZmcW94aHFnYmR2bUZDaE1Mb1I2WTREWGZxVGQ0MlZTUWJBTlF6OXEyb1JMMHlfSmRQcUdCWkpETllrX0dITXVha2NTT3JIWWpMLVZsbE9FQlBMX2RnRENGZE5pamxZWUJqM0kwM1pQTFF6SDNhQXFPOGx3dDNGVFgzdmhHS1JmNkRWNA?oc=5",
+        "date": "Sat, 28 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnVxZG44c3RLMWlSWnJ6TGtPR3EycUswV0pvSHhBVXN1bFgxejJoZjMtdWlPTmN1emhzdkpnMmIxT25uQVN6R1VfTFl5ZkZGSzl0RzB0UHkxWG1ZSk9jRkpMU0ZXMlY3Q0NpYzFaN0lrUUt2QjNKRVdGV05fLUZBd2VfZFlhMUMxTjJxY0JjZEhGSmZvcEJLZmpkeUpSYW9TZ3Qxa1Z4T0tFVkpiVGt0ZEtMRENZODV4Vm9wdA?oc=5",
+        "date": "Sat, 28 Nov 2026"
       },
       {
         "src": "WallSt·PT",
@@ -929,15 +922,27 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Key facts: Tata Steel to Buy 26% Stake in APL Apollo; SEBI Extends Offer Deadline",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3FnZWZadkVGb0NBejZKNF9rbEZ5UGtzTDNheFNGSFlDQjFkOTJIRjNrbm5kZGYtU2MwcTFobzJuSDkwUHY3Rld1MDRjbUJLdUlqQVNmemR6WkZ3cWhqcDlWVmFzZmNzNUNtc19ySzkwQlZ6QzNtRjRHMVRxaG1XSFZIbHNlRFhKTUtOQzg3LTRKVXZMdVFmOVNYc0dRQjY0Ql9jb28yY0JPTGRGWTg2SHRhSUdPTzVTdGRNY252eUNHaWlUbHplY29CSTQ4NzF6eVZUNmZBOA?oc=5",
+        "date": "Sun, 29 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Ondas (NASDAQ:ONDS) Raised to Sell at Wall Street Zen",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3FLcW5Mc3ZCUlRMNWUyLTNRZUppQ3cyWVlZTGxCUmJKOXVUNEZ1S1FmTjFxZFdCN2ZhaEVCUVBWVjJZMldTcWM1MmRZeXdHZUhWcWpzbXFnb0trekt5VXFOVG51TERCLUxyZnJVdnk0MHllMnV1Ukhjdll6czRpckhUM3Z1VjNaNmtnQkFWbFZnRDVZSDFRM2RnQTNEdWxUTDNITzlCY2RCSFBvN2w0dFdzSQ?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Key facts: Tata Steel to Buy 26% Stake in APL Apollo; SEBI Extends Offer Deadline",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3FnZWZadkVGb0NBejZKNF9rbEZ5UGtzTDNheFNGSFlDQjFkOTJIRjNrbm5kZGYtU2MwcTFobzJuSDkwUHY3Rld1MDRjbUJLdUlqQVNmemR6WkZ3cWhqcDlWVmFzZmNzNUNtc19ySzkwQlZ6QzNtRjRHMVRxaG1XSFZIbHNlRFhKTUtOQzg3LTRKVXZMdVFmOVNYc0dRQjY0Ql9jb28yY0JPTGRGWTg2SHRhSUdPTzVTdGRNY252eUNHaWlUbHplY29CSTQ4NzF6eVZUNmZBOA?oc=5",
-        "date": "Sun, 29 Nov 2026"
+        "title": "Murphy USA Stock Earnings Estimates Raised by Zacks Research",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzlXcDA3V1JKMFdwcXRpcGhMUUNPaWZwMlU1MTg1bkJ5TDdqNW1EZFhpZlg1OXh3azluUmVaajFULXdQV2JvSHZPNERleDdKSXZHNDJ6RFFFSENtRTA2dXNwczQxYWQ5TjRZckc4MU1hcW9abll0SmZCcXBJWlBobW1mOGtyQlpBeTNMaXQtTFQtWkdJVTdNZlRzbE9Fb1ZpbVhJOEd5cER5MHZmLWwwdFF2NGExZ2p2TWFMS0ZzZW02dw?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: EU clears Caruna stake purchase and S&P affirms ratings",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVkFleEgwc2JaZmdhOHlGQWo4aG82bTBKUWltU1lXcFFRS1hTdUZlaGxmUVk3aU5laEhwV1pIMjhVVzlGVGtwQkU0em50Z2ZaeW5Wem5aZm85ZnZmLUZtSmhFSlNrV2tOT01KcDZQUUZFenRNWnhlNEQxTXl5Y2NFV05nWHNEWkRxSzlNNUNTUzFmUVNLaDM1Tkl1RHFjRVNQN2lPMWxIVmNHekFYamFwUU5mWTFkS21nZ3h2dmdCM1RJRkw2TlNpRWNB?oc=5",
+        "date": "Mon, 30 Nov 2026"
       },
       {
         "src": "WallSt·PT",
@@ -947,26 +952,14 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Zee Business. . Stock Of The Day Buy ITC Hotels: - BAT will sell full 6.28% stake in company Floor price 175/sh - It's a cleanup trade Buy Tilaknagar Industries: SL 525 Tgt 545, 550, 555 - Motilal Oswal initiated coverage with target of 775 #StockOfTheDay #ITC",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVE1PbnJ6NVBnNkt1Q3JUa09NTnk3eFVBY0l5ZlE5amNvVGkwX2QxdHpoNHAtU2ZaYXlVcTlFMFZUUTZYRks5bUJnNldjRmFtX1ZiLTROOUJ0b0c3SUFSYmRWUmZRdDU5NXJmUGpVblpzZmp0SXh3NVo3YUd1ZmY5X1dCQmNxUkgyOVlNLVJraDR4V2JsVWFGeHlVb0VqdDR5ZFRja1RXdUNmTHNUT3RnYlk2MWxnUVNIQ3VWejN0enFJdmFoSGsxZkJXeGFJSHU2d2U5aG1PeUprcXhxY1M5eDFR?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Brightstar Lottery (NYSE:BRSL) Stock Has Consensus Price Target of $14.43 According to Brokerages",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR3ZYNkJTQWpYY25VR2ltcWlSVTF2cEtLRENJNE5xaGE2X2hqSUN6X21GZ2VPOTlxQTZlRnJ0RDFyLVNEbXpCdlhlSUNpaTZhOFltc2dpeGdzcXBrS3VoT2tfRDZQSDBVTGlMdDRJM1VPYTFRUWlHcmY1SlJiekNYQXdib0pldnc3eWpLTVU5MTJpbmVvejI4RkFmRVQ3dlF4bWU1QWswcjJPUG5pTVFTa3hLcGZLMzNBTTJCZkNHemhTaG9Ba05xbS12dXlFSms3LXRxWUx4OVFiRlgzSE96YUY1VUJUSFRqajVkWWpB?oc=5",
-        "date": "Sun, 29 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "FirstCash Holdings, Inc. (NASDAQ:FCFS) Stock Has Consensus Price Target of $247.50",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXg5aF9STW1GaVBTNy1VUWcwUlpNM2FFTnBiUGxrOEcxTzVEZTg2TGdHSC13M2RyMjNEWi00UmJ1Z1RfLWxFeF9JeXBNdXlIWWpGRzR3VjJZQWg2NEc5bXNXOUppR0VpYUxjeEloUUtVNWtsaE1hYS0xeGloX3JYZTluY3B2RWN6OGpDaVdLNnpCNkVkWE1PMktnRjZ3bmdPdXpUamVoR0JQbGRnZ1hpamdaWDFYQVJGeW1MbzYtMGZiX2NMclF1VnBTeWMxRFZqckZxamxpUQ?oc=5",
-        "date": "Sun, 29 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "American Healthcare REIT, Inc. (NYSE:AHR) Stock Has Average Price Target of $64.75 According to Brokerages",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUmRUOU9SbDhtek95Tzg5TktFSnZKSmhYWXJnSTg0Y1BsUnZEZjJjZDVoX1dLSXRFLWVleWV6bFQ3YnlITFZZSG8yVGlzVWdlOEFnSDEwTTBHWW03TXdRUjR6bGQwRzNQbHAwXzBzNnl4Zkw5dXVoT3MyZF9UZmNpTHMwM3lCOW42YUpmYVRGV1BXU3JVME4tRjJJeUdPYUZhUGVlclFLRGJGb1lCTF81TnEzSUdwM05SNEZOV1B5MWJVMmpuR1J0UjY3ckxnQlFPVUJiY2FscUZVbjRSblZRN2EyZVVIWEJna3pHbk51VWkxd3JWX09R?oc=5",
-        "date": "Sun, 29 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "MYR Group, Inc. (MYRG) - What Are Investment Firms Saying About This Stock?",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVy1pQXoyTDBHWHljTmVENW5CTVVzSUdBSjg2ZnRzUmJfQ2VSTV9PekE4NW5EZC1vWnFuQ0haamE2cl9LNzZwdUhad3BNTDZTYTVTMndkWmp4c0xsTFNKZlhJcmlKOUhqQWxHek9MNHgwbjNZaktDQ19lUGRpRFNuUmlVUzBaeDVkcTc2M3NLeUdFUG1NTUVMZFFzbDdMdWJrcXFfa0VGbjZocmhuWGhHemhZNFlsYnl1RFgtTnk4WG9nSmtEdnVUX1hfM20?oc=5",
         "date": "Sun, 29 Nov 2026"
       }
     ]
@@ -975,14 +968,14 @@
   "krPrices": {
     "005930": {
       "name": "삼성전자",
-      "px": 191700.0,
-      "dayChg": 7.04,
+      "px": 191500.0,
+      "dayChg": 6.92,
       "market": "코스피"
     },
     "000660": {
       "name": "SK하이닉스",
-      "px": 1237000.0,
-      "dayChg": 11.44,
+      "px": 1200000.0,
+      "dayChg": 8.11,
       "market": "코스피"
     },
     "402340": {
@@ -2727,7 +2720,7 @@
     }
   },
   "scannedTotal": 292,
-  "analyzedDetail": 63,
+  "analyzedDetail": 73,
   "regime": {
     "score": 87,
     "type": "bull",
@@ -2752,19 +2745,105 @@
   },
   "macro": {
     "futKospi": {
-      "px": 797.76,
-      "pct": 5.17
+      "px": 810.01,
+      "pct": 6.79
     },
     "futNasdaq": {
-      "px": 27113.25,
-      "pct": 1.3
+      "px": 27146.0,
+      "pct": 1.42
     },
     "fxKrw": {
-      "px": 1325.68,
-      "pct": -0.55
+      "px": 1328.78,
+      "pct": -0.32
     }
   },
   "swing": [
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "px": 527000.0,
+      "dayChg": 10.48,
+      "slPx": 500650,
+      "tpPx": 579700,
+      "ev": 5.9,
+      "winRate": 95,
+      "rs60": 10.5,
+      "tradingVal": 1382,
+      "posTags": [
+        "강세·모멘텀",
+        "주주환원"
+      ],
+      "why": [
+        "실시간 뉴스 5건 포착: 강세·모멘텀, 주주환원",
+        "핵심 기사: 코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 109,
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+          "url": "https://www.mk.co.kr/news/stock/12221336",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "매일경제",
+          "title": "SK증권 “롯데지주, 바이오 자회사 실적 반등 전망에 재평가”",
+          "url": "https://www.mk.co.kr/news/stock/12221267",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "코스피",
+      "px": 1200000.0,
+      "dayChg": 8.11,
+      "slPx": 1140000,
+      "tpPx": 1320000,
+      "ev": 3.7,
+      "winRate": 87,
+      "rs60": 8.1,
+      "tradingVal": 73581,
+      "posTags": [
+        "강세·모멘텀",
+        "주주환원"
+      ],
+      "why": [
+        "실시간 뉴스 3건 포착: 강세·모멘텀, 주주환원",
+        "핵심 기사: 코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 87,
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+          "url": "https://www.mk.co.kr/news/stock/12221336",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "SK하이닉스 자사주 매입 확대·증안펀드 가동 기대…코스피 반등 이어갈까",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJbWs3V1JHMkJmSldFMHhHNXNuM2NyTExISUt6dzc4QWpuRFRsa0M1WFhiSTllSkN6UFMtdDFhRmtHQkhYSjUxX3RkdEsxQTVPd1BIb29HZUfSAVRBVV95cUxNaUJ4YWFmZHVXTlRTYVliOXBta2ZfNzVBVzF1S3piQlUydW1yZHdYM3NyTTZmS0FrN3BKT3g2TzFjVjJKTVlCWTJjQ1VhZGt4aXhpRW0?oc=5",
+          "date": "Sun, 29 Nov 2026"
+        }
+      ]
+    },
     {
       "code": "004990",
       "name": "롯데지주",
@@ -2783,7 +2862,7 @@
       "why": [
         "실시간 뉴스 2건 포착: 주주환원",
         "핵심 기사: SK증권 “롯데지주, 바이오 자회사 실적 반등 전망에 재평가”",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 70,
       "news": [
@@ -2802,7 +2881,44 @@
       ]
     }
   ],
-  "pullback": [],
+  "pullback": [
+    {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "market": "코스피",
+      "px": 48000.0,
+      "dayChg": 0.52,
+      "slPx": 45600,
+      "tpPx": 52800,
+      "ev": 1.2,
+      "winRate": 62,
+      "rs60": 0.5,
+      "tradingVal": 201,
+      "posTags": [
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 2건 포착: 강세·모멘텀",
+        "핵심 기사: [모닝 리포트] \"포스코인터내셔널, 인니 팜 사업 성장 기대\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 62,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"포스코인터내셔널, 인니 팜 사업 성장 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdGxRVHRFcTh3YVVsSHdXbENfbWdpVlRKaGhpWHJqbXZnRmRFQlNwZTdtQThRREhBa3gxX2pyQTVPTHFvSFlkdEg4UkowbkhZRG93LTloczE3TjJk?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "S-Oil, 공급난에 정유 마진 강세 이어진다…포스코인터내셔널, 팜 농장 못 늘리는데 수요는 증가 [株토피아]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdnZQQWNjeDM4dy1mYThaVEFyMzhOX0pSUTJ5TjZKVDh4bnhZYVZuTU1vN1pXVXViaXhwYnotdUN3c0t6WTVYOXFIbmdDZEJac1FhM044RVNxQQ?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
+    }
+  ],
   "closeBet": [],
   "openBet": [
     {
@@ -2823,7 +2939,7 @@
       "why": [
         "실시간 뉴스 2건 포착: 주주환원",
         "핵심 기사: SK증권 “롯데지주, 바이오 자회사 실적 반등 전망에 재평가”",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 70,
       "news": [
@@ -2840,9 +2956,118 @@
           "date": "Mon, 30 Nov 2026"
         }
       ]
+    },
+    {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "market": "코스피",
+      "px": 48000.0,
+      "dayChg": 0.52,
+      "slPx": 45600,
+      "tpPx": 52800,
+      "ev": 1.2,
+      "winRate": 62,
+      "rs60": 0.5,
+      "tradingVal": 201,
+      "posTags": [
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 2건 포착: 강세·모멘텀",
+        "핵심 기사: [모닝 리포트] \"포스코인터내셔널, 인니 팜 사업 성장 기대\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 62,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"포스코인터내셔널, 인니 팜 사업 성장 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdGxRVHRFcTh3YVVsSHdXbENfbWdpVlRKaGhpWHJqbXZnRmRFQlNwZTdtQThRREhBa3gxX2pyQTVPTHFvSFlkdEg4UkowbkhZRG93LTloczE3TjJk?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "S-Oil, 공급난에 정유 마진 강세 이어진다…포스코인터내셔널, 팜 농장 못 늘리는데 수요는 증가 [株토피아]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdnZQQWNjeDM4dy1mYThaVEFyMzhOX0pSUTJ5TjZKVDh4bnhZYVZuTU1vN1pXVXViaXhwYnotdUN3c0t6WTVYOXFIbmdDZEJac1FhM044RVNxQQ?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "code": "010950",
+      "name": "S-Oil",
+      "market": "코스피",
+      "px": 101500.0,
+      "dayChg": 1.7,
+      "slPx": 96425,
+      "tpPx": 111650,
+      "ev": 0.7,
+      "winRate": 57,
+      "rs60": 1.7,
+      "tradingVal": 323,
+      "posTags": [
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 1건 포착: 강세·모멘텀",
+        "핵심 기사: S-Oil, 공급난에 정유 마진 강세 이어진다…포스코인터내셔널, 팜 농장 못 늘리는데 수요는 증가 [株토피아]",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 57,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "S-Oil, 공급난에 정유 마진 강세 이어진다…포스코인터내셔널, 팜 농장 못 늘리는데 수요는 증가 [株토피아]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdnZQQWNjeDM4dy1mYThaVEFyMzhOX0pSUTJ5TjZKVDh4bnhZYVZuTU1vN1pXVXViaXhwYnotdUN3c0t6WTVYOXFIbmdDZEJac1FhM044RVNxQQ?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
     }
   ],
   "nxt": [
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "px": 527000.0,
+      "dayChg": 10.48,
+      "slPx": 500650,
+      "tpPx": 579700,
+      "ev": 5.9,
+      "winRate": 95,
+      "rs60": 10.5,
+      "tradingVal": 1382,
+      "posTags": [
+        "강세·모멘텀",
+        "주주환원"
+      ],
+      "why": [
+        "실시간 뉴스 5건 포착: 강세·모멘텀, 주주환원",
+        "핵심 기사: 코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 109,
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+          "url": "https://www.mk.co.kr/news/stock/12221336",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "매일경제",
+          "title": "SK증권 “롯데지주, 바이오 자회사 실적 반등 전망에 재평가”",
+          "url": "https://www.mk.co.kr/news/stock/12221267",
+          "date": "Mon, 30 Nov 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
+    },
     {
       "code": "000150",
       "name": "두산",
@@ -2854,14 +3079,14 @@
       "ev": 4.5,
       "winRate": 95,
       "rs60": 11.6,
-      "tradingVal": 1028,
+      "tradingVal": 1029,
       "posTags": [
         "외인·기관 수급"
       ],
       "why": [
         "실시간 뉴스 3건 포착: 외인·기관 수급",
         "핵심 기사: [리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 95,
       "news": [
@@ -2886,68 +3111,25 @@
       ]
     },
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "px": 527000.0,
-      "dayChg": 10.48,
-      "slPx": 500650,
-      "tpPx": 579700,
-      "ev": 4.2,
-      "winRate": 92,
-      "rs60": 10.5,
-      "tradingVal": 1381,
-      "posTags": [
-        "강세·모멘텀",
-        "외인·기관 수급"
-      ],
-      "why": [
-        "실시간 뉴스 4건 포착: 강세·모멘텀, 외인·기관 수급",
-        "핵심 기사: 코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
-      ],
-      "score": 92,
-      "news": [
-        {
-          "src": "매일경제",
-          "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
-          "url": "https://www.mk.co.kr/news/stock/12221336",
-          "date": "Mon, 30 Nov 2026"
-        },
-        {
-          "src": "매일경제",
-          "title": "SK증권 “롯데지주, 바이오 자회사 실적 반등 전망에 재평가”",
-          "url": "https://www.mk.co.kr/news/stock/12221267",
-          "date": "Mon, 30 Nov 2026"
-        },
-        {
-          "src": "구글·수급",
-          "title": "[특징주] 외국인 대한해운·SK하이닉스 순매수…기관은 미래에셋증권",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZVW9iMk91SjVSb0NzekdVemhqM09wU3RackRfcWUyVU1tX24tdkZFbHBWQVZHbzdERzFPVlB2Mkl5YjdWOHBpNTB4cXhqMi0wQVhoWWFGU0psZ28zNkp4MWs0UjhhZS1ZOHc?oc=5",
-          "date": "Mon, 30 Nov 2026"
-        }
-      ]
-    },
-    {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "코스피",
-      "px": 1237000.0,
-      "dayChg": 11.44,
-      "slPx": 1175150,
-      "tpPx": 1360700,
+      "px": 1200000.0,
+      "dayChg": 8.11,
+      "slPx": 1140000,
+      "tpPx": 1320000,
       "ev": 3.7,
       "winRate": 87,
-      "rs60": 11.4,
-      "tradingVal": 73396,
+      "rs60": 8.1,
+      "tradingVal": 73581,
       "posTags": [
         "강세·모멘텀",
-        "외인·기관 수급"
+        "주주환원"
       ],
       "why": [
-        "실시간 뉴스 3건 포착: 강세·모멘텀, 외인·기관 수급",
+        "실시간 뉴스 3건 포착: 강세·모멘텀, 주주환원",
         "핵심 기사: 코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 87,
       "news": [
@@ -2959,52 +3141,15 @@
         },
         {
           "src": "구글·수급",
-          "title": "[특징주] 외국인 대한해운·SK하이닉스 순매수…기관은 미래에셋증권",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZVW9iMk91SjVSb0NzekdVemhqM09wU3RackRfcWUyVU1tX24tdkZFbHBWQVZHbzdERzFPVlB2Mkl5YjdWOHBpNTB4cXhqMi0wQVhoWWFGU0psZ28zNkp4MWs0UjhhZS1ZOHc?oc=5",
+          "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
           "date": "Mon, 30 Nov 2026"
         },
         {
           "src": "구글·수급",
-          "title": "[개장시황] 코스피, 외국인 매수에 5000선 회복…SK하이닉스 6%대 상승",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yMVpObVdzdFZTUllUVHpPakJHUEZxWlpPV014MHdId1p0UmtqVXk3c2pUSldOcGFMMkRydW16TXBzOUF3T185cXZyMlNpd1Y5WUpXVENXTjJYemtCdFBVeHdtaVIxTnh6NjhRY3U4Zm5Ydw?oc=5",
-          "date": "Mon, 30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "code": "006800",
-      "name": "미래에셋증권",
-      "market": "코스피",
-      "px": 24950.0,
-      "dayChg": 7.78,
-      "slPx": 23702,
-      "tpPx": 27445,
-      "ev": 3.2,
-      "winRate": 82,
-      "rs60": 7.8,
-      "tradingVal": 1008,
-      "posTags": [
-        "강세·모멘텀",
-        "외인·기관 수급"
-      ],
-      "why": [
-        "실시간 뉴스 2건 포착: 강세·모멘텀, 외인·기관 수급",
-        "핵심 기사: [리포트 브리핑]현대모비스, '견조한 실적, 보스턴다이내믹스 수혜주' 목표가 720,000원 - 미래에셋증권",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
-      ],
-      "score": 82,
-      "news": [
-        {
-          "src": "구글·리포트",
-          "title": "[리포트 브리핑]현대모비스, '견조한 실적, 보스턴다이내믹스 수혜주' 목표가 720,000원 - 미래에셋증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vR1EwRE9wemMzQW5VMzl0ZU1td3BoYzZxSmhvdExyTVlCMUNmWndNQzM1SktBZnNQN0x1OVhqMjJSUWVyZU5YcVlDX2VUTmdyMUNuNm4wTjhVQmZU?oc=5",
+          "title": "SK하이닉스 자사주 매입 확대·증안펀드 가동 기대…코스피 반등 이어갈까",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJbWs3V1JHMkJmSldFMHhHNXNuM2NyTExISUt6dzc4QWpuRFRsa0M1WFhiSTllSkN6UFMtdDFhRmtHQkhYSjUxX3RkdEsxQTVPd1BIb29HZUfSAVRBVV95cUxNaUJ4YWFmZHVXTlRTYVliOXBta2ZfNzVBVzF1S3piQlUydW1yZHdYM3NyTTZmS0FrN3BKT3g2TzFjVjJKTVlCWTJjQ1VhZGt4aXhpRW0?oc=5",
           "date": "Sun, 29 Nov 2026"
-        },
-        {
-          "src": "구글·수급",
-          "title": "[특징주] 외국인 대한해운·SK하이닉스 순매수…기관은 미래에셋증권",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZVW9iMk91SjVSb0NzekdVemhqM09wU3RackRfcWUyVU1tX24tdkZFbHBWQVZHbzdERzFPVlB2Mkl5YjdWOHBpNTB4cXhqMi0wQVhoWWFGU0psZ28zNkp4MWs0UjhhZS1ZOHc?oc=5",
-          "date": "Mon, 30 Nov 2026"
         }
       ]
     },
@@ -3026,7 +3171,7 @@
       "why": [
         "실시간 뉴스 1건 포착: 외인·기관 수급",
         "핵심 기사: [장중수급포착] 가온전선, 외국인/기관 동시 순매수… 주가 +16.59%",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 65,
       "news": [
@@ -3042,21 +3187,21 @@
       "code": "005930",
       "name": "삼성전자",
       "market": "코스피",
-      "px": 191700.0,
-      "dayChg": 7.04,
-      "slPx": 182115,
-      "tpPx": 210870,
+      "px": 191500.0,
+      "dayChg": 6.92,
+      "slPx": 181925,
+      "tpPx": 210650,
       "ev": 1.2,
       "winRate": 62,
-      "rs60": 7.0,
-      "tradingVal": 41326,
+      "rs60": 6.9,
+      "tradingVal": 41327,
       "posTags": [
         "강세·모멘텀"
       ],
       "why": [
         "실시간 뉴스 2건 포착: 강세·모멘텀",
         "핵심 기사: “삼성전자 팔고 삼성전자우 샀다”…초고수, 삼성전기 급등에 매도 [주식 초고수는 지금]",
-        "선물·만기 반영: 코스피선물 +5.17% · 나스닥선물 +1.30% · 네 마녀의 날 D-10 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
       ],
       "score": 62,
       "news": [
@@ -3073,9 +3218,48 @@
           "date": "Mon, 30 Nov 2026"
         }
       ]
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "코스피",
+      "px": 915000.0,
+      "dayChg": 11.45,
+      "slPx": 869250,
+      "tpPx": 1006500,
+      "ev": 0.7,
+      "winRate": 57,
+      "rs60": 11.4,
+      "tradingVal": 10551,
+      "posTags": [
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 1건 포착: 강세·모멘텀",
+        "핵심 기사: “삼성전자 팔고 삼성전자우 샀다”…초고수, 삼성전기 급등에 매도 [주식 초고수는 지금]",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +1.42% · 네 마녀의 날 D-10 (12/10)"
+      ],
+      "score": 57,
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "“삼성전자 팔고 삼성전자우 샀다”…초고수, 삼성전기 급등에 매도 [주식 초고수는 지금]",
+          "url": "https://www.mk.co.kr/news/stock/12221701",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ]
     }
   ],
   "rankedTable": [
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "px": 527000.0,
+      "dayChg": 10.48,
+      "rs60": 109,
+      "ev": 5.9
+    },
     {
       "code": "000150",
       "name": "두산",
@@ -3086,40 +3270,13 @@
       "ev": 4.5
     },
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "px": 527000.0,
-      "dayChg": 10.48,
-      "rs60": 92,
-      "ev": 4.2
-    },
-    {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "코스피",
-      "px": 1237000.0,
-      "dayChg": 11.44,
+      "px": 1200000.0,
+      "dayChg": 8.11,
       "rs60": 87,
       "ev": 3.7
-    },
-    {
-      "code": "006800",
-      "name": "미래에셋증권",
-      "market": "코스피",
-      "px": 24950.0,
-      "dayChg": 7.78,
-      "rs60": 82,
-      "ev": 3.2
-    },
-    {
-      "code": "004990",
-      "name": "롯데지주",
-      "market": "코스피",
-      "px": 22550.0,
-      "dayChg": 3.68,
-      "rs60": 70,
-      "ev": 2.0
     },
     {
       "code": "095610",
@@ -3127,6 +3284,15 @@
       "market": "코스닥",
       "px": 91400.0,
       "dayChg": 6.4,
+      "rs60": 75,
+      "ev": 2.5
+    },
+    {
+      "code": "004990",
+      "name": "롯데지주",
+      "market": "코스피",
+      "px": 22550.0,
+      "dayChg": 3.68,
       "rs60": 70,
       "ev": 2.0
     },
@@ -3152,8 +3318,17 @@
       "code": "005930",
       "name": "삼성전자",
       "market": "코스피",
-      "px": 191700.0,
-      "dayChg": 7.04,
+      "px": 191500.0,
+      "dayChg": 6.92,
+      "rs60": 62,
+      "ev": 1.2
+    },
+    {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "market": "코스피",
+      "px": 48000.0,
+      "dayChg": 0.52,
       "rs60": 62,
       "ev": 1.2
     },
@@ -3174,9 +3349,39 @@
       "dayChg": 5.31,
       "rs60": 57,
       "ev": 0.7
+    },
+    {
+      "code": "006800",
+      "name": "미래에셋증권",
+      "market": "코스피",
+      "px": 24950.0,
+      "dayChg": 7.78,
+      "rs60": 57,
+      "ev": 0.7
+    },
+    {
+      "code": "010950",
+      "name": "S-Oil",
+      "market": "코스피",
+      "px": 101500.0,
+      "dayChg": 1.7,
+      "rs60": 57,
+      "ev": 0.7
     }
   ],
   "news": [
+    {
+      "src": "매일경제",
+      "title": "“7년 만에 LTE 꼬리표 뗐다”…통신 3사, ‘진짜 5G’ 전국망 대전 본격화",
+      "url": "https://www.mk.co.kr/news/stock/12221760",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "매일경제",
+      "title": "“증안펀드 가동으로 바닥 지지 … FOMC 이후 본격 반등 가능성”",
+      "url": "https://www.mk.co.kr/news/stock/12221739",
+      "date": "Mon, 30 Nov 2026"
+    },
     {
       "src": "매일경제",
       "title": "“데뷔 직후 개별종목 순매수 1위”…서학개미, 지난주 앤트로픽 2억8000만달러 쓸어담아",
@@ -3346,18 +3551,6 @@
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "src": "매일경제",
-      "title": "“포스코인터내셔널, 신규 농장·정제공장 효과…팜사업 성장 본격화 기대”",
-      "url": "https://www.mk.co.kr/news/stock/12221265",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "매일경제",
-      "title": "“ETF 분산투자했는데 계좌 녹았네요”…열에 넷은 ‘붕어빵’이었다",
-      "url": "https://www.mk.co.kr/news/stock/12221247",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
       "src": "구글·리포트",
       "title": "\"이럴 거면 목표주가 왜 내놓나\"…증권사 '뒷북'에 개미들 황당 [한경우의 돈 되는 데이터]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hZmJkLVVmUE5NaUVyOUFBYnIwUC1ZdHdsdnhGa3N6d3V2c3pDRWN4SjdrSnFoa0dXOE5JWUZhTzZMd0hmdHNac0tDbE54VTRKX0Jna2dYTkI0dw?oc=5",
@@ -3377,26 +3570,32 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeEU2dHBFMlhRRXNLaGtZcmdlbkYwTWZCcFQ1NWRBbHdWa3MyR0d0NFE2Vy1wYU9UNWFlSklDQzFzeUtFZFo0bjFsN0FqSlRwU0t5djVNOVZNamRk?oc=5",
-      "date": "Sun, 29 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[모닝 리포트] \"포스코인터내셔널, 인니 팜 사업 성장 기대\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdGxRVHRFcTh3YVVsSHdXbENfbWdpVlRKaGhpWHJqbXZnRmRFQlNwZTdtQThRREhBa3gxX2pyQTVPTHFvSFlkdEg4UkowbkhZRG93LTloczE3TjJk?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]현대모비스, '견조한 실적, 보스턴다이내믹스 수혜주' 목표가 720,000원 - 미래에셋증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vR1EwRE9wemMzQW5VMzl0ZU1td3BoYzZxSmhvdExyTVlCMUNmWndNQzM1SktBZnNQN0x1OVhqMjJSUWVyZU5YcVlDX2VUTmdyMUNuNm4wTjhVQmZU?oc=5",
+      "title": "[모닝 리포트] \"코리아에프티, 친환경차 부품 확대에 수익성 개선\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9INW5hdzNnMWlkeTFEVHczM1R3d2FwS2NSREI5a1cxWlI5Wk8tRUllWHlTMm5ZSEEzUDVOMkI4VFlXb1JSdEFxUEVJb2YwS0RmYnM3Q0c3S1pMdzVJ?oc=5",
       "date": "Sun, 29 Nov 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] \"코리아에프티, 친환경차 부품 확대에 수익성 개선\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9INW5hdzNnMWlkeTFEVHczM1R3d2FwS2NSREI5a1cxWlI5Wk8tRUllWHlTMm5ZSEEzUDVOMkI4VFlXb1JSdEFxUEVJb2YwS0RmYnM3Q0c3S1pMdzVJ?oc=5",
+      "title": "S-Oil, 공급난에 정유 마진 강세 이어진다…포스코인터내셔널, 팜 농장 못 늘리는데 수요는 증가 [株토피아]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdnZQQWNjeDM4dy1mYThaVEFyMzhOX0pSUTJ5TjZKVDh4bnhZYVZuTU1vN1pXVXViaXhwYnotdUN3c0t6WTVYOXFIbmdDZEJac1FhM044RVNxQQ?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeEU2dHBFMlhRRXNLaGtZcmdlbkYwTWZCcFQ1NWRBbHdWa3MyR0d0NFE2Vy1wYU9UNWFlSklDQzFzeUtFZFo0bjFsN0FqSlRwU0t5djVNOVZNamRk?oc=5",
+      "date": "Sun, 29 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]현대모비스, '견조한 실적, 보스턴다이내믹스 수혜주' 목표가 720,000원 - 미래에셋증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vR1EwRE9wemMzQW5VMzl0ZU1td3BoYzZxSmhvdExyTVlCMUNmWndNQzM1SktBZnNQN0x1OVhqMjJSUWVyZU5YcVlDX2VUTmdyMUNuNm4wTjhVQmZU?oc=5",
       "date": "Sun, 29 Nov 2026"
     },
     {
@@ -3413,6 +3612,18 @@
     },
     {
       "src": "구글·리포트",
+      "title": "현대百, 칠레 몬테스와 와인 공동 개발…4000병 한정 판매",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oOEQ0eFpjWjhha2puY3pBelBuTnctUjZ6Q3Rrd3pGSG1nVS1YX2h2cEQ2ZFI5TnpoYzlCdGEySURYTHllOVJyRGRKOVJsMmJKU0d5a056dk5KZ0lQ?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[특징주] 삼성 휴머노이드 기대에 로봇株 급등…KH바텍 23%↑",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRE54SGI5MVQ1MUd3SF9neHFyeXZlRl9yNVY0U2N2VUF5c0Vfd1U4R0tQUkZ2elpVcWY0ZzRrWVE1M25UZ1JNWVQ4bDhWMUZiNEJaNElqclJFZDAy?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "[장중수급포착] 가온전선, 외국인/기관 동시 순매수… 주가 +16.59%",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yaWFUdVdDWmRBMl9FaXBXM1BvY1VIUTlOZzdXV1BuNFhPWDFCaVNjaXViRGViTWVmUVk0SFd3YUwzVDR4SUJQbERDZTN2LVlCZmRhcU9jdWtIMDg5?oc=5",
       "date": "Mon, 30 Nov 2026"
@@ -3425,6 +3636,12 @@
     },
     {
       "src": "구글·수급",
+      "title": "[마감시황] 코스피, 외국인 1.7조원 순매수에 6%대 급등⋯5200선 회복",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DaFd6XzhFVEI2Zl91ajAzLXVaalg4X3lqSGFyM1VpR0NvUlJlTk9LM09LM2JMRExZRUttY1RFb3Rmd192ck9obWM3VzRvN1Fpc1pRZnJ1U1NaZw?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
       "title": "모닝 숫자 11월 30일, 외국인 1조 1,625억원 샀고 밤사이 미국 반도체는 4.7% 올랐습니다",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYW1wbldnTHV2TU03RlJUc3k1cTFRZ1o2aWlyQzVXZzB1aEZTX1IxbENsYkEtSXdDdE01YTlKZmhuRjFZQ0RkZVhyakx3TUQ2aUlJa2o0b09pRW5pdnp0aURVR01QNEhLclB6R05kdDMtdFRjSmgteGJtaWxMRjlYczlTbzQ2NEE?oc=5",
       "date": "Sun, 29 Nov 2026"
@@ -3433,12 +3650,6 @@
       "src": "구글·수급",
       "title": "외국인 순매수에 코스피 5000선 재진입…장초반 2%↑",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PYm41c0NORjJEWDZ5ZUxUYWRuYmo3WlludElmR2VuUVp1NVc3N01mZUFZNFhVeW9ORkt6aC12LVhfM2xIaVk5Ykx4UEU0RTllTmJqQ0VVM2Z1WEZJdUFFUlgyMmdVSUtfSkFWYnNJYm0zT0dm?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[장중시황] 코스피, 외국인 7300억원 순매수에 3%대 급등⋯5000선 회복",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DUy03RDZjbnVuV2VOci1sbTNfZmV3aXVwS2ZRMGdnaWtWNmhJaGlXUDM2SlU5VElOTFdNZUlBZkV4SlQ0eUY1TFZET1lUdm5hZVdLaUdJcW1MZw?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3473,14 +3684,50 @@
     },
     {
       "src": "구글·수급",
+      "title": "코스피, 외인 7100억 순매수에 5100선 근접",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQ0E2NFVickN5eG15UDRuX3NKMnphRnZNdkxxalQ4RTQwN0hnWjdzSTU2R2p0RWhhbERLMmxFT2MzbWJpSi1iRlMtWUR4cVM0aTBVWk9vM19MRklnSk91T1Y5dFZCVjdPa0F3YlpBUUJqZkFQbEgw0gF3QVVfeXFMUEdDQTY0VWJyQ3l4bXlQNG5fc0oyemFGdk12THFqVDhFNDA3SGdaN3NJNTZHanRFaGFsREsybEVPYzNtYmlKLWJGUy1ZRHhxUzRpMFVaT28zX0xGSWdKT3VPVjl0VkJWN09rQXdiWkFRQmpmQVBsSDA?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "반도체주 강세에 코스피 6.21% 급등... 5200선 회복 [마감시황]",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jOUhOS2dqSUQteFFpbVFlWVdRSDVTeFFseVI5ckljVXp6czFpNmxQQS1mTmJPUlNpbFQ3QlRtM2xhMU93Q0x3WVE5elY2Y1hzMldIVXZ6VFhJdVJpV2dnYkJzaWk?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
       "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sUGxNWDIyaGdMNUZGMVh6c284a2pyUF9CUXNlSW1FTVo3eFpxNXo1WThmekVBcGV1Z1hIVTBfOG9vWXB6UzZQTm1YdHFPQm1Wa0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRVZhUTVLMXRraG9DOTN4Zkd3UmhSNGFjMFpSdjA2cFJBR3Z0WW1QY1ZjZXNFMzNaaXdhbU9QZTJPV3BuT2M5ZnRuY2lhNW9kRWtNREhpSlN5TEXSAWBBVV95cUxPUDBOb1Y3NzZ1RVVEbjMxckVYcjU0NHZoSVZfOS1PQ3NkcmVmMWNvakpXRnBuLVhsb2ZSbm9XdXpzNnBQLTRXMFlXY3FwZ0pBS0tBZjhGTDAtTzZMbHNkMFE?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HcmJLRU5XNWRheGJ3Y0t1UDVKM3ZCVGN0dGJUZjBlTnhERUdzMVFzcjRSMkxnOXNsdDNwcmNJYmMwcWhYZGwyelVDMmc4NzFOVkE?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
       "title": "코스피, 외국인 매수세에 3%대 급등…5,000선 탈환",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZMGZLVkhLazlrOU5BREZ6cnVBWGNCNDZMQVpQVHdfaVVuT1hFQnJFR2U4T1ZWc1BGMUwxaGRRdGN3QTlaZ2dhTFltbjNZdXRmYzZESkk5NjR2VnRNQmc?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[장중시황] 코스피, 외국인 7300억원 순매수에 3%대 급등⋯5000선 회복",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DUy03RDZjbnVuV2VOci1sbTNfZmV3aXVwS2ZRMGdnaWtWNmhJaGlXUDM2SlU5VElOTFdNZUlBZkV4SlQ0eUY1TFZET1lUdm5hZVdLaUdJcW1MZw?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 증안펀드 확대 기대에 3%대 급등…외국인 8천억 순매수",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQW00NmotcUtZYkhQTXhsT2RMd3hJd1RpeWNLZDlVUlhUN0oxYUI5WjdVMVh6Rlp1MnpIREdlc0pwQ1ZFeWlKNnRWUmxPZkxvNnJlTXVhb21sRkprY1hKTU9ld0pUcXdVdkh5SDNORG1yNjRm0gF0QVVfeXFMTUlBbTQ2ai1xS1liSFBNeGxPZEx3eEl3VGl5Y0tkOVVSWFQ3SjFhQjlaN1UxWHpGWnUyekhER2VzSnBDVkV5aUo2dFZSbE9mTG82cmVNdWFvbWxGSmtjWEpNT2V3SlRxd1V2SHlIM05EbXI2NGY?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[오전장] 11/30 코스피 +3.47%, 외국인 +8,909억 순매수",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlluRkJuRUFLbjRURUVPRkRUaXdxbHh6Q25GQzBWek5vdS1sWGtPaFNHSlNzSWhibTFLZzY0OVkzX09vVzBId1Y4NzhGeGpjNzF1RjZHbFZIbXdoMXZIQ1F3MW9FbUczZm1XRnlDQ3RPNWpxbWh5QlU4TmJQN1doNFRLMW9SelQ2UVVvZF9wbTA?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3497,63 +3744,69 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피 4.75% 급등에 매수 사이드카 발동…반도체·증권주 강세",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHZPaUFfMWRtQ2licnZyLUUwbzJ6OHpkUTZBSVBrNXp3ZEdoMGNKOXN3YUZSTC1vRXB2X1dtTXdWNkFGUC1PR0V0czFmSUNmaG4wSnkwX19WazJtMTlrR0E0MmxsZkR6RmRPN3Bad2lwNFNLSnd4UFJQUl9tNmhWdg?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 증안펀드 확대 기대에 3%대 급등…외국인 8천억 순매수",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdWpVM3FWelNWcURvN29lbnNJaFItVll0ZFA0cHJNNUNkSkJJSW9qdjlZMm54UlQtTFRjbEVLWlZ2NUctYmRpWDl1RDFIRGtfRnphek5UMmhJaWtjNGI1QXpScHJ0UGpRZVkwSU9teFHSAXRBVV95cUxNSUFtNDZqLXFLWWJIUE14bE9kTHd4SXdUaXljS2Q5VVJYVDdKMWFCOVo3VTFYekZadTJ6SERHZXNKcENWRXlpSjZ0VlJsT2ZMbzZyZU11YW9tbEZKa2NYSk1PZXdKVHF3VXZIeUgzTkRtcjY0Zg?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[오전장] 11/30 코스피 +3.47%, 외국인 +8,909억 순매수",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlluRkJuRUFLbjRURUVPRkRUaXdxbHh6Q25GQzBWek5vdS1sWGtPaFNHSlNzSWhibTFLZzY0OVkzX09vVzBId1Y4NzhGeGpjNzF1RjZHbFZIbXdoMXZIQ1F3MW9FbUczZm1XRnlDQ3RPNWpxbWh5QlU4TmJQN1doNFRLMW9SelQ2UVVvZF9wbTA?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[서울데이터랩]코스피, 장 초반 5054.51로 급등…외국인 순매수에 반도체·자동차 강세",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85YmNLZUktMVAxT09zd0dQM1o0S2RuTG9JcG5UZVdYbGFkNlpxbmk2bFdDdjBtdU1mSnFuX2RmSkZTNjI0OHRzdDFwRzFYcnprLUNiOUV6R3dQSWxyc3BEdlBud3dHM1dJYnc0?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
       "title": "외인 7100억원대 순매수에 코스피 5100선 회복…하닉 7%대 강세 [fn오전시황]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OQU5mT25OQ1UyVzFuQm9INkp1RU1pbHc4V25xTnBacVRtSXptTVJNU0ZaVGtpVjhPX1lScnFZUWg0T1R0a3kwQUQwTWFoNDQwT2NBSi1oUDB6QQ?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
-      "title": "[특징주] 외국인 대한해운·SK하이닉스 순매수…기관은 미래에셋증권",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZVW9iMk91SjVSb0NzekdVemhqM09wU3RackRfcWUyVU1tX24tdkZFbHBWQVZHbzdERzFPVlB2Mkl5YjdWOHBpNTB4cXhqMi0wQVhoWWFGU0psZ28zNkp4MWs0UjhhZS1ZOHc?oc=5",
+      "title": "코스피 6% 급등…외국인 2.9조 쓸어담았다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oMkJxNFFMYjFCenVycHFxMVc5QnVZMmpvM2ZFUmhFZkRPOWg2ME0tOUZPV1lYMGk4djM2dnJyMmgwWjZiM1ZyNDhheTlHNnZGbGp5VlYtRHRSQdIBWEFVX3lxTFBZSzlFRmVybXR6M0doU1M3MVBLNWxkNHlNWXJwWVJTVU1qVGkxUVhBOUZDWkwzeks3ZVFkd0tldGRvNUl1Q2d0cFNtYVU5VjNVM1o5d3JCSUE?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 외인 '사자'에 3% 급등…4거래일 만에 '오천피' 탈환[개장시황]",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85elRSYlNUTTFnREJiakkyT3pKWjZwZVhCTHJRSXE5SlNPc0tyaEVTa29xeXhaRlBQQlpyZTZfOHRnQjdqQUNpUFcxYU9IZXZ0SjkxY25mdlFNZEU?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[개장시황] 코스피, 외국인 매수에 3%대 급등…5000선 회복",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSUGZ0SkczNDI5Q0lnX0ZELWVCOWVWdk1GUGFBOWFadGNPRE5jY2pSWTlSaFdUdmhUY1JneWJnQXRfX255Vzl4U2dIbl8xZ0dGLV9pQVFYQ2tXS2Q1NUZoWk5jSjZrMzVadklRck9VOGc?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "“내년 코스피 최대 7500…외국인 팔만큼 팔았다” [줍줍리포트]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SHpsSFFic3dHV3lLZlFfc2UtbHFtQXh0cWRiUEtpSUZaZ05UbXp4Slc1NG45ZWFvZlRoMVNEcWhseVZGZ1k4VXhSV2NGd2FVNkHSAVNBVV95cUxPTHAydVk1N01TZkc1Wm1icnN0Y0R2UVpTVlQ1T3RubFgwUWNSQnlvdUxxWUo5ODZUZlh6SW1yNzY3bng1QXpncU80aHFaYUdJWHIwdw?oc=5",
+      "date": "Sun, 29 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피 4.75% 급등에 매수 사이드카 발동…반도체·증권주 강세",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHZPaUFfMWRtQ2licnZyLUUwbzJ6OHpkUTZBSVBrNXp3ZEdoMGNKOXN3YUZSTC1vRXB2X1dtTXdWNkFGUC1PR0V0czFmSUNmaG4wSnkwX19WazJtMTlrR0E0MmxsZkR6RmRPN3Bad2lwNFNLSnd4UFJQUl9tNmhWdg?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 외국인 매수에 5100선 돌파…반도체주 강세",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJU2FaYlFGYXQ0QXpOS0kta1hMUURKeUYwTVRQcU1nMFA1U0kxTjlDaGZZTU9qRWs1VU0yb0wzc0pzYW95S1ZyVWJ2bVB6cEpkNGVsMNIBWEFVX3lxTFBKbGpjaFA5RmhBblNxNllpSGp1WUNDRGJGRXlXWWk5c3RpeDlQZlIteVJJc0NZcnl0WTkyMHhpVG1Zeml0R0d0bEtOelZBUmFJVHhLSDI5dGI?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "SK하이닉스 자사주 매입 확대·증안펀드 가동 기대…코스피 반등 이어갈까",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJbWs3V1JHMkJmSldFMHhHNXNuM2NyTExISUt6dzc4QWpuRFRsa0M1WFhiSTllSkN6UFMtdDFhRmtHQkhYSjUxX3RkdEsxQTVPd1BIb29HZUfSAVRBVV95cUxNaUJ4YWFmZHVXTlRTYVliOXBta2ZfNzVBVzF1S3piQlUydW1yZHdYM3NyTTZmS0FrN3BKT3g2TzFjVjJKTVlCWTJjQ1VhZGt4aXhpRW0?oc=5",
+      "date": "Sun, 29 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 외인 매수 '5000' 탈환...SK하닉 6%대 강세",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rS1RNem1CS01RenNwY1RINnBDSDVxZEdCSU1ocGs1Mks0aC1taUFzMkNBZzRleWU2NEkxTFhnUnRDX0RQdWpxQnN4SWZvUmZFcGJ2WHE2Y1l5QktIM3diTzYzaUVGTUZVa0M1MkRxbHFCWlRi?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
       "title": "[오늘의 증시] 코스피 5100선 돌파·코스닥 720선 안착…외국인 매수에 국내 증시 강세",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYWw5dmtZVU1pOWs4eFZHMVU1SDBFQlhsSm9LX2lyaEFNVjctc1pkbEJYc2UydTd1OTE4cnlrLTVVSUZ6bXZpbzRkYVhGZ0s4X2pTdXBKUXVoTmdVZGpWSk5WRHQ3Z2JvaDlaWmJn0gFyQVVfeXFMUFk2TmxwdVJVY3NlRzRVcEc5WDZJd0ZFNC1MLTNETnBtWXo4NFI5Q1RuWjdCZWM5NUNoRHFmRURTNXRsWjJmOXNlN29CUHMzeW1zbjdlY25XTWdlcTZCd2JQVTVIaUM1TjhhN2U5WlBiVjln?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZNk5scHVSVWNzZUc0VXBHOVg2SXdGRTQtTC0zRE5wbVl6ODRSOUNUblo3QmVjOTVDaERxZkVEUzV0bFoyZjlzZTdvQlBzM3ltc243ZWNuV01nZXE2QndiUFU1SGlDNU44YTdlOVpQYlY5Z9IBckFVX3lxTFBZNk5scHVSVWNzZUc0VXBHOVg2SXdGRTQtTC0zRE5wbVl6ODRSOUNUblo3QmVjOTVDaERxZkVEUzV0bFoyZjlzZTdvQlBzM3ltc243ZWNuV01nZXE2QndiUFU1SGlDNU44YTdlOVpQYlY5Zw?oc=5",
       "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 지난주 0.94% 상승했지만…하루 6%씩 출렁인 증시",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XODNWRTdtQlNrRlhjNlRpUEhGUWV6MExTSTVKdkgtUXBobTIweGl4U2xWYmFQZVdzOXNYcklEbGY5dkE?oc=5",
-      "date": "Sun, 29 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[개장시황] 코스피, 외국인 매수에 5000선 회복…SK하이닉스 6%대 상승",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yMVpObVdzdFZTUllUVHpPakJHUEZxWlpPV014MHdId1p0UmtqVXk3c2pUSldOcGFMMkRydW16TXBzOUF3T185cXZyMlNpd1Y5WUpXVENXTjJYemtCdFBVeHdtaVIxTnh6NjhRY3U4Zm5Ydw?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 증안펀드 기대감에 3%대 급등…장중 5,000선 탈환",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ydjVObVUxT0J2ODNtNWJxcHhOTjF6R2NaSnlNeUVsb0d2QXdoM1A2ek9LeDBZMWRKUWU0S2x1OWU1TmRCSi1fRV95RzZZU0lrc3VWTHZtVFRqd1g4SFlUQXhZeWloTm45WWhz?oc=5",
-      "date": "Sun, 29 Nov 2026"
     }
   ]
 }
