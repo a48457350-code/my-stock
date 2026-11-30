@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01 08:58 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-01 08:59 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-01 08:58 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-01 08:59 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 81,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 117건(호재 63 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 118건(호재 64 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -2661,7 +2661,7 @@
     }
   },
   "scannedTotal": 292,
-  "analyzedDetail": 84,
+  "analyzedDetail": 75,
   "regime": {
     "score": 87,
     "type": "bull",
@@ -2690,11 +2690,11 @@
       "pct": 6.79
     },
     "futNasdaq": {
-      "px": 27179.25,
+      "px": 27180.0,
       "pct": 0.29
     },
     "fxKrw": {
-      "px": 1325.45,
+      "px": 1325.35,
       "pct": -0.57
     }
   },
@@ -2910,15 +2910,6 @@
       "ev": 6.2
     },
     {
-      "code": "000150",
-      "name": "두산",
-      "market": "코스피",
-      "px": 633000.0,
-      "dayChg": 0.0,
-      "rs60": 95,
-      "ev": 4.5
-    },
-    {
       "code": "373220",
       "name": "LG에너지솔루션",
       "market": "코스피",
@@ -2944,33 +2935,6 @@
       "dayChg": 0.0,
       "rs60": 79,
       "ev": 2.9
-    },
-    {
-      "code": "095610",
-      "name": "테스",
-      "market": "코스닥",
-      "px": 91400.0,
-      "dayChg": 0.0,
-      "rs60": 70,
-      "ev": 2.0
-    },
-    {
-      "code": "131970",
-      "name": "두산테스나",
-      "market": "코스닥",
-      "px": 71900.0,
-      "dayChg": 0.0,
-      "rs60": 70,
-      "ev": 2.0
-    },
-    {
-      "code": "000500",
-      "name": "가온전선",
-      "market": "코스피",
-      "px": 244000.0,
-      "dayChg": 0.0,
-      "rs60": 65,
-      "ev": 1.5
     },
     {
       "code": "004990",
@@ -3016,15 +2980,6 @@
       "dayChg": 0.0,
       "rs60": 57,
       "ev": 0.7
-    },
-    {
-      "code": "000880",
-      "name": "한화",
-      "market": "코스피",
-      "px": 72800.0,
-      "dayChg": 0.0,
-      "rs60": 55,
-      "ev": 0.5
     }
   ],
   "news": [
@@ -3240,36 +3195,6 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RaHFuT2JQRnFhVHF0WDBUM3I5UHB1SjNNNHd0UTF1dkJacDJFbE5aZXgwbC1CLVNuRTZCV19pOUxzTW5yYUFNaDlWVjNvSzFWS0tCdlVmM1ZkRDhq?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[키-리포트] 미래에셋 \"카카오게임즈, 내년 매출 성장 기대\"",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NEhrbzJNZVpCNnV1TXVNN1U3amk1bnFvT05mZVlvSWZmdjZZbUQtQjFsLXV1b056bjFBZDVaRWNYYkg1SlNjd3Jyc25BWkloeXl3RUtzOUVxWEgyVE55c0xTVGhKd2U4WjZF?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[오늘의 증권가 콜] 올리브영 성장 둔화에…CJ 목표가 내린 증권가",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVHdnYmZsaWZSRDI0bW41TmFNcDVOUFYwd2x6RU1qdnpxMjlSdTgxeTZOdlJxYTFGeWtDYkpzZ1pBT3l5YlFmdGNuQUo3MmdvaGJIRjk3TWUydw?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "삼성증권, 발행어음 연매출 1000억·주주환원율 50% 추진",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DOThqRWdkSGFHNVRWTlVOdmxzYjEzMFpyZGc5bm9fdXRTVC1TdWF4RWhieHFrQmZmR2o3R3lTZGhtdENxaUlFTlpONTJab2dsN0dSNDJ0cUV1eXdX?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[모닝 리포트] \"롯데지주, 바이오 성장·주주환원에 재평가 기대\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WRkZOV2xOOUItcW80bjdsSTBNSWlHMUtZaEUtaGZHVDNfNkk2dDNQZEVHYWRybUJDZnB3SlB0ZzlnS0EzVkNoZjlFM0tGbWtmZ1lvSkoyVVZqUHo1?oc=5",
       "date": "Mon, 30 Nov 2026"
@@ -3288,15 +3213,27 @@
     },
     {
       "src": "구글·리포트",
+      "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RaHFuT2JQRnFhVHF0WDBUM3I5UHB1SjNNNHd0UTF1dkJacDJFbE5aZXgwbC1CLVNuRTZCV19pOUxzTW5yYUFNaDlWVjNvSzFWS0tCdlVmM1ZkRDhq?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "[리포트 브리핑]한화, '주가 조정에도 ROE 개선 기대' 목표가 150,000원 - KB증권",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tNG1BeW5ZOU1MWHFzb2JoWjk3ZnVwS2NzdnBKdWM0Y1U0TlhTekpyLTl4c0tDbFVkenpRTExHUV9kNzJUcDZheGJGNFpqNEQ1RWlVWXFTRDNxVFFj?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeEU2dHBFMlhRRXNLaGtZcmdlbkYwTWZCcFQ1NWRBbHdWa3MyR0d0NFE2Vy1wYU9UNWFlSklDQzFzeUtFZFo0bjFsN0FqSlRwU0t5djVNOVZNamRk?oc=5",
-      "date": "Sun, 29 Nov 2026"
+      "title": "삼성증권, 발행어음 연매출 1000억·주주환원율 50% 추진",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DOThqRWdkSGFHNVRWTlVOdmxzYjEzMFpyZGc5bm9fdXRTVC1TdWF4RWhieHFrQmZmR2o3R3lTZGhtdENxaUlFTlpONTJab2dsN0dSNDJ0cUV1eXdX?oc=5",
+      "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
@@ -3314,42 +3251,6 @@
       "src": "구글·리포트",
       "title": "허태수 \"제조업 초격차, AI 현장 확산 속도에 달렸다\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Tdlc5WVMxYUJUaW5oSzFLLUs3QkhRNkZVbGM1Y05pNG55Y1oxR3dPLU9obXJfbks5N0F3TlYtZlJsVVJ1Z2xlMHAzOEN2Z01BTXJ3NGdGVGVsa1Ex?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[리포트 브리핑]포스코인터내셔널, '2026 인니팜사업 밸류데이 후기' 목표가 105,000원 - 하나증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TLVpKX0FiZGVwZlBvaWxqenI5NlE0YUJzZzVYN2dqNmtVaUVQWmV5d2RTSC0tUE1VU29CbWxWNnJieDJRdTBTazc4NUJRZGo1Rko0RTI5TGhRODhX?oc=5",
-      "date": "Sun, 29 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "현대코퍼레이션그룹, 정두선 부사장 사장 승진…신사업·해외사업 총괄",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRGRaNkxKeVY2bGVIaTd4eTcxc2JfWHhGT1poblp2Q2xsdGRVaXJhSHBORzNqeGU3djhKUk41ZWRWc2F6WktNY2JyNmJla3AzWWo2RkNOb3FrcjFH?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[장중수급포착] 두산퓨얼셀, 외국인 17일 연속 순매수행진... 주가 +5.95%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41MTNxaWhDUEV1TU1ra2dmTndKT1BmT2lISTZqOERjNUlCMjZzbU9VazRJVnIzcVFOOG5xOVQxU0ptX29oWWlzR0lmSnJ4VFJJaDJHUkY5b0s3NzBE?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[장중수급포착] 두산테스나, 외국인/기관 동시 순매수… 주가 +8.28%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GQlJFOWMzSlVOaGJlRkxKYVJmaF9JYWtHSVIwODRjS0lDSGpqYkx5R3RHZ0R1aXZnb2FCZHg0ci1faVUtNFA0c0NfRUJ6Tk8tWU01MlY3UVJ3UVRV?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[장중수급포착] 가온전선, 외국인/기관 동시 순매수… 주가 +16.59%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yaWFUdVdDWmRBMl9FaXBXM1BvY1VIUTlOZzdXV1BuNFhPWDFCaVNjaXViRGViTWVmUVk0SFd3YUwzVDR4SUJQbERDZTN2LVlCZmRhcU9jdWtIMDg5?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "\"이럴 거면 나도 애널리스트 하겠다\" 증권사 목표주가 10건 중 9건 '뒷북' 개미들 분통",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OREQwN0V1V2xua1FOekFXX1FUZlgyazJmdkNMcnM4b0k4R1ZzOURURmcyanl0NlV1LTQ2OGJjNVh0SnNzY2xvNVY4RWx3Q0dTVnlWempsN0tKcUVEN0lHZ2Q1NTMwRXZGZi1TdA?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3506,6 +3407,30 @@
       "src": "구글·수급",
       "title": "외국인 순매수에 코스피 5000선 재진입…장초반 2%↑",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PYm41c0NORjJEWDZ5ZUxUYWRuYmo3WlludElmR2VuUVp1NVc3N01mZUFZNFhVeW9ORkt6aC12LVhfM2xIaVk5Ykx4UEU0RTllTmJqQ0VVM2Z1WEZJdUFFUlgyMmdVSUtfSkFWYnNJYm0zT0dm?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 외국인 매수·증안펀드 기대에 3%대 급등…‘5천피’ 회복",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yTXlHLV9DLXFrdjFKZlFDS0pITFYwaFpPRXVUTjN2M1hMdmhnRUFMVGxjOGs4azBveTBnZ2dnRlpMZ01MS3lISFU5SWY3Qnd2cFRONTRxVF9yZUNRbFA3NGJuaXJEb3haNXAzOFNwd3nSAXRBVV95cUxQbWw0VzdMVlVEX1FZaXcyNjRaM0d2U1p3ZnVmTTdPSV9JOUJkS3NrTkNpa0xpWUNteVZCcldxeUtsVDgtZmh5dFNFRDFJQXNOcU5zalYybTBCZDcxeFczd0k4V3hoZmcyTmpUbEpfeWdNQTNaVg?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QME5vVjc3NnVFVURuMzFyRVhyNTQ0dmhJVl85LU9Dc2RyZWYxY29qSldGcG4tWGxvZlJub1d1enM2cFAtNFcwWVdjcXBnSkFLS0FmOEZMMC1PNkxsc2QwUdIBYEFVX3lxTE9QME5vVjc3NnVFVURuMzFyRVhyNTQ0dmhJVl85LU9Dc2RyZWYxY29qSldGcG4tWGxvZlJub1d1enM2cFAtNFcwWVdjcXBnSkFLS0FmOEZMMC1PNkxsc2QwUQ?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[마감시황] 외국인 2.9조 '사자'에 코스피 5200선 돌파…삼전·닉스 불기둥",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qb01ldkZVQzZSZEJjeGRpMXpuRUY2Y2dPOUhTM05JWFVORll1NzRPREo1SGlDUVVDck5ueGlsVGZWVS1ZamtTcEQ3elRRcUMzY3JObkhFSWNJUnZ6c0NrbXM5dHdNOXp5YXdpa3VFSmk?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피 6% 급등…외국인 2.9조 쓸어담았다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oMkJxNFFMYjFCenVycHFxMVc5QnVZMmpvM2ZFUmhFZkRPOWg2ME0tOUZPV1lYMGk4djM2dnJyMmgwWjZiM1ZyNDhheTlHNnZGbGp5VlYtRHRSQdIBWEFVX3lxTFBZSzlFRmVybXR6M0doU1M3MVBLNWxkNHlNWXJwWVJTVU1qVGkxUVhBOUZDWkwzeks3ZVFkd0tldGRvNUl1Q2d0cFNtYVU5VjNVM1o5d3JCSUE?oc=5",
       "date": "Mon, 30 Nov 2026"
     }
   ]
