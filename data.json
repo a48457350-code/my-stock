@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01 08:14 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-01 08:58 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-01 08:14 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-01 08:58 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 81,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 114건(호재 62 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 117건(호재 63 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -29,6 +29,44 @@
     },
     "picks": [
       {
+        "code": "GOOGL",
+        "name": "알파벳(구글)",
+        "sector": "빅테크·AI",
+        "px": 295.16,
+        "dayChg": 7.35,
+        "slPx": 277.45,
+        "tpPx": 330.58,
+        "posTags": [
+          "강세 모멘텀"
+        ],
+        "why": [
+          "미국 실시간 기사 4건 포착: 강세 모멘텀",
+          "핵심 기사: Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+          "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
+        ],
+        "score": 99,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+            "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss",
+            "date": "Mon, 30 Nov 2026"
+          },
+          {
+            "src": "US·Movers",
+            "title": "US Stocks Shake Off AI Selloff to Close Broadly Higher; Alphabet Surges Over 7% to Lead Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91UHV6VFUwblBQUUFYVWtjUEVnSnhDS1BWaVNBS1VyaF80SjhfLWE3cEV4TU1KN25qREhMSFJ2cUlwdFFnX2NpRGZSRU5jMXdQOVZOMnRwRnRua1RQVlJSc2tFeU9tYU5RLWJMeUVPTGxIRHMzOUE?oc=5",
+            "date": "Mon, 30 Nov 2026"
+          },
+          {
+            "src": "US·Movers",
+            "title": "Anthropic Rallies 12%, Alphabet Jumps 6% as AI Rebound Rolls On: Stock Market Today",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUlyM2VYTGRFaUdyeXVWNDltb19JSG9wVjg5bGxPamVQRmoxWWpFeFRrU0E4cE1PUmZUT0gxeXhNR0NzWXlITTI2dW9WbEJZNEV1UWFnVDhyV2l5NU9zMlRXVFRJaTNRSmtuQWxfRndWa1lSV2JKM0psd0s5ZkF3a2p5bVpjaTVMQm5KZzVRRC1kSjlQamMwUEVhYWlSX3VjY1VxUmI3MmpaeUJ4NmlGS2E0TnlSU3AwMDdv?oc=5",
+            "date": "Mon, 30 Nov 2026"
+          }
+        ]
+      },
+      {
         "code": "NVDA",
         "name": "엔비디아",
         "sector": "AI·반도체",
@@ -42,7 +80,7 @@
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 10건 포착: 강세 모멘텀, AI·수주·환원, 실적 서프라이즈",
+          "미국 실시간 기사 9건 포착: 강세 모멘텀, AI·수주·환원, 실적 서프라이즈",
           "핵심 기사: Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
           "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
         ],
@@ -82,7 +120,7 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 5건 포착: 실적 서프라이즈, 강세 모멘텀, AI·수주·환원",
+          "미국 실시간 기사 4건 포착: 실적 서프라이즈, 강세 모멘텀, AI·수주·환원",
           "핵심 기사: Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
           "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
         ],
@@ -95,15 +133,15 @@
             "date": "Mon, 30 Nov 2026"
           },
           {
-            "src": "WallSt·PT",
-            "title": "PANW Stock Quote Price and Forecast",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzclk0NWZYRDUtNy10Y3JqeU1CTUZCQ3VkQlJJUTVRajlaNWE0cE53WlMwRFV5bzNta1lfS2xJTVdLVjA0M3E2cVJxbzU2R2Vq?oc=5",
-            "date": "Sun, 29 Nov 2026"
-          },
-          {
             "src": "CNBC·US",
             "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
             "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
+            "date": "Thu, 19 Nov 2026"
+          },
+          {
+            "src": "CNBC·US",
+            "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age",
+            "url": "https://www.cnbc.com/investingclub/2026/11/18/palo-alto-surges-as-all-signs-point-to-cybersecurity-need-in-the-ai-age.html",
             "date": "Thu, 19 Nov 2026"
           }
         ]
@@ -117,10 +155,11 @@
         "slPx": 388.91,
         "tpPx": 463.38,
         "posTags": [
-          "강세 모멘텀"
+          "강세 모멘텀",
+          "월가 목표가 상향"
         ],
         "why": [
-          "미국 실시간 기사 5건 포착: 강세 모멘텀",
+          "미국 실시간 기사 6건 포착: 강세 모멘텀, 월가 목표가 상향",
           "핵심 기사: Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
           "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
         ],
@@ -134,52 +173,14 @@
           },
           {
             "src": "Yahoo·US",
-            "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
-            "url": "https://www.cryptoprowl.com/releases/spacex-and-tesla-near-record-merger-that-would-combine-30000-bitcoin-8150?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "Yahoo·US",
             "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
             "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
             "date": "Mon, 30 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "GOOGL",
-        "name": "알파벳(구글)",
-        "sector": "빅테크·AI",
-        "px": 295.16,
-        "dayChg": 7.35,
-        "slPx": 277.45,
-        "tpPx": 330.58,
-        "posTags": [
-          "강세 모멘텀"
-        ],
-        "why": [
-          "미국 실시간 기사 3건 포착: 강세 모멘텀",
-          "핵심 기사: Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-          "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
-        ],
-        "score": 95,
-        "news": [
+          },
           {
             "src": "Yahoo·US",
-            "title": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-            "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "US·Movers",
-            "title": "Anthropic Rallies 12%, Alphabet Jumps 6% as AI Rebound Rolls On: Stock Market Today",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUlyM2VYTGRFaUdyeXVWNDltb19JSG9wVjg5bGxPamVQRmoxWWpFeFRrU0E4cE1PUmZUT0gxeXhNR0NzWXlITTI2dW9WbEJZNEV1UWFnVDhyV2l5NU9zMlRXVFRJaTNRSmtuQWxfRndWa1lSV2JKM0psd0s5ZkF3a2p5bVpjaTVMQm5KZzVRRC1kSjlQamMwUEVhYWlSX3VjY1VxUmI3MmpaeUJ4NmlGS2E0TnlSU3AwMDdv?oc=5",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "US·Movers",
-            "title": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5",
+            "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
+            "url": "https://www.cryptoprowl.com/releases/spacex-and-tesla-near-record-merger-that-would-combine-30000-bitcoin-8150?.tsrc=rss",
             "date": "Mon, 30 Nov 2026"
           }
         ]
@@ -214,38 +215,6 @@
             "title": "Cerebras pops after beating on quarterly revenue and announcing Microsoft deal",
             "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
             "date": "Fri, 13 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "JPM",
-        "name": "JP모건",
-        "sector": "금융",
-        "px": 322.31,
-        "dayChg": -0.2,
-        "slPx": 302.97,
-        "tpPx": 360.99,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 2건 포착: 월가 목표가 상향",
-          "핵심 기사: JPMorgan Chase & Co. (JPM) is Officially the #15 Stock Among Hedge Funds",
-          "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
-        ],
-        "score": 86,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "JPMorgan Chase & Co. (JPM) is Officially the #15 Stock Among Hedge Funds",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-officially-224616709.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "Kroger (NYSE:KR) Stock Price Target Raised at JPMorgan Chase & Co.",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRy1uQ2Q4ZzJpWDhGdS16UEZBZUlyeURZLS1uM3FsUzh6Q2EtWjYydFJoa0FqZFcwOTNSWEYtZnZDSFNGWWZHbE1vWlU1WnZMdjJXeHEzNjdYZTB4cHNIVjk5OVZwTFNUUWROWjZjLTVtbEFSTnNDN0I1dzhEdnd2cEM2Znctd214UG9TMkNSWldGaHIxVy1kQkJIZk8tYm9tLU90ZUNKazItV0MwaUN3blAzUEpnakE2NEdHbW9MTGw?oc=5",
-            "date": "Mon, 30 Nov 2026"
           }
         ]
       },
@@ -403,18 +372,12 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 기사: SoftBank swings to $7 billion loss after U.S. data center hit and Intel share decline",
           "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
         ],
-        "score": 74,
+        "score": 69,
         "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
-            "url": "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "SoftBank swings to $7 billion loss after U.S. data center hit and Intel share decline",
@@ -523,7 +486,7 @@
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 10건 포착: 강세 모멘텀, AI·수주·환원, 실적 서프라이즈",
+          "미국 실시간 기사 9건 포착: 강세 모멘텀, AI·수주·환원, 실적 서프라이즈",
           "핵심 기사: Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
           "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
         ],
@@ -579,38 +542,6 @@
             "title": "Cerebras pops after beating on quarterly revenue and announcing Microsoft deal",
             "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
             "date": "Fri, 13 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "JPM",
-        "name": "JP모건",
-        "sector": "금융",
-        "px": 322.31,
-        "dayChg": -0.2,
-        "slPx": 302.97,
-        "tpPx": 360.99,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 2건 포착: 월가 목표가 상향",
-          "핵심 기사: JPMorgan Chase & Co. (JPM) is Officially the #15 Stock Among Hedge Funds",
-          "미국 지수 반영: S&P500 +0.65% · 나스닥 +1.45% · 필라반도체 +2.74%"
-        ],
-        "score": 86,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "JPMorgan Chase & Co. (JPM) is Officially the #15 Stock Among Hedge Funds",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-officially-224616709.html?.tsrc=rss",
-            "date": "Mon, 30 Nov 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "Kroger (NYSE:KR) Stock Price Target Raised at JPMorgan Chase & Co.",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRy1uQ2Q4ZzJpWDhGdS16UEZBZUlyeURZLS1uM3FsUzh6Q2EtWjYydFJoa0FqZFcwOTNSWEYtZnZDSFNGWWZHbE1vWlU1WnZMdjJXeHEzNjdYZTB4cHNIVjk5OVZwTFNUUWROWjZjLTVtbEFSTnNDN0I1dzhEdnd2cEM2Znctd214UG9TMkNSWldGaHIxVy1kQkJIZk8tYm9tLU90ZUNKazItV0MwaUN3blAzUEpnakE2NEdHbW9MTGw?oc=5",
-            "date": "Mon, 30 Nov 2026"
           }
         ]
       },
@@ -758,14 +689,20 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
         "src": "Yahoo·US",
         "title": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
         "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -824,14 +761,14 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+        "title": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss",
+        "title": "Stock Picks That Billionaires Love",
+        "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -842,14 +779,8 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/point72-makes-big-bet-nvidia-214729156.html?.tsrc=rss",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
-        "url": "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss",
+        "title": "Why Moving Fast is the Secret",
+        "url": "https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4?.tsrc=rss",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -890,6 +821,12 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Rio Tinto raised to Buy at UBS after AI-driven selloff (RIO:NYSE)",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYm5ibDFMZEhnbDdWdEx6OG1EenVMSV9LOFdjVFZwaUdVTm1Nb1kwRnhKYzFXUlozeXU1MGoxY1UzY1hVamZJR0VZMGdmOS1OSjdJWG9NWUFUbUd2SENWNVNEMGRxMFNCbkpZT2JSNkdPdUZSQ05KRTVENkxHdlRxX3UyNEE1V3N5eXhieTdfckp5bHVpVHdj?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30?",
         "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc0x4YnpuSlVQUnlrcno2VGVOTTdsWnlCbVBNMjl2SnFXc3I5OElHUjhGUEcwVmFVRGJSaG1qWjg0Y1RPbzBLSHVld1JDNF9vVlBISGxvOURKMVpKTmxtU3hDSEkwV25uRGxwVkdBUEQySWMyU3E1VzZ1c3A2LVM0bnhHRjdoMTloeVlUaG5HcUNaZC1NVUk2d21rSmlCRVZPVlMxMlhFZ1psUzNGZXZhYksxV1hZX1IwWjFaaW84aWJpS1BIZXdFdmIwVldqT2JaZlJkRXVib3l0MTlmcEtVMldSVlVpU2RaS2lmVWt4VmpCZ2tsVFdwejdpSUtKV3c?oc=5",
         "date": "Mon, 30 Nov 2026"
@@ -898,12 +835,6 @@
         "src": "WallSt·PT",
         "title": "Ashland Inc. Stock 12‑Month Price Target Raised to $82.67, Implies 16% Upside",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDZWajdIeEZKbEtXNkJ1RjlKU1lIMDFOSFFiNERqXzVsT0pEeW8yeXZ5NkJvUjVRRHUzRWJpY1p0dmNBaVdiVm51dm5OdnMwV1l6VVlMcEc3OUd5V3Bnb3Z4MkpWM2RiQ19NeEsxX19RX2I3aGV6Z2dzaVdSVkRNVENxWnFpSjRCQU5sOEZMQXpJNmRHQ19FQnR3NkZtcEg1U3hWclBrTnpmWXBJWjBBeHlBX2pkTWVWQ0JFRDVoWEZsemVfYmdhYVhYUmFtb0h1?oc=5",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Wolverine upgraded by Argus with a new price target",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTd0elB6bWRIZHRnV0MyU25kelZJMHE1WTFnSlZpMjc3eXM3TWpPejlGaENKY0VxTzVWYjhId3ZEcW5WcTBFN1gxd2xEcS1NZ0hhejljYk9JMGR4NUR0bGhNdERNX0R0TWZPRUxDSEV1TWpnb2dRWUg2SURhVjhqNnE1RW1xT1VTeE1jbkVubWRxckdjbEVjR2N3?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -938,8 +869,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "AutoZone stock price target raised to $3,850 by TD Cowen on comp acceleration outlook",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEZfVm1NZmJ1ck9OVnRKTDU2cWtRVXB6ems0Sld4U1g1VVlhNW9JSmV5eGxrOXBsVGw5Z1BhdWx1VFIxNEJoUlVXMENpbEY1ZXUzX2VRT2h5S3hIRDlWWFVwaGFFRVpyYnVBQ0JFWDU3cWJTandYZVFjRDd0NVBlSF9VSF9WN1c5dk1wUFZPS2JKNGs1M1UxdzRBOU9ITkJ4Qjl5SEU2V1BrcGkxZnJqNUMwT1FETGhzMmpISEw5dHhmdDRUOEttNmtrWjdWZ0wyenJlRy10MkktYnc?oc=5",
+        "title": "ULTA Beauty stock price target raised to $710 by Piper Sandler ahead of earnings",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYko4cTRVWmh6OWs1X2dzT3hxelhXN2tpU1FZTFRBT0ppZnItMjVpeHNWZGk1QmY4b1FfYnpydWN2ZWhLVmpvRTl1azA0UWNmZ1k4SDZ6S2dYaUxKQmhydHNDMmw5X1MyUXlaUHRXcnIzM1EtLUY4REdCQmlZX1E4cWxmRlpFNjNsODRGWTg1TF84SGhRMGFnTVdQTUp2SlgzZmlSZ2ZjMzlSekhtZnM2ajJYT0xpOXdCYUVoR2lmd1BNNmFkYlNRb3ltd2ViLUVDQmtXMkZB?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -950,8 +881,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Goldman Sachs stock rating upgraded to Buy by UBS on capital markets outlook",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEhJRnpmcVdGbzhxdzF2bzJLWXFsZFdrWkRPS3Jsd1lYVjJHUXN1RFZ4S3pIc2JqZDFNNDJiTjFZd0JNbnVrM29HZGdHTlozdHQyQTh3eUZGc0c1eW5iSmxQX25mSmM4dDNmSS1SR3REYnZQREJOZk53N2tuOU8zWFczS1R1ZnJ5dm1kUnktSzJ1UF93eTUzcVJJNjFkRnFsMWVPTjBoRXhCOENvN1VfbWZONGN2a1BwQ1Y3NjlYaHRFZGlYbUpaSE4tTkdTeW9heUE?oc=5",
+        "title": "AutoZone stock price target raised to $3,850 by TD Cowen on comp acceleration outlook",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEZfVm1NZmJ1ck9OVnRKTDU2cWtRVXB6ems0Sld4U1g1VVlhNW9JSmV5eGxrOXBsVGw5Z1BhdWx1VFIxNEJoUlVXMENpbEY1ZXUzX2VRT2h5S3hIRDlWWFVwaGFFRVpyYnVBQ0JFWDU3cWJTandYZVFjRDd0NVBlSF9VSF9WN1c5dk1wUFZPS2JKNGs1M1UxdzRBOU9ITkJ4Qjl5SEU2V1BrcGkxZnJqNUMwT1FETGhzMmpISEw5dHhmdDRUOEttNmtrWjdWZ0wyenJlRy10MkktYnc?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -962,8 +893,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Tiziana Life Sciences stock price target raised by BTIG on MSA trial data",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnFHOGFxZk9ISnl4QmZaeWJoWVdZbWwtNE44LTZsekpHTUdOdkJiS1RqakpENy10UDkzRkFTeFBjWFZQQUU1NVRoMmd6Rm9SelJHTmUySFloSkNVdjNSZFQwVXRlenBmbEozTkVVay1Bb21aQjFzaVFrRW02TlZybXJsdkh2SDNjd0xSd2hNbHoxR3VXbnpMYkdiQ0dEcEg5dHI1VkF0RTdtVUZEUFQzbnJ2MzV3QllNMWl3dGFmZXF4XzlTTnZiM2toeDNpbEk?oc=5",
+        "title": "Goldman Sachs stock rating upgraded to Buy by UBS on capital markets outlook",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEhJRnpmcVdGbzhxdzF2bzJLWXFsZFdrWkRPS3Jsd1lYVjJHUXN1RFZ4S3pIc2JqZDFNNDJiTjFZd0JNbnVrM29HZGdHTlozdHQyQTh3eUZGc0c1eW5iSmxQX25mSmM4dDNmSS1SR3REYnZQREJOZk53N2tuOU8zWFczS1R1ZnJ5dm1kUnktSzJ1UF93eTUzcVJJNjFkRnFsMWVPTjBoRXhCOENvN1VfbWZONGN2a1BwQ1Y3NjlYaHRFZGlYbUpaSE4tTkdTeW9heUE?oc=5",
         "date": "Mon, 30 Nov 2026"
       },
       {
@@ -2730,7 +2661,7 @@
     }
   },
   "scannedTotal": 292,
-  "analyzedDetail": 78,
+  "analyzedDetail": 84,
   "regime": {
     "score": 87,
     "type": "bull",
@@ -2759,11 +2690,11 @@
       "pct": 6.79
     },
     "futNasdaq": {
-      "px": 27156.25,
-      "pct": 0.21
+      "px": 27179.25,
+      "pct": 0.29
     },
     "fxKrw": {
-      "px": 1325.44,
+      "px": 1325.45,
       "pct": -0.57
     }
   },
@@ -2776,20 +2707,27 @@
       "dayChg": 0.0,
       "slPx": 77045,
       "tpPx": 89210,
-      "ev": 1.5,
-      "winRate": 65,
+      "ev": 6.2,
+      "winRate": 95,
       "rs60": 0.0,
       "tradingVal": 0,
       "posTags": [
+        "증권사 매수",
         "주주환원"
       ],
       "why": [
-        "실시간 뉴스 1건 포착: 주주환원",
-        "핵심 기사: 삼성증권, 발행어음 연매출 1000억·주주환원율 50% 추진",
-        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.21% · 네 마녀의 날 D-9 (12/10)"
+        "실시간 뉴스 2건 포착: 증권사 매수, 주주환원",
+        "핵심 기사: [모닝 리포트] \"증권업종, 삼성증권 밸류업이 더한 상승 동력…'비중확대' 유지\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.29% · 네 마녀의 날 D-9 (12/10)"
       ],
-      "score": 65,
+      "score": 112,
       "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"증권업종, 삼성증권 밸류업이 더한 상승 동력…'비중확대' 유지\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vSWdabVFmMTBNTDRtSXRSMjhaYzhvMEFBek1kNlR0cVhsYy0xMzZHdUlJcHRRMWdncGhnMW5BWTNhZHBkODdUM1hMbHVsblAxVUFtcndETS1qbEpm?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        },
         {
           "src": "구글·리포트",
           "title": "삼성증권, 발행어음 연매출 1000억·주주환원율 50% 추진",
@@ -2802,6 +2740,120 @@
         "level": "normal",
         "badge": "💎 추격 전 눌림 구간",
         "reason": "아직 급등 전(+0.0%) · 거래대금 0억 · 기관 순매수",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      }
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "market": "코스피",
+      "px": 321000.0,
+      "dayChg": 0.0,
+      "slPx": 304950,
+      "tpPx": 353100,
+      "ev": 2.9,
+      "winRate": 79,
+      "rs60": 0.0,
+      "tradingVal": 0,
+      "posTags": [
+        "증권사 매수",
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 1건 포착: 증권사 매수, 강세·모멘텀",
+        "핵심 기사: [모닝 리포트] \"LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.29% · 네 마녀의 날 D-9 (12/10)"
+      ],
+      "score": 79,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1peXQ0OURwVGgxLXhqMjNLd1dOTzdIRFBxaUVEYlRrRk8tZkZFZUZkZHY0Z3dMcUxKZjRXcWN2c24ydV9iYm5UN2N1dHk3b1ViSkROOFdUWmljVmlE?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ],
+      "flowLabel": "기관 순매수",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.0%) · 거래대금 0억 · 기관 순매수",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      }
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "market": "코스피",
+      "px": 470500.0,
+      "dayChg": 0.0,
+      "slPx": 446975,
+      "tpPx": 517550,
+      "ev": 2.9,
+      "winRate": 79,
+      "rs60": 0.0,
+      "tradingVal": 0,
+      "posTags": [
+        "증권사 매수",
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 1건 포착: 증권사 매수, 강세·모멘텀",
+        "핵심 기사: [모닝 리포트] \"삼성SDI, 북미 ESS 고성장 수혜…배터리 최선호주\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.29% · 네 마녀의 날 D-9 (12/10)"
+      ],
+      "score": 79,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"삼성SDI, 북미 ESS 고성장 수혜…배터리 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPekZkS2hjTDVVMkRHQl9XSUhTa0xpb25jNUd3NmVzeXBMTDgxODl6eDd4MHltYlpTdi01RERkeU1RS2dqRlpfNFBESk15RGVRMFFBTzV1N0dXa0F6?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ],
+      "flowLabel": "외인·기관 쌍끌이",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.0%) · 거래대금 0억 · 외인·기관 쌍끌이",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      }
+    },
+    {
+      "code": "003550",
+      "name": "LG",
+      "market": "코스피",
+      "px": 94300.0,
+      "dayChg": 0.0,
+      "slPx": 89585,
+      "tpPx": 103730,
+      "ev": 2.9,
+      "winRate": 79,
+      "rs60": 0.0,
+      "tradingVal": 0,
+      "posTags": [
+        "증권사 매수",
+        "강세·모멘텀"
+      ],
+      "why": [
+        "실시간 뉴스 1건 포착: 증권사 매수, 강세·모멘텀",
+        "핵심 기사: [모닝 리포트] \"LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지\"",
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.29% · 네 마녀의 날 D-9 (12/10)"
+      ],
+      "score": 79,
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1peXQ0OURwVGgxLXhqMjNLd1dOTzdIRFBxaUVEYlRrRk8tZkZFZUZkZHY0Z3dMcUxKZjRXcWN2c24ydV9iYm5UN2N1dHk3b1ViSkROOFdUWmljVmlE?oc=5",
+          "date": "Mon, 30 Nov 2026"
+        }
+      ],
+      "flowLabel": "외국인 순매수",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.0%) · 거래대금 0억 · 외국인 순매수",
         "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
       }
     },
@@ -2823,7 +2875,7 @@
       "why": [
         "실시간 뉴스 1건 포착: 주주환원",
         "핵심 기사: [모닝 리포트] \"롯데지주, 바이오 성장·주주환원에 재평가 기대\"",
-        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.21% · 네 마녀의 날 D-9 (12/10)"
+        "선물·만기 반영: 코스피선물 +6.79% · 나스닥선물 +0.29% · 네 마녀의 날 D-9 (12/10)"
       ],
       "score": 65,
       "news": [
@@ -2849,6 +2901,15 @@
   "nxt": [],
   "rankedTable": [
     {
+      "code": "016360",
+      "name": "삼성증권",
+      "market": "코스피",
+      "px": 81100.0,
+      "dayChg": 0.0,
+      "rs60": 112,
+      "ev": 6.2
+    },
+    {
       "code": "000150",
       "name": "두산",
       "market": "코스피",
@@ -2858,13 +2919,40 @@
       "ev": 4.5
     },
     {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "market": "코스피",
+      "px": 321000.0,
+      "dayChg": 0.0,
+      "rs60": 79,
+      "ev": 2.9
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "market": "코스피",
+      "px": 470500.0,
+      "dayChg": 0.0,
+      "rs60": 79,
+      "ev": 2.9
+    },
+    {
+      "code": "003550",
+      "name": "LG",
+      "market": "코스피",
+      "px": 94300.0,
+      "dayChg": 0.0,
+      "rs60": 79,
+      "ev": 2.9
+    },
+    {
       "code": "095610",
       "name": "테스",
       "market": "코스닥",
       "px": 91400.0,
       "dayChg": 0.0,
-      "rs60": 75,
-      "ev": 2.5
+      "rs60": 70,
+      "ev": 2.0
     },
     {
       "code": "131970",
@@ -2874,15 +2962,6 @@
       "dayChg": 0.0,
       "rs60": 70,
       "ev": 2.0
-    },
-    {
-      "code": "016360",
-      "name": "삼성증권",
-      "market": "코스피",
-      "px": 81100.0,
-      "dayChg": 0.0,
-      "rs60": 65,
-      "ev": 1.5
     },
     {
       "code": "000500",
@@ -2908,8 +2987,8 @@
       "market": "코스피",
       "px": 191700.0,
       "dayChg": 0.0,
-      "rs60": 57,
-      "ev": 0.7
+      "rs60": 62,
+      "ev": 1.2
     },
     {
       "code": "009150",
@@ -2937,9 +3016,36 @@
       "dayChg": 0.0,
       "rs60": 57,
       "ev": 0.7
+    },
+    {
+      "code": "000880",
+      "name": "한화",
+      "market": "코스피",
+      "px": 72800.0,
+      "dayChg": 0.0,
+      "rs60": 55,
+      "ev": 0.5
     }
   ],
   "news": [
+    {
+      "src": "매일경제",
+      "title": "“정제제품 공급 병목이 마진 지지”…메리츠증권, S-Oil 목표주가 13만원으로 상향",
+      "url": "https://www.mk.co.kr/news/stock/12222316",
+      "date": "Tue, 01 Dec 2026"
+    },
+    {
+      "src": "매일경제",
+      "title": "AI 해킹 사회 이슈되자 보안주 불기둥 뿜었다",
+      "url": "https://www.mk.co.kr/news/business/12222314",
+      "date": "Tue, 01 Dec 2026"
+    },
+    {
+      "src": "매일경제",
+      "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
+      "url": "https://www.mk.co.kr/news/stock/12222313",
+      "date": "Tue, 01 Dec 2026"
+    },
     {
       "src": "매일경제",
       "title": "LSK아이로봇, AI 주방 설계 자동화 플랫폼 개발…CAD 설계 사업 확장",
@@ -3103,21 +3209,15 @@
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "src": "매일경제",
-      "title": "상장폐지 규정 완화에…형지엘리트·한성기업 ‘상한가’",
-      "url": "https://www.mk.co.kr/news/stock/12221658",
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"증권업종, 삼성증권 밸류업이 더한 상승 동력…'비중확대' 유지\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vSWdabVFmMTBNTDRtSXRSMjhaYzhvMEFBek1kNlR0cVhsYy0xMzZHdUlJcHRRMWdncGhnMW5BWTNhZHBkODdUM1hMbHVsblAxVUFtcndETS1qbEpm?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "src": "매일경제",
-      "title": "글로벌에스엠, 3분기 영업익 26억원…전년比 30.3%↑·순익 393% 급증",
-      "url": "https://www.mk.co.kr/news/stock/12221612",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "매일경제",
-      "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’",
-      "url": "https://www.mk.co.kr/news/stock/12221588",
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"반도체, 1월이 피크아웃 논쟁의 시금석\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHMFpJb0tXaEY5LXZXV3otdWlNeDFoUUttVWNLaWE4MGE4SkxMR2xBYzMxLTNoa0RLb3VXWFhJenBIelNVUXlCeGRzTUFZbm8tdGh6a05yMF9KQzh1?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3125,6 +3225,42 @@
       "title": "\"이럴 거면 목표주가 왜 내놓나\"…증권사 '뒷북'에 개미들 황당 [한경우의 돈 되는 데이터]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hZmJkLVVmUE5NaUVyOUFBYnIwUC1ZdHdsdnhGa3N6d3V2c3pDRWN4SjdrSnFoa0dXOE5JWUZhTzZMd0hmdHNac0tDbE54VTRKX0Jna2dYTkI0dw?oc=5",
       "date": "Sun, 29 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"삼성SDI, 북미 ESS 고성장 수혜…배터리 최선호주\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPekZkS2hjTDVVMkRHQl9XSUhTa0xpb25jNUd3NmVzeXBMTDgxODl6eDd4MHltYlpTdi01RERkeU1RS2dqRlpfNFBESk15RGVRMFFBTzV1N0dXa0F6?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1peXQ0OURwVGgxLXhqMjNLd1dOTzdIRFBxaUVEYlRrRk8tZkZFZUZkZHY0Z3dMcUxKZjRXcWN2c24ydV9iYm5UN2N1dHk3b1ViSkROOFdUWmljVmlE?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RaHFuT2JQRnFhVHF0WDBUM3I5UHB1SjNNNHd0UTF1dkJacDJFbE5aZXgwbC1CLVNuRTZCV19pOUxzTW5yYUFNaDlWVjNvSzFWS0tCdlVmM1ZkRDhq?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[키-리포트] 미래에셋 \"카카오게임즈, 내년 매출 성장 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NEhrbzJNZVpCNnV1TXVNN1U3amk1bnFvT05mZVlvSWZmdjZZbUQtQjFsLXV1b056bjFBZDVaRWNYYkg1SlNjd3Jyc25BWkloeXl3RUtzOUVxWEgyVE55c0xTVGhKd2U4WjZF?oc=5",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[오늘의 증권가 콜] 올리브영 성장 둔화에…CJ 목표가 내린 증권가",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVHdnYmZsaWZSRDI0bW41TmFNcDVOUFYwd2x6RU1qdnpxMjlSdTgxeTZOdlJxYTFGeWtDYkpzZ1pBT3l5YlFmdGNuQUo3MmdvaGJIRjk3TWUydw?oc=5",
+      "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
@@ -3152,15 +3288,15 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[오늘의 증권가 콜] 올리브영 성장 둔화에…CJ 목표가 내린 증권가",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVHdnYmZsaWZSRDI0bW41TmFNcDVOUFYwd2x6RU1qdnpxMjlSdTgxeTZOdlJxYTFGeWtDYkpzZ1pBT3l5YlFmdGNuQUo3MmdvaGJIRjk3TWUydw?oc=5",
+      "title": "[리포트 브리핑]한화, '주가 조정에도 ROE 개선 기대' 목표가 150,000원 - KB증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tNG1BeW5ZOU1MWHFzb2JoWjk3ZnVwS2NzdnBKdWM0Y1U0TlhTekpyLTl4c0tDbFVkenpRTExHUV9kNzJUcDZheGJGNFpqNEQ1RWlVWXFTRDNxVFFj?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "허태수 \"제조업 초격차, AI 현장 확산 속도에 달렸다\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Tdlc5WVMxYUJUaW5oSzFLLUs3QkhRNkZVbGM1Y05pNG55Y1oxR3dPLU9obXJfbks5N0F3TlYtZlJsVVJ1Z2xlMHAzOEN2Z01BTXJ3NGdGVGVsa1Ex?oc=5",
-      "date": "Mon, 30 Nov 2026"
+      "title": "[리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeEU2dHBFMlhRRXNLaGtZcmdlbkYwTWZCcFQ1NWRBbHdWa3MyR0d0NFE2Vy1wYU9UNWFlSklDQzFzeUtFZFo0bjFsN0FqSlRwU0t5djVNOVZNamRk?oc=5",
+      "date": "Sun, 29 Nov 2026"
     },
     {
       "src": "구글·리포트",
@@ -3176,9 +3312,9 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]두산테스나, 'LPU가 견인하는 성장' 목표가 100,000원 - 한화투자증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeEU2dHBFMlhRRXNLaGtZcmdlbkYwTWZCcFQ1NWRBbHdWa3MyR0d0NFE2Vy1wYU9UNWFlSklDQzFzeUtFZFo0bjFsN0FqSlRwU0t5djVNOVZNamRk?oc=5",
-      "date": "Sun, 29 Nov 2026"
+      "title": "허태수 \"제조업 초격차, AI 현장 확산 속도에 달렸다\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Tdlc5WVMxYUJUaW5oSzFLLUs3QkhRNkZVbGM1Y05pNG55Y1oxR3dPLU9obXJfbks5N0F3TlYtZlJsVVJ1Z2xlMHAzOEN2Z01BTXJ3NGdGVGVsa1Ex?oc=5",
+      "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·리포트",
@@ -3188,8 +3324,8 @@
     },
     {
       "src": "구글·리포트",
-      "title": "더블유게임즈, '더블유카지노' 시즌 콘텐츠 확대",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9idlQ5QUpscTJEdXlSdFZmUV9XZmpzaWt3bE5BWWNrclR4LU9SWEN1QkhIQkVJNzFseWFVNzRYdDQtYnBncGRNWjNZb3hoR1dTeW93Rm4wdGEtSkhF?oc=5",
+      "title": "현대코퍼레이션그룹, 정두선 부사장 사장 승진…신사업·해외사업 총괄",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRGRaNkxKeVY2bGVIaTd4eTcxc2JfWHhGT1poblp2Q2xsdGRVaXJhSHBORzNqeGU3djhKUk41ZWRWc2F6WktNY2JyNmJla3AzWWo2RkNOb3FrcjFH?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3202,18 +3338,6 @@
       "src": "구글·리포트",
       "title": "[장중수급포착] 두산테스나, 외국인/기관 동시 순매수… 주가 +8.28%",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GQlJFOWMzSlVOaGJlRkxKYVJmaF9JYWtHSVIwODRjS0lDSGpqYkx5R3RHZ0R1aXZnb2FCZHg0ci1faVUtNFA0c0NfRUJ6Tk8tWU01MlY3UVJ3UVRV?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "현대百, 칠레 몬테스와 와인 공동 개발…4000병 한정 판매",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oOEQ0eFpjWjhha2puY3pBelBuTnctUjZ6Q3Rrd3pGSG1nVS1YX2h2cEQ2ZFI5TnpoYzlCdGEySURYTHllOVJyRGRKOVJsMmJKU0d5a056dk5KZ0lQ?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[특징주] 삼성 휴머노이드 기대에 로봇株 급등…KH바텍 23%↑",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRE54SGI5MVQ1MUd3SF9neHFyeXZlRl9yNVY0U2N2VUF5c0Vfd1U4R0tQUkZ2elpVcWY0ZzRrWVE1M25UZ1JNWVQ4bDhWMUZiNEJaNElqclJFZDAy?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3284,14 +3408,14 @@
     },
     {
       "src": "구글·수급",
-      "title": "“장 마감 10분 전 무슨 일?”…외국인 1조3000억 추가 매수, 알고 보니 '이것' 때문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85YWNFN1pIYWpMQldsbkR1T1JMMHZRdWRDQnExemJJWjVJbkN2R1RLMEUxdGY5Y0tCcWZTaTRBZGZWeWlZNlpRRzJGbUtyaWxORlFvb2JDM1dVcGpBTF9TeGQ3cGhoU2RnZ3QwUQ?oc=5",
+      "title": "[마감시황] 코스피, 외국인 1.7조원 순매수에 6%대 급등⋯5200선 회복",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DaFd6XzhFVEI2Zl91ajAzLXVaalg4X3lqSGFyM1VpR0NvUlJlTk9LM09LM2JMRExZRUttY1RFb3Rmd192ck9obWM3VzRvN1Fpc1pRZnJ1U1NaZw?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
-      "title": "[마감시황] 코스피, 외국인 1.7조원 순매수에 6%대 급등⋯5200선 회복",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DaFd6XzhFVEI2Zl91ajAzLXVaalg4X3lqSGFyM1VpR0NvUlJlTk9LM09LM2JMRExZRUttY1RFb3Rmd192ck9obWM3VzRvN1Fpc1pRZnJ1U1NaZw?oc=5",
+      "title": "“장 마감 10분 전 무슨 일?”…외국인 1조3000억 추가 매수, 알고 보니 '이것' 때문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85YWNFN1pIYWpMQldsbkR1T1JMMHZRdWRDQnExemJJWjVJbkN2R1RLMEUxdGY5Y0tCcWZTaTRBZGZWeWlZNlpRRzJGbUtyaWxORlFvb2JDM1dVcGpBTF9TeGQ3cGhoU2RnZ3QwUQ?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3338,6 +3462,12 @@
     },
     {
       "src": "구글·수급",
+      "title": "모닝 숫자 11월 30일, 외국인 1조 1,625억원 샀고 밤사이 미국 반도체는 4.7% 올랐습니다",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYW1wbldnTHV2TU03RlJUc3k1cTFRZ1o2aWlyQzVXZzB1aEZTX1IxbENsYkEtSXdDdE01YTlKZmhuRjFZQ0RkZVhyakx3TUQ2aUlJa2o0b09pRW5pdnp0aURVR01QNEhLclB6R05kdDMtdFRjSmgteGJtaWxMRjlYczlTbzQ2NEE?oc=5",
+      "date": "Sun, 29 Nov 2026"
+    },
+    {
+      "src": "구글·수급",
       "title": "코스피 6% 폭등 5,221…외국인 2조9천억 '반도체 사자'",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6OTR2UjVxSzJXcnZjb3NpVy16bGNQeGJhRnJLLU5kYTcxdVNlVFR0ZHQyUHZNTTRrRlpUQ2FvSnFnUEllQWo4U3ROa0Q2LXdkckhuQWJWUHpIQVhfUTBGcVdDdk5TUGdaNmZOY2EwQjU1dw?oc=5",
       "date": "Mon, 30 Nov 2026"
@@ -3350,26 +3480,20 @@
     },
     {
       "src": "구글·수급",
-      "title": "모닝 숫자 11월 30일, 외국인 1조 1,625억원 샀고 밤사이 미국 반도체는 4.7% 올랐습니다",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYW1wbldnTHV2TU03RlJUc3k1cTFRZ1o2aWlyQzVXZzB1aEZTX1IxbENsYkEtSXdDdE01YTlKZmhuRjFZQ0RkZVhyakx3TUQ2aUlJa2o0b09pRW5pdnp0aURVR01QNEhLclB6R05kdDMtdFRjSmgteGJtaWxMRjlYczlTbzQ2NEE?oc=5",
-      "date": "Sun, 29 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
       "title": "[증시분석] 코스피 5,221 마감…외국인 1.7조 순매수, 반등 이어질까",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41NDAwbnFSMW9zZ3N4LU1HeDF6VDd3ekFwS1ZXU2hLbTdJTkZ3T1dKSEJleHo0V3NQTjhPVFlZTXQtRkhyblhyaHo3dzhKYV9zNGw4Y2xreXVFVkhkNUVybElua0I2OV9iZzhjbjBFZw?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
-      "title": "코스피, 증안펀드 확대 기대에 3%대 급등…외국인 8천억 순매수",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdWpVM3FWelNWcURvN29lbnNJaFItVll0ZFA0cHJNNUNkSkJJSW9qdjlZMm54UlQtTFRjbEVLWlZ2NUctYmRpWDl1RDFIRGtfRnphek5UMmhJaWtjNGI1QXpScHJ0UGpRZVkwSU9teFHSAXRBVV95cUxNSUFtNDZqLXFLWWJIUE14bE9kTHd4SXdUaXljS2Q5VVJYVDdKMWFCOVo3VTFYekZadTJ6SERHZXNKcENWRXlpSjZ0VlJsT2ZMbzZyZU11YW9tbEZKa2NYSk1PZXdKVHF3VXZIeUgzTkRtcjY0Zg?oc=5",
+      "title": "증안펀드 기대감에 코스피 5000선 되찾아",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QNVFQSTJyZ3VWZjVVVFFNbW04MWcwRXg0STNmcUR4dUp5QnphRXBMNFpLVWM1U2hvMnBUeDhDYVRVT0RfRjNBYVZkUXBXLWo0cXRjaWdILTN5TEs0RFJnM1VxUFdfU3J4SGxXQnpGREhQcW9KUzQ1NGl1SQ?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "src": "구글·수급",
-      "title": "증안펀드 기대감에 코스피 5000선 되찾아",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QNVFQSTJyZ3VWZjVVVFFNbW04MWcwRXg0STNmcUR4dUp5QnphRXBMNFpLVWM1U2hvMnBUeDhDYVRVT0RfRjNBYVZkUXBXLWo0cXRjaWdILTN5TEs0RFJnM1VxUFdfU3J4SGxXQnpGREhQcW9KUzQ1NGl1SQ?oc=5",
+      "title": "코스피, 증안펀드 확대 기대에 3%대 급등…외국인 8천억 순매수",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdWpVM3FWelNWcURvN29lbnNJaFItVll0ZFA0cHJNNUNkSkJJSW9qdjlZMm54UlQtTFRjbEVLWlZ2NUctYmRpWDl1RDFIRGtfRnphek5UMmhJaWtjNGI1QXpScHJ0UGpRZVkwSU9teFHSAXRBVV95cUxNSUFtNDZqLXFLWWJIUE14bE9kTHd4SXdUaXljS2Q5VVJYVDdKMWFCOVo3VTFYekZadTJ6SERHZXNKcENWRXlpSjZ0VlJsT2ZMbzZyZU11YW9tbEZKa2NYSk1PZXdKVHF3VXZIeUgzTkRtcjY0Zg?oc=5",
       "date": "Mon, 30 Nov 2026"
     },
     {
@@ -3382,30 +3506,6 @@
       "src": "구글·수급",
       "title": "외국인 순매수에 코스피 5000선 재진입…장초반 2%↑",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PYm41c0NORjJEWDZ5ZUxUYWRuYmo3WlludElmR2VuUVp1NVc3N01mZUFZNFhVeW9ORkt6aC12LVhfM2xIaVk5Ykx4UEU0RTllTmJqQ0VVM2Z1WEZJdUFFUlgyMmdVSUtfSkFWYnNJYm0zT0dm?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인 매수·증안펀드 기대에 3%대 급등…‘5천피’ 회복",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yTXlHLV9DLXFrdjFKZlFDS0pITFYwaFpPRXVUTjN2M1hMdmhnRUFMVGxjOGs4azBveTBnZ2dnRlpMZ01MS3lISFU5SWY3Qnd2cFRONTRxVF9yZUNRbFA3NGJuaXJEb3haNXAzOFNwd3nSAXRBVV95cUxQbWw0VzdMVlVEX1FZaXcyNjRaM0d2U1p3ZnVmTTdPSV9JOUJkS3NrTkNpa0xpWUNteVZCcldxeUtsVDgtZmh5dFNFRDFJQXNOcU5zalYybTBCZDcxeFczd0k4V3hoZmcyTmpUbEpfeWdNQTNaVg?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QME5vVjc3NnVFVURuMzFyRVhyNTQ0dmhJVl85LU9Dc2RyZWYxY29qSldGcG4tWGxvZlJub1d1enM2cFAtNFcwWVdjcXBnSkFLS0FmOEZMMC1PNkxsc2QwUdIBYEFVX3lxTE9QME5vVjc3NnVFVURuMzFyRVhyNTQ0dmhJVl85LU9Dc2RyZWYxY29qSldGcG4tWGxvZlJub1d1enM2cFAtNFcwWVdjcXBnSkFLS0FmOEZMMC1PNkxsc2QwUQ?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[마감시황] 외국인 2.9조 '사자'에 코스피 5200선 돌파…삼전·닉스 불기둥",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qb01ldkZVQzZSZEJjeGRpMXpuRUY2Y2dPOUhTM05JWFVORll1NzRPREo1SGlDUVVDck5ueGlsVGZWVS1ZamtTcEQ3elRRcUMzY3JObkhFSWNJUnZ6c0NrbXM5dHdNOXp5YXdpa3VFSmk?oc=5",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 6% 급등…외국인 2.9조 쓸어담았다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oMkJxNFFMYjFCenVycHFxMVc5QnVZMmpvM2ZFUmhFZkRPOWg2ME0tOUZPV1lYMGk4djM2dnJyMmgwWjZiM1ZyNDhheTlHNnZGbGp5VlYtRHRSQdIBWEFVX3lxTFBZSzlFRmVybXR6M0doU1M3MVBLNWxkNHlNWXJwWVJTVU1qVGkxUVhBOUZDWkwzeks3ZVFkd0tldGRvNUl1Q2d0cFNtYVU5VjNVM1o5d3JCSUE?oc=5",
       "date": "Mon, 30 Nov 2026"
     }
   ]
