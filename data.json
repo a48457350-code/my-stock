@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04 18:52 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-04 19:57 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-04 18:52 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-04 19:57 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 77,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 121건(호재 44 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 117건(호재 36 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -23,8 +23,8 @@
         "pct": 3.9
       },
       "vix": {
-        "px": 20.97,
-        "pct": 13.6
+        "px": 20.42,
+        "pct": 10.62
       }
     },
     "picks": [
@@ -75,72 +75,32 @@
         "slPx": 141.54,
         "tpPx": 168.64,
         "posTags": [
-          "AI·수주·환원",
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 9건 포착: AI·수주·환원, 실적 서프라이즈",
-          "핵심 기사: Is Nvidia Still a Millionaire-Maker Stock?",
+          "미국 실시간 기사 7건 포착: 실적 서프라이즈",
+          "핵심 기사: Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
           "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%"
         ],
         "score": 99,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Is Nvidia Still a Millionaire-Maker Stock?",
-            "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+            "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+            "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
             "date": "Fri, 04 Dec 2026"
           },
           {
-            "src": "Yahoo·US",
-            "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
-            "date": "Fri, 04 Dec 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
-            "date": "Fri, 04 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "MU",
-        "name": "마이크론",
-        "sector": "메모리·HBM",
-        "px": 761.1,
-        "dayChg": 5.78,
-        "slPx": 715.43,
-        "tpPx": 852.43,
-        "posTags": [
-          "월가 매수·상향"
-        ],
-        "why": [
-          "미국 실시간 기사 7건 포착: 월가 매수·상향",
-          "핵심 기사: Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-          "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%",
-          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
-        ],
-        "score": 99,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVJLTlkU2ExdmxFNzl1My03OFBYcjZZckpTdzMxS1JvekVDbGhiRWpDdHI2a2JmT1NrUnMyaDdLMEpjNGhER1hqZnNIUk9wRi1VQXQ3c29FNS0zX1F2S0lFR1BJOFJfMkRoVlg2bk1RVW5yazk1QWRQQktLOWh1eW8xSTQ2RVhfT1JmYzlqTGZBSXlZWVMwbXZZSWpZb3hnNHF2cnh5dDgxNWtCdldGaEF4WXpOeTFCV1NpR1IxTXRaUQ?oc=5",
+            "src": "US·Movers",
+            "title": "Nasdaq Index and S&P500: Nvidia Falls, Cloudflare Surges on AI Security Fears",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDYzb09zWDhudHU1VjJoX0dJZzJwek5vbjF0Wkp3bnBpN3lYQ2VxNUN1LXRHTEM3aGQ1WXBnUm41UGJVRjRIUjRYWF85Slh3STlqV19hS1hJWWNXTlEwYWJlQVR4OXJLclpna2pFdnlRNml5TnFjb3d3LXVvY3RqekpWZHdzeUVXLUVCWkxnbVpvY2ZFZ3FPN0JHc2R1WjM4LS1hY2dqX29JYk9CSG5jM2FtcC1RZXkzQU1zTFNDd1lVcGc?oc=5",
             "date": "Thu, 03 Dec 2026"
           },
           {
-            "src": "WallSt·PT",
-            "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDZiaVpRQzlQYVFaV095RjBJMlY4YnN5andXektQSEVHUkVfczQ3SzlwbE5CQjg3cWhCZDgtNzN3SlV3WHQ1c0dkb0FrNnJyN29NZ215eUM2Z0dXNk81X1docGR2WHBvRkFINHJyQ0UwMWt0c3Q2UFY4c0l5YU0wREdtMExzODhBR1RPZ19QMm0xcmMxSjVzN1REY1RVX3R3eVRCZmhQOHdDZw?oc=5",
-            "date": "Thu, 03 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUVQVkFMak1qTXBqTXA4aDhIcXpFTFZubHFkVVVybHlPXzFHazd3eUZ3LTdwbGNCajdRSTFUN2RxTVVjV2s2MVV0Ylp3bTVDemxyUGU2YjV4V21wdGZNcHlEU1pfZzJYd2FOWmVTTFJlWktGTWFta1d0NTNndzROTU1pRkRZNTM4amp0Vy1KbGtXX0xaUHlEYTNzaEw?oc=5",
-            "date": "Thu, 03 Dec 2026"
+            "src": "US·Movers",
+            "title": "Dow surges 400 points while Nasdaq dips amid Nvidia's weak performance",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHQya0RtekNDeG16d0xhNzFSbXliX19OYWdJTFRXQW11M1FnUzVSYTB5WXd5VUZ0cFVOR0RMNW9DakdGZlVYbzQ2SjJsdTh6eGVLaUw2Nzh1LWpMdkU3SGJvUFE1dU9VSlF4ZWtrbGQ0QVV1cnlLSDhEbFJ2Q09CbVBzZ0RqR0xHTE1jVFJZdWRzbTNyZk1qa3FvWXM?oc=5",
+            "date": "Wed, 02 Dec 2026"
           }
         ]
       },
@@ -180,44 +140,6 @@
             "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age",
             "url": "https://www.cnbc.com/investingclub/2026/11/18/palo-alto-surges-as-all-signs-point-to-cybersecurity-need-in-the-ai-age.html",
             "date": "Thu, 19 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "GS",
-        "name": "골드만삭스",
-        "sector": "투자은행",
-        "px": 842.57,
-        "dayChg": -0.52,
-        "slPx": 792.02,
-        "tpPx": 943.68,
-        "posTags": [
-          "월가 매수·상향"
-        ],
-        "why": [
-          "미국 실시간 기사 4건 포착: 월가 매수·상향",
-          "핵심 기사: Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-          "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%"
-        ],
-        "score": 88,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVJLTlkU2ExdmxFNzl1My03OFBYcjZZckpTdzMxS1JvekVDbGhiRWpDdHI2a2JmT1NrUnMyaDdLMEpjNGhER1hqZnNIUk9wRi1VQXQ3c29FNS0zX1F2S0lFR1BJOFJfMkRoVlg2bk1RVW5yazk1QWRQQktLOWh1eW8xSTQ2RVhfT1JmYzlqTGZBSXlZWVMwbXZZSWpZb3hnNHF2cnh5dDgxNWtCdldGaEF4WXpOeTFCV1NpR1IxTXRaUQ?oc=5",
-            "date": "Thu, 03 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUVQVkFMak1qTXBqTXA4aDhIcXpFTFZubHFkVVVybHlPXzFHazd3eUZ3LTdwbGNCajdRSTFUN2RxTVVjV2s2MVV0Ylp3bTVDemxyUGU2YjV4V21wdGZNcHlEU1pfZzJYd2FOWmVTTFJlWktGTWFta1d0NTNndzROTU1pRkRZNTM4amp0Vy1KbGtXX0xaUHlEYTNzaEw?oc=5",
-            "date": "Thu, 03 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEUzY2U1MkZZUFdwZUcyZkJCU3pJQUl4SUZzUS1WMXZOTlNRdHNmRUduYkowUWxtS1M2ODhuU2NTM2U5b1Z2T09oaV9IVTVUblJKd0xNUjJoUFJvQzVxQV9ZbEJPaW1zdFJoMGt4b09UeUxkYm9WTmFVcWVKWUVXOVA3dkhpUWVJa1gyUGNpLWpKSmlqSVNualBuR2NUSEVvV2NIUXJwcHl5S2NvSlotMXhNWjJra2d4MEVoS1Vfb0hBSWZDeVFsVWlDRFV5eHNjN1NOR1gwdnB4eExyOTMxdjlid3I4VnB0eHlWRWlB?oc=5",
-            "date": "Thu, 03 Dec 2026"
           }
         ]
       },
@@ -276,6 +198,45 @@
             "title": "Home Depot names Richard McPhail as new CEO, beats earnings expectations",
             "url": "https://www.cnbc.com/2026/11/17/home-depot-hd-q3-earnings-2026.html",
             "date": "Tue, 17 Nov 2026"
+          }
+        ]
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "sector": "메모리·HBM",
+        "px": 761.1,
+        "dayChg": 5.78,
+        "slPx": 715.43,
+        "tpPx": 852.43,
+        "posTags": [
+          "월가 매수·상향"
+        ],
+        "why": [
+          "미국 실시간 기사 7건 포착: 월가 매수·상향",
+          "핵심 기사: Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+          "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%",
+          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
+        ],
+        "score": 78,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+            "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss",
+            "date": "Fri, 04 Dec 2026"
+          },
+          {
+            "src": "Yahoo·US",
+            "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+            "url": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss",
+            "date": "Fri, 04 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVJLTlkU2ExdmxFNzl1My03OFBYcjZZckpTdzMxS1JvekVDbGhiRWpDdHI2a2JmT1NrUnMyaDdLMEpjNGhER1hqZnNIUk9wRi1VQXQ3c29FNS0zX1F2S0lFR1BJOFJfMkRoVlg2bk1RVW5yazk1QWRQQktLOWh1eW8xSTQ2RVhfT1JmYzlqTGZBSXlZWVMwbXZZSWpZb3hnNHF2cnh5dDgxNWtCdldGaEF4WXpOeTFCV1NpR1IxTXRaUQ?oc=5",
+            "date": "Thu, 03 Dec 2026"
           }
         ]
       },
@@ -400,71 +361,32 @@
         "slPx": 141.54,
         "tpPx": 168.64,
         "posTags": [
-          "AI·수주·환원",
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 9건 포착: AI·수주·환원, 실적 서프라이즈",
-          "핵심 기사: Is Nvidia Still a Millionaire-Maker Stock?",
+          "미국 실시간 기사 7건 포착: 실적 서프라이즈",
+          "핵심 기사: Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
           "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%"
         ],
         "score": 99,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Is Nvidia Still a Millionaire-Maker Stock?",
-            "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+            "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+            "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
             "date": "Fri, 04 Dec 2026"
           },
           {
-            "src": "Yahoo·US",
-            "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
-            "date": "Fri, 04 Dec 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
-            "date": "Fri, 04 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "GS",
-        "name": "골드만삭스",
-        "sector": "투자은행",
-        "px": 842.57,
-        "dayChg": -0.52,
-        "slPx": 792.02,
-        "tpPx": 943.68,
-        "posTags": [
-          "월가 매수·상향"
-        ],
-        "why": [
-          "미국 실시간 기사 4건 포착: 월가 매수·상향",
-          "핵심 기사: Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-          "미국 지수 반영: S&P500 +0.06% · 나스닥 +0.34% · 필라반도체 +3.90%"
-        ],
-        "score": 88,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Goldman Sachs upgraded Micron's rating but lowered its price target. Should you buy the stock?",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVJLTlkU2ExdmxFNzl1My03OFBYcjZZckpTdzMxS1JvekVDbGhiRWpDdHI2a2JmT1NrUnMyaDdLMEpjNGhER1hqZnNIUk9wRi1VQXQ3c29FNS0zX1F2S0lFR1BJOFJfMkRoVlg2bk1RVW5yazk1QWRQQktLOWh1eW8xSTQ2RVhfT1JmYzlqTGZBSXlZWVMwbXZZSWpZb3hnNHF2cnh5dDgxNWtCdldGaEF4WXpOeTFCV1NpR1IxTXRaUQ?oc=5",
+            "src": "US·Movers",
+            "title": "Nasdaq Index and S&P500: Nvidia Falls, Cloudflare Surges on AI Security Fears",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDYzb09zWDhudHU1VjJoX0dJZzJwek5vbjF0Wkp3bnBpN3lYQ2VxNUN1LXRHTEM3aGQ1WXBnUm41UGJVRjRIUjRYWF85Slh3STlqV19hS1hJWWNXTlEwYWJlQVR4OXJLclpna2pFdnlRNml5TnFjb3d3LXVvY3RqekpWZHdzeUVXLUVCWkxnbVpvY2ZFZ3FPN0JHc2R1WjM4LS1hY2dqX29JYk9CSG5jM2FtcC1RZXkzQU1zTFNDd1lVcGc?oc=5",
             "date": "Thu, 03 Dec 2026"
           },
           {
-            "src": "WallSt·PT",
-            "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUVQVkFMak1qTXBqTXA4aDhIcXpFTFZubHFkVVVybHlPXzFHazd3eUZ3LTdwbGNCajdRSTFUN2RxTVVjV2s2MVV0Ylp3bTVDemxyUGU2YjV4V21wdGZNcHlEU1pfZzJYd2FOWmVTTFJlWktGTWFta1d0NTNndzROTU1pRkRZNTM4amp0Vy1KbGtXX0xaUHlEYTNzaEw?oc=5",
-            "date": "Thu, 03 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
-            "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEUzY2U1MkZZUFdwZUcyZkJCU3pJQUl4SUZzUS1WMXZOTlNRdHNmRUduYkowUWxtS1M2ODhuU2NTM2U5b1Z2T09oaV9IVTVUblJKd0xNUjJoUFJvQzVxQV9ZbEJPaW1zdFJoMGt4b09UeUxkYm9WTmFVcWVKWUVXOVA3dkhpUWVJa1gyUGNpLWpKSmlqSVNualBuR2NUSEVvV2NIUXJwcHl5S2NvSlotMXhNWjJra2d4MEVoS1Vfb0hBSWZDeVFsVWlDRFV5eHNjN1NOR1gwdnB4eExyOTMxdjlid3I4VnB0eHlWRWlB?oc=5",
-            "date": "Thu, 03 Dec 2026"
+            "src": "US·Movers",
+            "title": "Dow surges 400 points while Nasdaq dips amid Nvidia's weak performance",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHQya0RtekNDeG16d0xhNzFSbXliX19OYWdJTFRXQW11M1FnUzVSYTB5WXd5VUZ0cFVOR0RMNW9DakdGZlVYbzQ2SjJsdTh6eGVLaUw2Nzh1LWpMdkU3SGJvUFE1dU9VSlF4ZWtrbGQ0QVV1cnlLSDhEbFJ2Q09CbVBzZ0RqR0xHTE1jVFJZdWRzbTNyZk1qa3FvWXM?oc=5",
+            "date": "Wed, 02 Dec 2026"
           }
         ]
       },
@@ -556,8 +478,20 @@
     "news": [
       {
         "src": "Yahoo·US",
-        "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
+        "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+        "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
@@ -568,44 +502,44 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
-        "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+        "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+        "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Is Nvidia Still a Millionaire-Maker Stock?",
-        "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+        "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+        "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+        "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
+        "url": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
-        "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
+        "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+        "url": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "title": "1 Stat That Makes Apple Hard to Ignore This December",
+        "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
+        "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Zelestra secures $754m financing for three Texas solar projects",
-        "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/?.tsrc=rss",
+        "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+        "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
@@ -616,62 +550,44 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+        "title": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
+        "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
-        "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl?.tsrc=rss",
+        "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
+        "url": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Cathie Wood Just Bought $13 Million of Circle Internet Across 2 ARK Funds",
-        "url": "https://www.tikr.com/blog/cathie-wood-just-bought-13-million-of-circle-internet-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-v4r3fg4r&.tsrc=rss",
+        "title": "OpenAI Revenue Jitters Undercut Asian Stock Markets",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
-        "url": "https://www.fool.com/investing/2026/12/04/xrp-lending-was-days-from-launch-what-happens-to-the-token-now/?.tsrc=rss",
+        "title": "This Week In Electric Vehicles",
+        "url": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "OpenAI reportedly trails internal targets; Bitcoin slumps",
-        "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html?.tsrc=rss",
+        "title": "1 Top Cryptocurrency to Buy Before January 2027",
+        "url": "https://www.fool.com/investing/2026/12/04/1-top-cryptocurrency-to-buy-before-january-2027/?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "2 Beaten-Down Dividend Stocks to Buy and Hold Forever",
-        "url": "https://www.fool.com/investing/2026/12/04/2-beaten-down-dividend-stocks-to-buy-and-hold-forever/?.tsrc=rss",
-        "date": "Fri, 04 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
-        "url": "https://www.fool.com/investing/2026/12/04/schwab-s-dividend-etf-is-up-about-30-in-2026-history-says-what-followed-its-other-best-years/?.tsrc=rss",
-        "date": "Fri, 04 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
-        "date": "Fri, 04 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
-        "url": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/?.tsrc=rss",
+        "title": "3 Canadian AI Stocks To Own In December 2026",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "SentinelOne, Inc. Stock 12‑Month Price Target Raised to $27.18, Implies 2% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcFFLRGRVMG9iTkRtUmxyaDNjd2p2Q0VYV0lEd2x5Qkl5XzBuR1pVN0l4SlktY3ZMZnNieksyemNWR2dhc0pwU25XT3dKcHRvVjZXRGg0RUp3VTlwRXdnM1pmaEtqYkFvcUdGSlBQbXpDdnZNVXZEZXhSNDFnNG9adUFXQ1E2RjlTT1VDN21HOTZpa3Iza0FEbUdxSTd2WWYyUXV2WXFPNTlZd3JyWWg1aXZZRkNwUWY2RnBjbFF4bWVYV1QyZHhvOTdFNi1DSXA0VnNBMA?oc=5",
+        "title": "Argan, Inc. Stock 12‑Month Price Target Raised to $534.67, Implies 69% Upside",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSThfOXBWM1pURW1jTGxrd0pEaTlzaF9McE5vdWNhdnhlZTdkcTZXbWF3NmRrVDZwbFpibk9uNjBIc3ljdlpka3YxZGduc2pjNm9hLVdVTkZJN3RGd1dGY01FV0swQUZrTVlWTEptMVdFOHNxNWNrcWp1VU5Yd0QyMUNPTld3WVhLVE5CcDhFUTJPQU1RbHNmdW1falU3QzVLMklHR2RfemlxbEtKWXd5UVEwajZ4cGstbE9keWVRSElkaGZmOFdlVjYzYi1uNk0?oc=5",
         "date": "Fri, 04 Dec 2026"
       },
       {
@@ -700,20 +616,26 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Wealthfront Corporation Stock 12‑Month Price Target Raised to $12.75, Implies 33% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmpnS2xUeG1YdG5aN2hQaWJlMTl0bUhaSjB4WmphZGJubEtEZlRSWjNhc0FaMzNPQzA3a2lBVDJLY1MxcmRVai1CWFhzZ0lsSlNkTUdZbHpUSk81cTlkMnM5NlFIVVUzSnI4Wi1UakVwcHRNdUJHWHJobV9UMnRQLUdWNVRLUzdnWHNuNFI0d0ptUnNzT3F5cDQwZUJfNi1jZ3Y0RDM2V3lJNkIwSzdXd3hUYnY3dkZUUk1HRkdYYlkzWGxJbGpHOTVHOEY2UXI5ZGNEcDJrOEsybzFrYndmVQ?oc=5",
+        "title": "SentinelOne, Inc. Stock 12‑Month Price Target Raised to $28.55, Implies 7% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeVJ1eUdRYURBSDdad3JrTjdwMVN1VW52U0JZbFBnNVlNaTJqZUtuTVF3ZE83RUJXQzBjME5OQjUxTi12YXdubFNPb0hDczFPQTdBcHZ3R1MwalNLX3NEeGxBby1aV2xKbF9wSWdDUzBNN3RUN3cxWjBwOHctd0wySDFFQ0JVS19QVTN4WlRDS3dDNzQ4TlVTUUNwZGw5TW5MTlFGbGhDNEtiS3o1NjBaN2M3Z0Y2b2ZYWEFMNXYyMnAyMmVqZ0JqaGhrRUluUEctdWhlTA?oc=5",
         "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUVQVkFMak1qTXBqTXA4aDhIcXpFTFZubHFkVVVybHlPXzFHazd3eUZ3LTdwbGNCajdRSTFUN2RxTVVjV2s2MVV0Ylp3bTVDemxyUGU2YjV4V21wdGZNcHlEU1pfZzJYd2FOWmVTTFJlWktGTWFta1d0NTNndzROTU1pRkRZNTM4amp0Vy1KbGtXX0xaUHlEYTNzaEw?oc=5",
-        "date": "Thu, 03 Dec 2026"
+        "title": "PACCAR stock rating upgraded to Buy by Jefferies on EPA2027 outlook",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEllamd0Mk8yUHl2cmkzUS1tTlZSam9tMWcwTDdIenNBSTRzN2VrVG1RZGxrUEdjZkJnMkRQR1NXQ1otR1RsVUpVYVVNX18xMVl2b3RlbFpPZGtVS1hUcXBWZVpyeUpaX2ZUOHVmNkVBbkZjRURkaTRYbWlCOGFOVncweXR4MU1lbmFLcXFUbEp0NERvazZRMzZWTjFiYVZHUGdVRE9Lak5vX2QtWWYzU2c2d2xLWUNNRWFpOXBfaHdaOTRLTUE?oc=5",
+        "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Ulta Beauty, Inc. Stock 12‑Month Price Target Raised to $692, Implies 9% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMWNJd01qZUE5UV9MUEYzVGxZaGxuaEl6RklhUkZYdmVpeU5lRnFhaEZiSXRRSFBBOVZHeGFfRVdLNEtxQXVCTUVfT2t6c1N2YXlTZWdGV2RkQjhKbmdESHNUcHVwOU5JN21jZHg3WlBFMXI2bnBpUS1kNjN6LUVGR0ZNSUcxTlBGNEhoUkZ3em9wcHp3ZHBnR1FqY1QxN2xkRXlZREIzdUItWER1Tk5CSksxTks1cnphdHAzclFEVlNISmRFZUttdnRFdEE0SmJhUmc?oc=5",
+        "title": "Ulta Beauty, Inc. Stock 12‑Month Price Target Raised to $698.13, Implies 10% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjNMeUk0WWFxQV9XNWNGUEowQlBicEYyX29fSFJLUmhIYXpmbE14LU1DNVY0aG1oNHBaMERvdTR4YXNRRFZsOWlvMG9kaVhjSzdlTGVXMkdfN2hVMzNydVFudUpqRWhDOWdqQnlod2NJSVdTZUg1QXo1U2VBbk1pZnJQWGF3YmEtdmY1WjFOV2ZrM3VmWG5pNGVKX2R3WVpObDBwZjhZQU5KYklfeVVQRzc2R1ZXdDhvSjR2czRrNkR3NFJ3S1plR3lZNXQ3eEgxV29GUmZNQQ?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Goldman Sachs Group, Inc. (The) Stock 12‑Month Price Target Cut to $1,049.95, Implies 25% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcmVocDY0bGgyRkJ5S3JZcUltbm1yX2tVbC1VeEZaaWdQQ1R5ME5KNldOTmhTc21PVkR5Qk51UnduWmdkTFZQYVlHeUgxZ0F5SjNtV1FmS1ZOdWlNVjF4Z3F5QmlLalRoRWNPck1MMXI5d0tmTXg5bDNaUmdacGRnNlc5Z2hqR0lpc2hpZGZFNzBpWnpnZTJSU1IzUENweDJSSllUX25jNXFRN0pRUUo3Qk81dmZ4SEZKVmlpdXV6ZnFBZkJoWWpGU3RoX2NPX2NpYk5GY0IzZ2VOY2VSZk94UE9Nd0JMQQ?oc=5",
         "date": "Fri, 04 Dec 2026"
       },
       {
@@ -784,8 +706,50 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Netskope, Inc. Stock 12‑Month Price Target Raised to $33.61, Implies 19% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZVNfU0dqMFdjT09hczh1d0JpNnpjMVZCbXJvY20ydmFTQUh3T0VaWjVHRkJIRDFJak9UV2ZhSVJWN1JHRUppX0NGTTFaQ0dBc09pbXJ1M3VYMUhERWJHWjhOUVR6b2F5bHkzSG8xd1NKYl9VQ19qc2FlMENId29DSjcyeW5TV0FjRk51Vy1rX2UxdmVSNjFROUY3OEU1NVRRVGxrVnViTTJoQzR5dEY4azlQaWlObVZabkFhdGhDUURYSG5EMmQxazU4VlJnMkIyRWc?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUVQVkFMak1qTXBqTXA4aDhIcXpFTFZubHFkVVVybHlPXzFHazd3eUZ3LTdwbGNCajdRSTFUN2RxTVVjV2s2MVV0Ylp3bTVDemxyUGU2YjV4V21wdGZNcHlEU1pfZzJYd2FOWmVTTFJlWktGTWFta1d0NTNndzROTU1pRkRZNTM4amp0Vy1KbGtXX0xaUHlEYTNzaEw?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Zeta Global Holdings Corp. Stock 12‑Month Price Target Raised to $42.14, Implies 14% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRkNmQXczdEVaU0FMZ3pTZ3l0Y25zUGlCTEpaTzVlMnFwS1NuM1ROYkc0cHI2aWJmQzVQaXk0dVpJeVFJZEI5SHF1QXV2a0ItRlBXb2VFY3ctblpfZGphZ3llX281ZzRTUW9KenhYcHBTcmM1ODNuU1gzZXNIQXJ2a2dJb3VZdEQ1TVh6c1hDNDFVUFFZQ29yUHZJeFMtMzBWMUw5bHdnQ0JfMk1QcDNjVUFrUkg5eldUSm5IR3FnZUFHX0FZV0gzdFQ0aHZBaENVaFhyVDVmSTVVUm1EeWZYSmhhNA?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Stagwell stock price target raised to $14 by Needham on Future B2B deal",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVg4MHVlWTVRamhYVzgtLVBTSkQ4bnhRSldCLWJ2WEd4UnRQckxOMjczUWRXWWVPdzlxcEFaQnBlZlo3RTdjRWI0Wm8tTlVGVGFMXzNnc3JGTXFmanFOWVJoQmFGS2g3bFYxMTVlUFgySF9tQUprSkhRWklQYUw5RTMtOEtWVHNaQ0JBYVlwY2VtTk1hYlR6S3pZZGQySHNtZk44M1pfMTNCaE5rU1I0bFJ4LThVaHNwUXJCOWRldFh4bW1TZWtyOG8wWQ?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Canadian Analyst Ratings Updates: December 3rd, 2026",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObWNXUEVBYzRvR1hOOHp5Z1ZOSVZnbUIxdFltcllrWlNXbWs2MEQteG9xSmNqRDRJVmxKS1pTUkJZSUNPUFlMWWdBNEwwejl0d1l5aW1qazFROGVjVHpFMGNlQ0VEMmR5Yi1KVE90aWZuNFJ6SkZndE43cGROejZTTG82cVowd0ZDNE5UaGNoeVNlTV9mQXg4aS1zX2tkY0ZFVEg3TlZ0aTJGUEl3dk9xcTEyVFAyNXlhejc3QzVrcFEzUFlzdURKVWliSzVkajZlV0E?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Analysts Offer Insights on Real Estate Companies: Cousins Properties (CUZ) and SL Green Realty (SLG)",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPc1Jib0RXRXdPVlVnTk5fLTlMSFgyOGN4RVhMUjgzWGdTc3A0SnBFdFN4R2dEN2F2UFBRLWFwTDhydUNoVnkyeDJHaWxNak9CenJFQVJaRmhkSy1VUnJWSHRkclF1ZUhRaFdPMy1qNmthWXFNN0RTYmJlckJTME03NlMyYzFEbmRCUnhPWVdkR0tLbzd4RWN1WWRXajBJSWZBSjlCcjdHZVhkWHB6U2o1dnNXMV9kaUJoVXNudlV6YzNkcC1QejR2S0x1aU4xSldfakxiVkVIdG5rdVBmZEpza2t3SF9Yb2ZLdzQ2UHFzdU5HZzFPU2lia0tBdEV0R0JvbU1WeG03QjdMbUhTa1E?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Snowflake Inc. Stock 12‑Month Price Target Raised to $434.02, Implies 45% Upside",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXp4NVNoNTRWQzNMOUNnZ3V2Q3NlTFU5RndGV1dLaTBUdEtHZmcxeEtPYml0d2RxWVdWOERGc0E0ZUZva21UN0F1dDVsRnN1Y3otSnNETTVLNTZic0cyanRQQ3lNemp3V25nMXVqUWFLLWE5YzUzZW9wai1DbWpIeExzcnZUUHk2Y0t6bnhEaVNvemhjQzBIbHlkWURiQXFJVm93MzhoQkg3QUNYUFdnbFlFZnAtQTl1X0dkc01zYVo5dWxZNENwd3N2bTlXb0VnaGwxRg?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Analysts Offer Insights on Industrial Goods Companies: ARAMARK Holdings (ARMK), Cargojet (OtherCGJTF) and Airbus Group SE (OtherEADSF)",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOSkota3czTjN1cTJGNC0xaTFvV0dLVjhiQ003QV9rOEUzc01UdVdYbTVkWjlRNEsxY19JLWtNUG5YMTE3eWRKWm5yLVhYWV9QSi1GTjk5Q1E2cW94bDJuTlNad1JRQ0s0cVhqaGp4WFlrUjN4QksyZjROMVlCSzhiY3lLSG15LVJiSW40dW8wRmladjlTMlkyU2QyamEzMWowc3A4XzBZNUtiekYwLUF1eEY4QTNPRmlEZUZYd1ZxTU9RYnlZVjJ5Q0dEcWdOaEVFVmEzN29YSUxWTlFlOVgzWXdTdk5uN1lkZHBIWWNsZHM2TVVxMDRUZW9aV2lfVllEdTJENWtCV1U2UjFvWWJRSjctOFVVRktnZFZRV0ZWaGtpTW5UdG1Da3U3bThhMGUzWnBXbWR3?oc=5",
         "date": "Thu, 03 Dec 2026"
       },
       {
@@ -795,64 +759,10 @@
         "date": "Thu, 03 Dec 2026"
       },
       {
-        "src": "WallSt·PT",
-        "title": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWG9ZSmt3c1VRQURCVjBZNVZYS2pJTUQwOUtsazhkM2xvaFdTbzU1SlNuRFZ1YnVBc1J6SV9uRW1Ebjcxa3plUW9DUmgwSGJOX0JReU5vMlBHLU5yUGhzQ3dnUGo4cDduTllfbm5JTmhFdlBUNDExY2ZjbWtVRURZUTloVDZSbkdEVmtWV2l6SDBVNGZHOTVtc21IdlFuS3R2X2U5OXBMQjNxZWx0RzkxZWMyNzdUMGpFSWtNN2hnZVJNblV3?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Netskope, Inc. Stock 12‑Month Price Target Raised to $31.17, Implies 10% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDVqS0ZTLUhjZE4wWEhvbnVVRGotNWN6ZjgxN3R4OGQ1SDgwV19yRFlPcldrZUlEVGR4X0VfY3d6LWdWcGdJRkFJRlBabXRwS05pdDNUOWJnVTdaX0hob09TcWQxek83SDNtV09sRGZNcmZEUTNBOXhQcWZvQ0VoS0JJYVd4a2V6ak1QaXBnYTJrNHplR2dkOGJualEwUU5OV1FQc0lQNjRxbkd0YXZ1QTlQdjhONllxRDZSRXBHeC1XVGlObERwUnZNSmU5ckpTeVE?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Intercontinental Hotels Group Stock 12‑Month Price Target Raised to $176.34, Implies 1% Downside",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTQ2UjZVRUtPUU9wSjBoMEJOWkFJVy1vSzYxcDVvU1RSX3RHRFhFY1UtaE1XSkdoVXZqcFdBZXo3ZWtHTE05MXYzbXUxaFhZZ1hhSkYtOGRrbDNaSlc0bThRdk9ra01nUnpUZXJPOVk3dGJ0a0wydllwTlFyUC1GTlBNcWg3a1RpbmVrTF9EMjZSSjN4WUNRM29LbktsWi12VmdaUkhGenZNMU1KYnZCOVB5cE9rWlpXTFAxTjg5TXVWOWE0UmpXWDhVSGVGVFBxaUtKaXdfNWZubXNFa0lrYVg1N2JacEcwOWRR?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "GoDaddy Inc. Stock 12‑Month Price Target Raised to $119.47, Implies 16% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUJuSXlvbVEwMFB5NVlfc2lJM1o1c1Vsazg0aEkybHhpOEV4UUx5Rm5raUdvQ2tVRE4xakx2Z2tjYjU5TWh0ZG1NTXZUa0tpVHFYYzJIYU5ubnNOVk5DUUxKMlFBaWRwQ1NIbFExUk5fUVd0QjNHT1RKSFJia1F0Zk5tajVGMFpjUkJfQ3dhczNYcjRqVldYYk9pNFhjWW5oN2VGMDkzcWNIWEpfTzVSNWptcmQwUmQ2NUd4RXNCYlJ6VmcwbDRZQmM1SDdtcHlIRlE?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Netskope, Inc. Stock 12‑Month Price Target Raised to $28.33",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWkV4c2ZzenVraEtGbEI1Qm05blVzbllBalNyQjFTVHVGRTdfRFU4eXBrTmMxYk5MNWFlZnJTd1otajhqUFlRZkhDSjdkNFA1NUNwenQxWFlZejd1N0F4VDZTV2Y1QVZsYlh3TG04V25jZ29jZ2YwSUczVlVack52eXM4SmF0b2RpOHJUY09MVHZlUGdpaXp4cFcyYmpiQ0FPaDFzRW1MQmZwQ2Jlc0k3T29yRE1QM3pHNEE?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Old Dominion upgraded by BofA Securities with a new price target",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSGpNRC15UXN5ZmVTMk9yQU9MRVZ3LVpFWU5WYnlCQXlVWndfTFBUdFdLYmNnajRCM1NSQklha2M0VVJaU2tCUWdFdTdBQXBwYVktaHNYaElkUGMzbHROVXVycVF4TWNiMVJPZ0tkbFBTXzN3cWtoTkxydFJYY0pDTmkxRXZPamZfYXh1UE1GSXBNVW5IR3lLaEx0aVhnYTlxN1E?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEUzY2U1MkZZUFdwZUcyZkJCU3pJQUl4SUZzUS1WMXZOTlNRdHNmRUduYkowUWxtS1M2ODhuU2NTM2U5b1Z2T09oaV9IVTVUblJKd0xNUjJoUFJvQzVxQV9ZbEJPaW1zdFJoMGt4b09UeUxkYm9WTmFVcWVKWUVXOVA3dkhpUWVJa1gyUGNpLWpKSmlqSVNualBuR2NUSEVvV2NIUXJwcHl5S2NvSlotMXhNWjJra2d4MEVoS1Vfb0hBSWZDeVFsVWlDRFV5eHNjN1NOR1gwdnB4eExyOTMxdjlid3I4VnB0eHlWRWlB?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "NIO stock rating upgraded to Buy by Freedom Broker on strong Q3 results",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWdZNWZEUnpSalZzc0N5NW5WWFV4OGpXdzFTanlIdWp0T2lOS1hYSnFEYktacFQyaHlhdDdiRVJMTll6ZENYRUpzY3d1VWNGeWRjYkpHWFB2VTVMdHlJYi1CRmpaRFRXbGQ2R2l2TDg5M3R4TndfbmVWTDlKY3VqSTQ0OVNFZ0c1V0NFQTNtbW9zaGVEaHJ0WVFJQXYyYi0tZnA2MldmcURNZXAxMmJPYU9sM2U3bW00RjJ4ZGhBYUs2N3FwbjBtUU1pQQ?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Ooma stock price target raised to $35 by StoneX on earnings beat",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkFrcEpDY1lHZkpwYVUzbVpBWkxYV2R0dTRDMnNlWkd3bWIzbnBuamRMZGwzQmFJUng0cDBnd0dtcnJiVEwybUVuMFliaFo2d0sxQ19jR3BEdTV1WjlMdDFRcThrVlpGMzRtVG1OeVNQUU10cmR3b3JGNFRnbFN1VHFPTjR5V09XNVFCTVVuaTdhOVYtZ0FYUm45Q25aZGxxNnh2TWNLYzVUV3NKZFpMb2hFa19UMmZUY0pZcUd5VHg?oc=5",
-        "date": "Wed, 02 Dec 2026"
-      },
-      {
         "src": "US·Movers",
-        "title": "Fortinet Surges 110.3% Year to Date: Should You Hold the Stock Now?",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaTktNU5ET3EtWlNGVXZwZy1US1hEaWNwWkhUaE0zZGJTV0d0WXQtZzJIeXBjb1hKUVROWU1UV09kV0NENTBiRTRHSHl5RGpiVTB2NHdnNHZKZmRlYTROZGVOMFVzcGVMbnlLWWtOYl9mdVBEY2hzdHg0V3ZtY3dFR0V0LVZiYUpvQUVMZzQ3MUd6UQ?oc=5",
-        "date": "Thu, 03 Dec 2026"
+        "title": "Gold Slumps As Dollar Rallies Ahead Of US Jobs Report",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVZ6bG9ReU0ycG8yMThwbTc0S3lIcDFnSFllNzhCbkRiaHgwVDlXY2gtYUxIa1hMYnZBeUFTR1BGbXZVYzlod3dIQmRseXE1Sk9qa29JZFkzSm9BWjdQUDBuZW9VbWFSQzhMTzRkSzk2WEwzUE1RaWJsY2ROUWJSeEszZXlwZw?oc=5",
+        "date": "Fri, 04 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -868,14 +778,8 @@
       },
       {
         "src": "US·Movers",
-        "title": "Snowflake Stock Surges on Soaring Sales",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VVVA1Rjc0VTJWRHNEUEIyT2lFUkZRSlVrRUl5NHV5ZTlfbHQyRFJMVEE3d25hZjR4MWZfQWlmSlZLblU5b3dYZUJpUzk4VmkxWkdscmEyMWNtc002aHNlcjRhNk5uOGRoOHZfb0ZjcUtjdUpSQ2Rz?oc=5",
-        "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Nasdaq Index and S&P500: Nvidia Falls, Cloudflare Surges on AI Security Fears",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDYzb09zWDhudHU1VjJoX0dJZzJwek5vbjF0Wkp3bnBpN3lYQ2VxNUN1LXRHTEM3aGQ1WXBnUm41UGJVRjRIUjRYWF85Slh3STlqV19hS1hJWWNXTlEwYWJlQVR4OXJLclpna2pFdnlRNml5TnFjb3d3LXVvY3RqekpWZHdzeUVXLUVCWkxnbVpvY2ZFZ3FPN0JHc2R1WjM4LS1hY2dqX29JYk9CSG5jM2FtcC1RZXkzQU1zTFNDd1lVcGc?oc=5",
+        "title": "Fortinet Surges 110.3% Year to Date: Should You Hold the Stock Now?",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaTktNU5ET3EtWlNGVXZwZy1US1hEaWNwWkhUaE0zZGJTV0d0WXQtZzJIeXBjb1hKUVROWU1UV09kV0NENTBiRTRHSHl5RGpiVTB2NHdnNHZKZmRlYTROZGVOMFVzcGVMbnlLWWtOYl9mdVBEY2hzdHg0V3ZtY3dFR0V0LVZiYUpvQUVMZzQ3MUd6UQ?oc=5",
         "date": "Thu, 03 Dec 2026"
       },
       {
@@ -883,6 +787,12 @@
         "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmhmRVBOaW9aVG9maEd2V3I2OE5NZ1BOWW16NlpKWEQ2WkdlcjhYTlBjc01fQlFaU3hYSFJFQjNKQmw2ckdPaXl2ZGV0NWRldkxVWFVyWVBDZG5jdWZRU2FhQkxvV3lqRUxwRGticUtDZkctbDN3bzlPNTFQMGlPbWlUd0lfaE5JOUdtczUwSkgtNkRqWThuSENrT2pNVXFiZ2F5UWlUYlZPeHRUYlMwc29WRk4xU0E3LTFIbWdNRWdjR21RQ0VHRDJ1ajcyaTJHcTU1VVNtcjJIX1FpSUdn?oc=5",
         "date": "Wed, 02 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Nasdaq Index and S&P500: Nvidia Falls, Cloudflare Surges on AI Security Fears",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDYzb09zWDhudHU1VjJoX0dJZzJwek5vbjF0Wkp3bnBpN3lYQ2VxNUN1LXRHTEM3aGQ1WXBnUm41UGJVRjRIUjRYWF85Slh3STlqV19hS1hJWWNXTlEwYWJlQVR4OXJLclpna2pFdnlRNml5TnFjb3d3LXVvY3RqekpWZHdzeUVXLUVCWkxnbVpvY2ZFZ3FPN0JHc2R1WjM4LS1hY2dqX29JYk9CSG5jM2FtcC1RZXkzQU1zTFNDd1lVcGc?oc=5",
+        "date": "Thu, 03 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -910,8 +820,20 @@
       },
       {
         "src": "US·Movers",
-        "title": "BlackBerry Stock Rallies 40%, Leaving Software Giants Far Behind",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWmJ0VXA4WndCTlRobWNPY0tOVG42MWNyM2RNMFJ3emltcm9HMVVHN3ZRVDU3Y2M5X3hrb1VGeHlhUDA5Z3dpUVJTa09hZ0dKLXdMb2dNSnZuNjFlY3V5d1F6VjR5Y1ZYRnEtOFRsZkJRc1ctbHB6RHRhZkpTWkh3cEI1TEduVnFVbDZVd3c3WmFaZ3FkVXlqMFVUeU9XS3pOeUg5cVhTbGRDTndGTHotME1LWU5OdmJMTmJkd254b0c?oc=5",
+        "title": "Snowflake Stock Surges on Soaring Sales",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VVVA1Rjc0VTJWRHNEUEIyT2lFUkZRSlVrRUl5NHV5ZTlfbHQyRFJMVEE3d25hZjR4MWZfQWlmSlZLblU5b3dYZUJpUzk4VmkxWkdscmEyMWNtc002aHNlcjRhNk5uOGRoOHZfb0ZjcUtjdUpSQ2Rz?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Lattice Semiconductor (NASDAQ:LSCC) Rallies 19% as Sales More Than Double and Post-Quantum Security Gains Attention",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaHNkZjJFVWlicFQ1Xzd0T3REWndiRWY5S2RGZHNQYmFRdm91ZjExWk5PMDNWYUl4SHhmRG9xOWoyb3haNWk2bkNNZVZfb19oZWdNUFBfREV3LVRFTlFsWFJaTUxPYVo3SW5tUE8xdTEyWnFLSy01V0lRMkFJOXRLNW93dUFtRUlrYWItbWYxaHpDNS03TTJjWW45NTRmZnFBd2Q0MlpjRk1CNlYxSmhIVS1DRENjcFAyUkUwcDF5QkpyalpWU2hZbHhCSTBGV1o4MmQ5TFRRVHY3cWhFNWdr?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Newell Brands (NASDAQ:NWL) Surges 19% With a Morgan Stanley Fireside Chat Scheduled",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRIbGkxMkVCTXJJZG1nM0hvZ3N3dTJiR21HX1dpVkxUR1p4UVFidEszTHF2eW16VnZvTngyaEFfWHh2UEgyUGRXVUJyV2FpTzFudzA4ZVlVWTJLUWpTSVgyclVTSWVSbjUwdzl0N19vRzRpbkVaZmdLTEt2YVNDRURrb3EwOXVzSUdNNGx1b1hLcGtaYkNCQnB3Z3pEWjhuWXJobHJNSEJmaGVWRWVuVDNR?oc=5",
         "date": "Wed, 02 Dec 2026"
       }
     ]
@@ -920,19 +842,19 @@
   "sectors": [
     {
       "sector": "증권·금융·밸류업",
-      "heatScore": 36.8,
-      "top3Avg": 0.9,
-      "totalTv": 8347,
+      "heatScore": 38.9,
+      "top3Avg": 0.81,
+      "totalTv": 8374,
       "upRatio": "2/15",
-      "newsCount": 7,
+      "newsCount": 10,
       "leader": {
         "code": "086790",
         "name": "하나금융지주",
         "market": "코스피",
-        "px": 124000.0,
-        "dayChg": 1.72,
-        "tv": 1174,
-        "wickPct": 2.97,
+        "px": 124100.0,
+        "dayChg": 1.8,
+        "tv": 1175,
+        "wickPct": 2.9,
         "flowLabel": "외국인 순매수",
         "holdingHigh": false
       },
@@ -941,13 +863,13 @@
           "code": "005830",
           "name": "DB손해보험",
           "market": "코스피",
-          "px": 163800.0,
-          "dayChg": 0.99,
+          "px": 163600.0,
+          "dayChg": 0.86,
           "tv": 481,
-          "wickPct": 0.61,
+          "wickPct": 0.73,
           "flowLabel": "외국인 순매수",
-          "slPx": 158886,
-          "tpPx": 175266
+          "slPx": 158692,
+          "tpPx": 175052
         }
       ],
       "news": [
@@ -965,27 +887,27 @@
         },
         {
           "src": "구글·리포트",
-          "title": "신한지주 | 순이익 5조원 돌파, 2026년 결산배당 상향이 관건",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEQ3Z2hfcm4wQi1ndVN0V3ZxOTZEcGdCNWdreW1Ja29ZM0hoeDlpczVfWnkxcng2M29Da3JYUXFKam10Q1FiYXJVLXNQN3dwRWUxajFmYktYWHprNXBvTm44MHpXelpZM2U0ZE94OVNvbXVMTDRaX1BaaEpHQ19jN21xTkZrYjNj?oc=5",
+          "title": "증권사 목표주가는 왜 맨날 틀릴까? 목표주가의 의미부터 증권사 리포트 제대로 읽는 법까지 💸🎯",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yNFBZbnFVM0RaczN6ZFhpeW9tcmJXc2NTRV9SV093YUxlclh1YzZFZWZZZ2xWY1JyQk8ySl9kZ2JUVGdpS0F3ZktveGNpZFM0T284?oc=5",
           "date": "Thu, 03 Dec 2026"
         }
       ]
     },
     {
       "sector": "전력기기·원전·AI인프라",
-      "heatScore": 25.4,
-      "top3Avg": -1.16,
-      "totalTv": 17229,
+      "heatScore": 34.6,
+      "top3Avg": -0.67,
+      "totalTv": 17513,
       "upRatio": "1/16",
-      "newsCount": 3,
+      "newsCount": 5,
       "leader": {
         "code": "028050",
         "name": "삼성E&A",
         "market": "코스피",
-        "px": 66800.0,
-        "dayChg": 1.67,
-        "tv": 2030,
-        "wickPct": 3.75,
+        "px": 67100.0,
+        "dayChg": 2.13,
+        "tv": 2052,
+        "wickPct": 3.31,
         "flowLabel": "기관 순매수",
         "holdingHigh": false
       },
@@ -1015,80 +937,80 @@
   "krPrices": {
     "005930": {
       "name": "삼성전자",
-      "px": 189600.0,
-      "dayChg": -5.67,
+      "px": 191100.0,
+      "dayChg": -4.93,
       "market": "코스피"
     },
     "000660": {
       "name": "SK하이닉스",
-      "px": 1252000.0,
-      "dayChg": -6.36,
+      "px": 1269000.0,
+      "dayChg": -5.09,
       "market": "코스피"
     },
     "402340": {
       "name": "SK스퀘어",
-      "px": 794000.0,
-      "dayChg": -6.7,
+      "px": 801000.0,
+      "dayChg": -5.88,
       "market": "코스피"
     },
     "373220": {
       "name": "LG에너지솔루션",
-      "px": 311500.0,
-      "dayChg": -4.59,
+      "px": 313000.0,
+      "dayChg": -4.13,
       "market": "코스피"
     },
     "009150": {
       "name": "삼성전기",
-      "px": 971000.0,
-      "dayChg": -8.4,
+      "px": 981000.0,
+      "dayChg": -7.45,
       "market": "코스피"
     },
     "207940": {
       "name": "삼성바이오로직스",
-      "px": 1307000.0,
-      "dayChg": -0.08,
+      "px": 1311000.0,
+      "dayChg": 0.23,
       "market": "코스피"
     },
     "005380": {
       "name": "현대차",
-      "px": 269000.0,
-      "dayChg": -3.93,
-      "market": "코스피"
-    },
-    "032830": {
-      "name": "삼성생명",
       "px": 270500.0,
       "dayChg": -3.39,
       "market": "코스피"
     },
+    "032830": {
+      "name": "삼성생명",
+      "px": 271500.0,
+      "dayChg": -3.04,
+      "market": "코스피"
+    },
     "105560": {
       "name": "KB금융",
-      "px": 149500.0,
-      "dayChg": -0.66,
+      "px": 149700.0,
+      "dayChg": -0.53,
       "market": "코스피"
     },
     "068270": {
       "name": "셀트리온",
-      "px": 217000.0,
-      "dayChg": -0.91,
+      "px": 217500.0,
+      "dayChg": -0.68,
       "market": "코스피"
     },
     "028260": {
       "name": "삼성물산",
-      "px": 292000.0,
-      "dayChg": -3.63,
-      "market": "코스피"
-    },
-    "055550": {
-      "name": "신한지주",
-      "px": 87900.0,
-      "dayChg": 0.0,
+      "px": 293500.0,
+      "dayChg": -3.14,
       "market": "코스피"
     },
     "034730": {
       "name": "SK",
-      "px": 559000.0,
-      "dayChg": -1.93,
+      "px": 561000.0,
+      "dayChg": -1.58,
+      "market": "코스피"
+    },
+    "055550": {
+      "name": "신한지주",
+      "px": 87700.0,
+      "dayChg": -0.23,
       "market": "코스피"
     },
     "000270": {
@@ -1099,74 +1021,74 @@
     },
     "012450": {
       "name": "한화에어로스페이스",
-      "px": 725000.0,
-      "dayChg": -3.46,
+      "px": 728000.0,
+      "dayChg": -3.06,
       "market": "코스피"
     },
     "006400": {
       "name": "삼성SDI",
-      "px": 453500.0,
-      "dayChg": -5.22,
+      "px": 455500.0,
+      "dayChg": -4.81,
       "market": "코스피"
     },
     "086790": {
       "name": "하나금융지주",
-      "px": 124000.0,
-      "dayChg": 1.72,
+      "px": 124100.0,
+      "dayChg": 1.8,
       "market": "코스피"
     },
     "034020": {
       "name": "두산에너빌리티",
-      "px": 50000.0,
-      "dayChg": -8.59,
+      "px": 50500.0,
+      "dayChg": -7.68,
       "market": "코스피"
     },
     "012330": {
       "name": "현대모비스",
-      "px": 345000.0,
-      "dayChg": -2.95,
+      "px": 346000.0,
+      "dayChg": -2.67,
       "market": "코스피"
     },
     "329180": {
       "name": "HD현대중공업",
-      "px": 253500.0,
-      "dayChg": -6.97,
+      "px": 255000.0,
+      "dayChg": -6.42,
       "market": "코스피"
     },
     "035420": {
       "name": "NAVER",
-      "px": 162100.0,
-      "dayChg": -4.42,
+      "px": 162600.0,
+      "dayChg": -4.13,
       "market": "코스피"
     },
     "000810": {
       "name": "삼성화재",
-      "px": 565000.0,
-      "dayChg": -0.18,
+      "px": 564000.0,
+      "dayChg": -0.35,
       "market": "코스피"
     },
     "066570": {
       "name": "LG전자",
-      "px": 153100.0,
-      "dayChg": -6.65,
+      "px": 154200.0,
+      "dayChg": -5.98,
       "market": "코스피"
     },
     "010120": {
       "name": "LS ELECTRIC",
-      "px": 158600.0,
-      "dayChg": -7.79,
+      "px": 160300.0,
+      "dayChg": -6.8,
       "market": "코스피"
     },
     "316140": {
       "name": "우리금융지주",
-      "px": 31550.0,
-      "dayChg": -0.94,
+      "px": 31500.0,
+      "dayChg": -1.1,
       "market": "코스피"
     },
     "138040": {
       "name": "메리츠금융지주",
-      "px": 132200.0,
-      "dayChg": -1.93,
+      "px": 132000.0,
+      "dayChg": -2.08,
       "market": "코스피"
     },
     "011200": {
@@ -1183,8 +1105,14 @@
     },
     "005490": {
       "name": "POSCO홀딩스",
-      "px": 261000.0,
-      "dayChg": -2.97,
+      "px": 262500.0,
+      "dayChg": -2.42,
+      "market": "코스피"
+    },
+    "298040": {
+      "name": "효성중공업",
+      "px": 2212000.0,
+      "dayChg": -7.99,
       "market": "코스피"
     },
     "360750": {
@@ -1193,22 +1121,16 @@
       "dayChg": -1.03,
       "market": "코스피"
     },
-    "298040": {
-      "name": "효성중공업",
-      "px": 2173000.0,
-      "dayChg": -9.61,
-      "market": "코스피"
-    },
     "267260": {
       "name": "HD현대일렉트릭",
-      "px": 536000.0,
-      "dayChg": -9.46,
+      "px": 546000.0,
+      "dayChg": -7.77,
       "market": "코스피"
     },
     "010130": {
       "name": "고려아연",
-      "px": 903000.0,
-      "dayChg": 3.79,
+      "px": 904000.0,
+      "dayChg": 3.91,
       "market": "코스피"
     },
     "018260": {
@@ -1219,8 +1141,8 @@
     },
     "033780": {
       "name": "KT&G",
-      "px": 170400.0,
-      "dayChg": 0.95,
+      "px": 170500.0,
+      "dayChg": 1.01,
       "market": "코스피"
     },
     "009540": {
@@ -1231,14 +1153,14 @@
     },
     "015760": {
       "name": "한국전력",
-      "px": 25650.0,
-      "dayChg": -4.47,
+      "px": 25700.0,
+      "dayChg": -4.28,
       "market": "코스피"
     },
     "042700": {
       "name": "한미반도체",
-      "px": 169800.0,
-      "dayChg": -7.31,
+      "px": 170400.0,
+      "dayChg": -6.99,
       "market": "코스피"
     },
     "096770": {
@@ -1249,14 +1171,14 @@
     },
     "003670": {
       "name": "포스코퓨처엠",
-      "px": 179100.0,
-      "dayChg": -5.74,
+      "px": 180200.0,
+      "dayChg": -5.16,
       "market": "코스피"
     },
     "051910": {
       "name": "LG화학",
-      "px": 223000.0,
-      "dayChg": -3.88,
+      "px": 224000.0,
+      "dayChg": -3.45,
       "market": "코스피"
     },
     "086280": {
@@ -1267,56 +1189,56 @@
     },
     "017670": {
       "name": "SK텔레콤",
-      "px": 70300.0,
-      "dayChg": -1.13,
-      "market": "코스피"
-    },
-    "024110": {
-      "name": "기업은행",
-      "px": 18860.0,
-      "dayChg": -1.46,
+      "px": 70500.0,
+      "dayChg": -0.84,
       "market": "코스피"
     },
     "042660": {
       "name": "한화오션",
-      "px": 49000.0,
-      "dayChg": -6.13,
+      "px": 49150.0,
+      "dayChg": -5.84,
       "market": "코스피"
     },
-    "003550": {
-      "name": "LG",
-      "px": 97000.0,
-      "dayChg": -1.42,
+    "024110": {
+      "name": "기업은행",
+      "px": 18870.0,
+      "dayChg": -1.41,
       "market": "코스피"
     },
     "180640": {
       "name": "한진칼",
-      "px": 220000.0,
-      "dayChg": -17.6,
+      "px": 220500.0,
+      "dayChg": -17.42,
+      "market": "코스피"
+    },
+    "003550": {
+      "name": "LG",
+      "px": 96400.0,
+      "dayChg": -2.03,
       "market": "코스피"
     },
     "006800": {
       "name": "미래에셋증권",
-      "px": 25950.0,
-      "dayChg": -5.81,
+      "px": 26050.0,
+      "dayChg": -5.44,
       "market": "코스피"
     },
     "010140": {
       "name": "삼성중공업",
-      "px": 15420.0,
-      "dayChg": -7.11,
+      "px": 15440.0,
+      "dayChg": -6.99,
       "market": "코스피"
     },
     "035720": {
       "name": "카카오",
-      "px": 30600.0,
-      "dayChg": -3.62,
+      "px": 30650.0,
+      "dayChg": -3.46,
       "market": "코스피"
     },
     "028050": {
       "name": "삼성E&A",
-      "px": 66800.0,
-      "dayChg": 1.67,
+      "px": 67100.0,
+      "dayChg": 2.13,
       "market": "코스피"
     },
     "488770": {
@@ -1327,32 +1249,32 @@
     },
     "272210": {
       "name": "한화시스템",
-      "px": 63500.0,
-      "dayChg": -7.16,
+      "px": 63800.0,
+      "dayChg": -6.73,
       "market": "코스피"
     },
     "278470": {
       "name": "에이피알",
-      "px": 304500.0,
-      "dayChg": -3.49,
+      "px": 306000.0,
+      "dayChg": -3.01,
       "market": "코스피"
     },
     "003490": {
       "name": "대한항공",
-      "px": 30750.0,
-      "dayChg": -1.28,
+      "px": 30900.0,
+      "dayChg": -0.8,
       "market": "코스피"
     },
     "030200": {
       "name": "KT",
-      "px": 44500.0,
-      "dayChg": 1.14,
+      "px": 44650.0,
+      "dayChg": 1.48,
       "market": "코스피"
     },
     "010950": {
       "name": "S-Oil",
-      "px": 99700.0,
-      "dayChg": -2.54,
+      "px": 100000.0,
+      "dayChg": -2.25,
       "market": "코스피"
     },
     "133690": {
@@ -1363,26 +1285,26 @@
     },
     "323410": {
       "name": "카카오뱅크",
-      "px": 22650.0,
-      "dayChg": -1.09,
-      "market": "코스피"
-    },
-    "005830": {
-      "name": "DB손해보험",
-      "px": 163800.0,
-      "dayChg": 0.99,
+      "px": 22700.0,
+      "dayChg": -0.87,
       "market": "코스피"
     },
     "047810": {
       "name": "한국항공우주",
-      "px": 109900.0,
-      "dayChg": -3.77,
+      "px": 110200.0,
+      "dayChg": -3.5,
+      "market": "코스피"
+    },
+    "005830": {
+      "name": "DB손해보험",
+      "px": 163600.0,
+      "dayChg": 0.86,
       "market": "코스피"
     },
     "307950": {
       "name": "현대오토에버",
-      "px": 379000.0,
-      "dayChg": -8.67,
+      "px": 383500.0,
+      "dayChg": -7.59,
       "market": "코스피"
     },
     "379800": {
@@ -1393,26 +1315,26 @@
     },
     "267250": {
       "name": "HD현대",
-      "px": 129500.0,
-      "dayChg": -3.36,
+      "px": 129700.0,
+      "dayChg": -3.21,
       "market": "코스피"
     },
     "079550": {
       "name": "LIG디펜스앤에어로스페이스",
-      "px": 454500.0,
-      "dayChg": -7.24,
+      "px": 455500.0,
+      "dayChg": -7.04,
       "market": "코스피"
     },
     "000150": {
       "name": "두산",
-      "px": 667000.0,
-      "dayChg": -9.37,
+      "px": 675000.0,
+      "dayChg": -8.29,
       "market": "코스피"
     },
     "003230": {
       "name": "삼양식품",
-      "px": 1254000.0,
-      "dayChg": -0.56,
+      "px": 1255000.0,
+      "dayChg": -0.48,
       "market": "코스피"
     },
     "379810": {
@@ -1421,28 +1343,28 @@
       "dayChg": -1.83,
       "market": "코스피"
     },
+    "000720": {
+      "name": "현대건설",
+      "px": 81000.0,
+      "dayChg": -3.34,
+      "market": "코스피"
+    },
     "047050": {
       "name": "포스코인터내셔널",
       "px": 51200.0,
       "dayChg": 0.79,
       "market": "코스피"
     },
-    "000720": {
-      "name": "현대건설",
-      "px": 80800.0,
-      "dayChg": -3.58,
-      "market": "코스피"
-    },
     "005940": {
       "name": "NH투자증권",
-      "px": 24200.0,
-      "dayChg": -4.16,
+      "px": 24300.0,
+      "dayChg": -3.76,
       "market": "코스피"
     },
     "259960": {
       "name": "크래프톤",
-      "px": 193900.0,
-      "dayChg": -1.92,
+      "px": 194400.0,
+      "dayChg": -1.67,
       "market": "코스피"
     },
     "071050": {
@@ -1459,26 +1381,32 @@
     },
     "443060": {
       "name": "HD현대마린솔루션",
-      "px": 188500.0,
-      "dayChg": -2.38,
-      "market": "코스피"
-    },
-    "090430": {
-      "name": "아모레퍼시픽",
-      "px": 140100.0,
-      "dayChg": -1.06,
+      "px": 188300.0,
+      "dayChg": -2.49,
       "market": "코스피"
     },
     "064400": {
       "name": "LG씨엔에스",
-      "px": 84200.0,
-      "dayChg": -7.27,
+      "px": 84500.0,
+      "dayChg": -6.94,
+      "market": "코스피"
+    },
+    "090430": {
+      "name": "아모레퍼시픽",
+      "px": 139300.0,
+      "dayChg": -1.62,
+      "market": "코스피"
+    },
+    "000500": {
+      "name": "가온전선",
+      "px": 258000.0,
+      "dayChg": -7.19,
       "market": "코스피"
     },
     "064350": {
       "name": "현대로템",
-      "px": 69700.0,
-      "dayChg": -7.68,
+      "px": 70400.0,
+      "dayChg": -6.75,
       "market": "코스피"
     },
     "352820": {
@@ -1487,46 +1415,40 @@
       "dayChg": -3.08,
       "market": "코스피"
     },
-    "000500": {
-      "name": "가온전선",
-      "px": 252500.0,
-      "dayChg": -9.17,
-      "market": "코스피"
-    },
     "078930": {
       "name": "GS",
-      "px": 80000.0,
-      "dayChg": -3.26,
+      "px": 80600.0,
+      "dayChg": -2.54,
       "market": "코스피"
     },
     "011070": {
       "name": "LG이노텍",
-      "px": 312500.0,
-      "dayChg": -6.44,
+      "px": 313500.0,
+      "dayChg": -6.14,
       "market": "코스피"
     },
     "326030": {
       "name": "SK바이오팜",
-      "px": 90400.0,
-      "dayChg": -2.16,
+      "px": 90600.0,
+      "dayChg": -1.95,
       "market": "코스피"
     },
     "016360": {
       "name": "삼성증권",
-      "px": 78600.0,
-      "dayChg": -4.61,
+      "px": 79000.0,
+      "dayChg": -4.13,
       "market": "코스피"
     },
     "021240": {
       "name": "코웨이",
-      "px": 99400.0,
-      "dayChg": 0.2,
+      "px": 99600.0,
+      "dayChg": 0.4,
       "market": "코스피"
     },
     "161390": {
       "name": "한국타이어앤테크놀로지",
-      "px": 56200.0,
-      "dayChg": -1.4,
+      "px": 56300.0,
+      "dayChg": -1.23,
       "market": "코스피"
     },
     "396500": {
@@ -1537,8 +1459,8 @@
     },
     "006260": {
       "name": "LS",
-      "px": 215000.0,
-      "dayChg": -7.92,
+      "px": 218000.0,
+      "dayChg": -6.64,
       "market": "코스피"
     },
     "459580": {
@@ -1549,14 +1471,14 @@
     },
     "032640": {
       "name": "LG유플러스",
-      "px": 14720.0,
-      "dayChg": 0.68,
+      "px": 14730.0,
+      "dayChg": 0.75,
       "market": "코스피"
     },
     "128940": {
       "name": "한미약품",
-      "px": 475500.0,
-      "dayChg": -3.26,
+      "px": 477000.0,
+      "dayChg": -2.95,
       "market": "코스피"
     },
     "278530": {
@@ -1567,26 +1489,26 @@
     },
     "039490": {
       "name": "키움증권",
-      "px": 223500.0,
-      "dayChg": -7.26,
-      "market": "코스피"
-    },
-    "000100": {
-      "name": "유한양행",
-      "px": 77300.0,
-      "dayChg": -2.15,
+      "px": 224500.0,
+      "dayChg": -6.85,
       "market": "코스피"
     },
     "007660": {
       "name": "이수페타시스",
-      "px": 77400.0,
-      "dayChg": -8.73,
+      "px": 78300.0,
+      "dayChg": -7.67,
+      "market": "코스피"
+    },
+    "000100": {
+      "name": "유한양행",
+      "px": 77500.0,
+      "dayChg": -1.9,
       "market": "코스피"
     },
     "009830": {
       "name": "한화솔루션",
-      "px": 23650.0,
-      "dayChg": -3.67,
+      "px": 24200.0,
+      "dayChg": -1.43,
       "market": "코스피"
     },
     "498400": {
@@ -1597,8 +1519,8 @@
     },
     "029780": {
       "name": "삼성카드",
-      "px": 42350.0,
-      "dayChg": -1.28,
+      "px": 42250.0,
+      "dayChg": -1.52,
       "market": "코스피"
     },
     "229200": {
@@ -1609,8 +1531,8 @@
     },
     "047040": {
       "name": "대우건설",
-      "px": 11560.0,
-      "dayChg": -6.4,
+      "px": 11630.0,
+      "dayChg": -5.83,
       "market": "코스피"
     },
     "458730": {
@@ -1621,14 +1543,20 @@
     },
     "088980": {
       "name": "맥쿼리인프라",
-      "px": 9630.0,
-      "dayChg": -0.21,
+      "px": 9640.0,
+      "dayChg": -0.1,
       "market": "코스피"
     },
     "241560": {
       "name": "두산밥캣",
-      "px": 47800.0,
-      "dayChg": -3.14,
+      "px": 47850.0,
+      "dayChg": -3.04,
+      "market": "코스피"
+    },
+    "377300": {
+      "name": "카카오페이",
+      "px": 33850.0,
+      "dayChg": -7.01,
       "market": "코스피"
     },
     "381180": {
@@ -1637,22 +1565,16 @@
       "dayChg": -2.05,
       "market": "코스피"
     },
-    "377300": {
-      "name": "카카오페이",
-      "px": 33650.0,
-      "dayChg": -7.55,
-      "market": "코스피"
-    },
     "271560": {
       "name": "오리온",
-      "px": 113400.0,
-      "dayChg": -0.35,
+      "px": 113600.0,
+      "dayChg": -0.18,
       "market": "코스피"
     },
     "000880": {
       "name": "한화",
-      "px": 83600.0,
-      "dayChg": -4.89,
+      "px": 83900.0,
+      "dayChg": -4.55,
       "market": "코스피"
     },
     "175330": {
@@ -1663,26 +1585,26 @@
     },
     "001440": {
       "name": "대한전선",
-      "px": 21400.0,
-      "dayChg": -9.89,
-      "market": "코스피"
-    },
-    "353200": {
-      "name": "대덕전자",
-      "px": 84300.0,
-      "dayChg": -7.26,
+      "px": 21800.0,
+      "dayChg": -8.21,
       "market": "코스피"
     },
     "062040": {
       "name": "산일전기",
-      "px": 135800.0,
-      "dayChg": -9.04,
+      "px": 138000.0,
+      "dayChg": -7.57,
+      "market": "코스피"
+    },
+    "353200": {
+      "name": "대덕전자",
+      "px": 85400.0,
+      "dayChg": -6.05,
       "market": "코스피"
     },
     "012750": {
       "name": "에스원",
-      "px": 106600.0,
-      "dayChg": 0.85,
+      "px": 106700.0,
+      "dayChg": 0.95,
       "market": "코스피"
     },
     "138930": {
@@ -1693,8 +1615,8 @@
     },
     "036570": {
       "name": "NC",
-      "px": 184000.0,
-      "dayChg": -2.44,
+      "px": 183700.0,
+      "dayChg": -2.6,
       "market": "코스피"
     },
     "122630": {
@@ -1705,8 +1627,8 @@
     },
     "267270": {
       "name": "HD건설기계",
-      "px": 82000.0,
-      "dayChg": -7.24,
+      "px": 82300.0,
+      "dayChg": -6.9,
       "market": "코스피"
     },
     "091160": {
@@ -1717,8 +1639,8 @@
     },
     "008930": {
       "name": "한미사이언스",
-      "px": 55800.0,
-      "dayChg": -1.93,
+      "px": 55600.0,
+      "dayChg": -2.28,
       "market": "코스피"
     },
     "357870": {
@@ -1739,40 +1661,40 @@
       "dayChg": -1.06,
       "market": "코스피"
     },
-    "192820": {
-      "name": "코스맥스",
-      "px": 328000.0,
-      "dayChg": -1.94,
-      "market": "코스피"
-    },
     "001040": {
       "name": "CJ",
-      "px": 127400.0,
-      "dayChg": -3.04,
+      "px": 127600.0,
+      "dayChg": -2.89,
+      "market": "코스피"
+    },
+    "192820": {
+      "name": "코스맥스",
+      "px": 326500.0,
+      "dayChg": -2.39,
       "market": "코스피"
     },
     "454910": {
       "name": "두산로보틱스",
-      "px": 56200.0,
-      "dayChg": -8.47,
-      "market": "코스피"
-    },
-    "051900": {
-      "name": "LG생활건강",
-      "px": 243000.0,
-      "dayChg": -1.82,
+      "px": 56600.0,
+      "dayChg": -7.82,
       "market": "코스피"
     },
     "010060": {
       "name": "OCI홀딩스",
-      "px": 194700.0,
-      "dayChg": -7.06,
+      "px": 196900.0,
+      "dayChg": -6.01,
+      "market": "코스피"
+    },
+    "051900": {
+      "name": "LG생활건강",
+      "px": 243500.0,
+      "dayChg": -1.62,
       "market": "코스피"
     },
     "018880": {
       "name": "한온시스템",
-      "px": 3505.0,
-      "dayChg": -4.76,
+      "px": 3530.0,
+      "dayChg": -4.08,
       "market": "코스피"
     },
     "004020": {
@@ -1783,14 +1705,14 @@
     },
     "011790": {
       "name": "SKC",
-      "px": 71300.0,
-      "dayChg": -6.06,
+      "px": 71600.0,
+      "dayChg": -5.67,
       "market": "코스피"
     },
     "022100": {
       "name": "포스코DX",
-      "px": 22850.0,
-      "dayChg": -2.97,
+      "px": 22900.0,
+      "dayChg": -2.76,
       "market": "코스피"
     },
     "148020": {
@@ -1801,8 +1723,14 @@
     },
     "034220": {
       "name": "LG디스플레이",
-      "px": 6750.0,
-      "dayChg": -6.77,
+      "px": 6790.0,
+      "dayChg": -6.22,
+      "market": "코스피"
+    },
+    "088350": {
+      "name": "한화생명",
+      "px": 3845.0,
+      "dayChg": -3.15,
       "market": "코스피"
     },
     "455890": {
@@ -1811,22 +1739,16 @@
       "dayChg": 0.03,
       "market": "코스피"
     },
-    "088350": {
-      "name": "한화생명",
-      "px": 3830.0,
-      "dayChg": -3.53,
+    "009420": {
+      "name": "한올바이오파마",
+      "px": 63400.0,
+      "dayChg": -0.63,
       "market": "코스피"
     },
     "000990": {
       "name": "DB하이텍",
-      "px": 75700.0,
-      "dayChg": -7.12,
-      "market": "코스피"
-    },
-    "009420": {
-      "name": "한올바이오파마",
-      "px": 63000.0,
-      "dayChg": -1.25,
+      "px": 75900.0,
+      "dayChg": -6.87,
       "market": "코스피"
     },
     "381170": {
@@ -1837,8 +1759,8 @@
     },
     "085620": {
       "name": "미래에셋생명",
-      "px": 24250.0,
-      "dayChg": -3.58,
+      "px": 24300.0,
+      "dayChg": -3.38,
       "market": "코스피"
     },
     "233740": {
@@ -1861,8 +1783,8 @@
     },
     "002380": {
       "name": "KCC",
-      "px": 375000.0,
-      "dayChg": -3.6,
+      "px": 376500.0,
+      "dayChg": -3.21,
       "market": "코스피"
     },
     "273130": {
@@ -1871,34 +1793,34 @@
       "dayChg": 0.23,
       "market": "코스피"
     },
+    "161890": {
+      "name": "한국콜마",
+      "px": 136300.0,
+      "dayChg": -3.67,
+      "market": "코스피"
+    },
     "411060": {
       "name": "ACE KRX금현물",
       "px": 21565.0,
       "dayChg": -0.74,
       "market": "코스피"
     },
-    "161890": {
-      "name": "한국콜마",
-      "px": 136200.0,
-      "dayChg": -3.75,
+    "103590": {
+      "name": "일진전기",
+      "px": 64900.0,
+      "dayChg": -6.08,
       "market": "코스피"
     },
     "111770": {
       "name": "영원무역",
-      "px": 69300.0,
-      "dayChg": -1.7,
-      "market": "코스피"
-    },
-    "103590": {
-      "name": "일진전기",
-      "px": 64100.0,
-      "dayChg": -7.24,
+      "px": 69400.0,
+      "dayChg": -1.56,
       "market": "코스피"
     },
     "001450": {
       "name": "현대해상",
-      "px": 35700.0,
-      "dayChg": -1.38,
+      "px": 35750.0,
+      "dayChg": -1.24,
       "market": "코스피"
     },
     "395160": {
@@ -1907,46 +1829,46 @@
       "dayChg": -6.48,
       "market": "코스피"
     },
-    "302440": {
-      "name": "SK바이오사이언스",
-      "px": 37700.0,
-      "dayChg": -2.58,
-      "market": "코스피"
-    },
     "052690": {
       "name": "한전기술",
-      "px": 76900.0,
-      "dayChg": -5.88,
+      "px": 77500.0,
+      "dayChg": -5.14,
       "market": "코스피"
     },
-    "035250": {
-      "name": "강원랜드",
-      "px": 13320.0,
-      "dayChg": -2.63,
+    "302440": {
+      "name": "SK바이오사이언스",
+      "px": 37650.0,
+      "dayChg": -2.71,
       "market": "코스피"
     },
     "066970": {
       "name": "엘앤에프",
-      "px": 70000.0,
-      "dayChg": -3.05,
+      "px": 70500.0,
+      "dayChg": -2.35,
+      "market": "코스피"
+    },
+    "035250": {
+      "name": "강원랜드",
+      "px": 13330.0,
+      "dayChg": -2.56,
       "market": "코스피"
     },
     "097950": {
       "name": "CJ제일제당",
-      "px": 188100.0,
-      "dayChg": -0.05,
+      "px": 188000.0,
+      "dayChg": -0.11,
+      "market": "코스피"
+    },
+    "028670": {
+      "name": "팬오션",
+      "px": 5280.0,
+      "dayChg": -1.49,
       "market": "코스피"
     },
     "310970": {
       "name": "TIGER MSCI Korea TR",
       "px": 36705.0,
       "dayChg": -4.84,
-      "market": "코스피"
-    },
-    "028670": {
-      "name": "팬오션",
-      "px": 5250.0,
-      "dayChg": -2.05,
       "market": "코스피"
     },
     "481050": {
@@ -1957,32 +1879,32 @@
     },
     "006360": {
       "name": "GS건설",
-      "px": 31250.0,
-      "dayChg": -1.57,
+      "px": 31500.0,
+      "dayChg": -0.79,
       "market": "코스피"
     },
     "031210": {
       "name": "서울보증보험",
-      "px": 37550.0,
-      "dayChg": -3.72,
+      "px": 37750.0,
+      "dayChg": -3.21,
       "market": "코스피"
     },
     "139130": {
       "name": "iM금융지주",
-      "px": 16360.0,
-      "dayChg": -0.43,
+      "px": 16350.0,
+      "dayChg": -0.49,
       "market": "코스피"
     },
     "026960": {
       "name": "동서",
-      "px": 25700.0,
-      "dayChg": 0.98,
+      "px": 25800.0,
+      "dayChg": 1.38,
       "market": "코스피"
     },
     "251270": {
       "name": "넷마블",
-      "px": 30700.0,
-      "dayChg": -2.69,
+      "px": 30750.0,
+      "dayChg": -2.54,
       "market": "코스피"
     },
     "486290": {
@@ -1991,16 +1913,16 @@
       "dayChg": -1.67,
       "market": "코스피"
     },
+    "017800": {
+      "name": "현대엘리베이터",
+      "px": 67600.0,
+      "dayChg": 0.15,
+      "market": "코스피"
+    },
     "395270": {
       "name": "HANARO Fn K-반도체",
       "px": 41015.0,
       "dayChg": -6.57,
-      "market": "코스피"
-    },
-    "017800": {
-      "name": "현대엘리베이터",
-      "px": 67300.0,
-      "dayChg": -0.3,
       "market": "코스피"
     },
     "102780": {
@@ -2029,44 +1951,38 @@
     },
     "007340": {
       "name": "DN오토모티브",
-      "px": 40900.0,
-      "dayChg": -0.24,
+      "px": 41000.0,
+      "dayChg": 0.0,
       "market": "코스피"
     },
     "383220": {
       "name": "F&F",
-      "px": 61800.0,
-      "dayChg": 1.15,
+      "px": 62300.0,
+      "dayChg": 1.96,
       "market": "코스피"
     },
     "004800": {
       "name": "효성",
-      "px": 140800.0,
-      "dayChg": -5.44,
+      "px": 142000.0,
+      "dayChg": -4.63,
       "market": "코스피"
     },
     "011780": {
       "name": "금호석유화학",
-      "px": 94300.0,
-      "dayChg": -3.28,
+      "px": 94600.0,
+      "dayChg": -2.97,
       "market": "코스피"
     },
     "020150": {
       "name": "롯데에너지머티리얼즈",
-      "px": 43400.0,
-      "dayChg": -5.45,
+      "px": 43900.0,
+      "dayChg": -4.36,
       "market": "코스피"
     },
     "457190": {
       "name": "이수스페셜티케미컬",
-      "px": 75200.0,
-      "dayChg": -8.29,
-      "market": "코스피"
-    },
-    "282330": {
-      "name": "BGF리테일",
-      "px": 131400.0,
-      "dayChg": 0.15,
+      "px": 75800.0,
+      "dayChg": -7.56,
       "market": "코스피"
     },
     "449170": {
@@ -2075,28 +1991,40 @@
       "dayChg": 0.0,
       "market": "코스피"
     },
+    "282330": {
+      "name": "BGF리테일",
+      "px": 130700.0,
+      "dayChg": -0.38,
+      "market": "코스피"
+    },
     "004990": {
       "name": "롯데지주",
       "px": 22350.0,
       "dayChg": -2.4,
       "market": "코스피"
     },
+    "489790": {
+      "name": "한화비전",
+      "px": 43850.0,
+      "dayChg": 1.74,
+      "market": "코스피"
+    },
     "023530": {
       "name": "롯데쇼핑",
-      "px": 77900.0,
-      "dayChg": -3.11,
+      "px": 78000.0,
+      "dayChg": -2.99,
       "market": "코스피"
     },
     "002790": {
       "name": "아모레퍼시픽홀딩스",
-      "px": 28800.0,
-      "dayChg": -2.21,
+      "px": 28750.0,
+      "dayChg": -2.38,
       "market": "코스피"
     },
-    "489790": {
-      "name": "한화비전",
-      "px": 43450.0,
-      "dayChg": 0.81,
+    "082740": {
+      "name": "한화엔진",
+      "px": 26300.0,
+      "dayChg": -8.36,
       "market": "코스피"
     },
     "385540": {
@@ -2105,10 +2033,10 @@
       "dayChg": 0.21,
       "market": "코스피"
     },
-    "082740": {
-      "name": "한화엔진",
-      "px": 26100.0,
-      "dayChg": -9.06,
+    "004370": {
+      "name": "농심",
+      "px": 354500.0,
+      "dayChg": 1.87,
       "market": "코스피"
     },
     "161510": {
@@ -2117,10 +2045,16 @@
       "dayChg": -1.17,
       "market": "코스피"
     },
-    "004370": {
-      "name": "농심",
-      "px": 353000.0,
-      "dayChg": 1.44,
+    "450080": {
+      "name": "에코프로머티",
+      "px": 30000.0,
+      "dayChg": -3.38,
+      "market": "코스피"
+    },
+    "001720": {
+      "name": "신영증권",
+      "px": 128100.0,
+      "dayChg": -3.54,
       "market": "코스피"
     },
     "089860": {
@@ -2129,28 +2063,16 @@
       "dayChg": 0.0,
       "market": "코스피"
     },
-    "450080": {
-      "name": "에코프로머티",
-      "px": 29600.0,
-      "dayChg": -4.67,
-      "market": "코스피"
-    },
-    "001720": {
-      "name": "신영증권",
-      "px": 126900.0,
-      "dayChg": -4.44,
+    "014680": {
+      "name": "한솔케미칼",
+      "px": 193400.0,
+      "dayChg": -3.78,
       "market": "코스피"
     },
     "003690": {
       "name": "코리안리",
-      "px": 11820.0,
-      "dayChg": -1.66,
-      "market": "코스피"
-    },
-    "014680": {
-      "name": "한솔케미칼",
-      "px": 192800.0,
-      "dayChg": -4.08,
+      "px": 11810.0,
+      "dayChg": -1.75,
       "market": "코스피"
     },
     "279570": {
@@ -2161,8 +2083,8 @@
     },
     "181710": {
       "name": "NHN",
-      "px": 63300.0,
-      "dayChg": -5.94,
+      "px": 64100.0,
+      "dayChg": -4.75,
       "market": "코스피"
     },
     "426030": {
@@ -2173,134 +2095,140 @@
     },
     "196170": {
       "name": "알테오젠",
-      "px": 182000.0,
-      "dayChg": -5.99,
+      "px": 182900.0,
+      "dayChg": -5.53,
       "market": "코스닥"
     },
     "277810": {
       "name": "레인보우로보틱스",
-      "px": 507000.0,
-      "dayChg": -14.93,
+      "px": 513000.0,
+      "dayChg": -13.93,
       "market": "코스닥"
     },
     "247540": {
       "name": "에코프로비엠",
-      "px": 89300.0,
-      "dayChg": -6.39,
+      "px": 90100.0,
+      "dayChg": -5.56,
       "market": "코스닥"
     },
     "086520": {
       "name": "에코프로",
-      "px": 70400.0,
-      "dayChg": -6.13,
+      "px": 70700.0,
+      "dayChg": -5.73,
       "market": "코스닥"
     },
     "036930": {
       "name": "주성엔지니어링",
-      "px": 156400.0,
-      "dayChg": -8.75,
+      "px": 157900.0,
+      "dayChg": -7.88,
       "market": "코스닥"
     },
     "222800": {
       "name": "심텍",
-      "px": 112100.0,
-      "dayChg": -9.96,
+      "px": 113200.0,
+      "dayChg": -9.08,
       "market": "코스닥"
     },
     "000250": {
       "name": "삼천당제약",
-      "px": 188900.0,
-      "dayChg": -7.17,
+      "px": 189700.0,
+      "dayChg": -6.78,
       "market": "코스닥"
     },
     "058470": {
       "name": "리노공업",
-      "px": 52900.0,
-      "dayChg": -6.04,
+      "px": 53200.0,
+      "dayChg": -5.51,
       "market": "코스닥"
     },
     "108490": {
       "name": "로보티즈",
-      "px": 265000.0,
-      "dayChg": -12.11,
+      "px": 269000.0,
+      "dayChg": -10.78,
       "market": "코스닥"
     },
     "028300": {
       "name": "HLB",
-      "px": 28650.0,
-      "dayChg": -5.13,
+      "px": 28750.0,
+      "dayChg": -4.8,
       "market": "코스닥"
     },
     "039030": {
       "name": "이오테크닉스",
-      "px": 307500.0,
-      "dayChg": -7.66,
+      "px": 309500.0,
+      "dayChg": -7.06,
       "market": "코스닥"
     },
     "240810": {
       "name": "원익IPS",
-      "px": 72400.0,
-      "dayChg": -7.3,
+      "px": 73000.0,
+      "dayChg": -6.53,
       "market": "코스닥"
     },
     "403870": {
       "name": "HPSP",
-      "px": 41550.0,
-      "dayChg": -7.67,
+      "px": 41600.0,
+      "dayChg": -7.56,
       "market": "코스닥"
     },
     "031980": {
       "name": "피에스케이홀딩스",
-      "px": 142000.0,
-      "dayChg": -5.4,
+      "px": 143500.0,
+      "dayChg": -4.4,
       "market": "코스닥"
     },
     "310210": {
       "name": "보로노이",
-      "px": 150600.0,
-      "dayChg": -3.15,
+      "px": 151200.0,
+      "dayChg": -2.77,
       "market": "코스닥"
     },
     "214450": {
       "name": "파마리서치",
-      "px": 254000.0,
-      "dayChg": -6.96,
+      "px": 255000.0,
+      "dayChg": -6.59,
       "market": "코스닥"
     },
     "095340": {
       "name": "ISC",
-      "px": 122800.0,
-      "dayChg": -12.41,
+      "px": 124300.0,
+      "dayChg": -11.34,
       "market": "코스닥"
     },
     "319660": {
       "name": "피에스케이",
-      "px": 86500.0,
-      "dayChg": -6.79,
+      "px": 87600.0,
+      "dayChg": -5.6,
       "market": "코스닥"
     },
     "226950": {
       "name": "올릭스",
-      "px": 109500.0,
-      "dayChg": -3.86,
+      "px": 110200.0,
+      "dayChg": -3.25,
       "market": "코스닥"
     },
     "298380": {
       "name": "에이비엘바이오",
-      "px": 44450.0,
-      "dayChg": -6.62,
-      "market": "코스닥"
-    },
-    "145020": {
-      "name": "휴젤",
-      "px": 194300.0,
-      "dayChg": -4.05,
+      "px": 44850.0,
+      "dayChg": -5.78,
       "market": "코스닥"
     },
     "141080": {
       "name": "리가켐바이오",
-      "px": 63800.0,
-      "dayChg": -7.94,
+      "px": 64200.0,
+      "dayChg": -7.36,
+      "market": "코스닥"
+    },
+    "145020": {
+      "name": "휴젤",
+      "px": 194400.0,
+      "dayChg": -4.0,
+      "market": "코스닥"
+    },
+    "030530": {
+      "name": "원익홀딩스",
+      "px": 28500.0,
+      "dayChg": -9.09,
       "market": "코스닥"
     },
     "010170": {
@@ -2309,34 +2237,40 @@
       "dayChg": -3.82,
       "market": "코스닥"
     },
-    "030530": {
-      "name": "원익홀딩스",
-      "px": 28100.0,
-      "dayChg": -10.37,
+    "087010": {
+      "name": "펩트론",
+      "px": 92100.0,
+      "dayChg": -5.64,
       "market": "코스닥"
     },
     "041510": {
       "name": "에스엠",
-      "px": 92300.0,
-      "dayChg": -5.33,
-      "market": "코스닥"
-    },
-    "087010": {
-      "name": "펩트론",
-      "px": 90600.0,
-      "dayChg": -7.17,
+      "px": 92500.0,
+      "dayChg": -5.13,
       "market": "코스닥"
     },
     "319400": {
       "name": "현대무벡스",
-      "px": 18350.0,
-      "dayChg": -6.81,
+      "px": 18520.0,
+      "dayChg": -5.94,
       "market": "코스닥"
     },
     "058610": {
       "name": "에스피지",
-      "px": 89400.0,
-      "dayChg": -9.88,
+      "px": 89900.0,
+      "dayChg": -9.37,
+      "market": "코스닥"
+    },
+    "437730": {
+      "name": "삼현",
+      "px": 61300.0,
+      "dayChg": -12.55,
+      "market": "코스닥"
+    },
+    "064760": {
+      "name": "티씨케이",
+      "px": 176900.0,
+      "dayChg": -6.0,
       "market": "코스닥"
     },
     "263750": {
@@ -2345,34 +2279,22 @@
       "dayChg": -4.13,
       "market": "코스닥"
     },
-    "064760": {
-      "name": "티씨케이",
-      "px": 175900.0,
-      "dayChg": -6.54,
-      "market": "코스닥"
-    },
-    "437730": {
-      "name": "삼현",
-      "px": 60900.0,
-      "dayChg": -13.12,
-      "market": "코스닥"
-    },
     "347850": {
       "name": "디앤디파마텍",
-      "px": 42250.0,
-      "dayChg": -3.21,
-      "market": "코스닥"
-    },
-    "178320": {
-      "name": "서진시스템",
-      "px": 30400.0,
-      "dayChg": -11.63,
+      "px": 42500.0,
+      "dayChg": -2.63,
       "market": "코스닥"
     },
     "357780": {
       "name": "솔브레인",
-      "px": 249000.0,
-      "dayChg": -7.09,
+      "px": 251000.0,
+      "dayChg": -6.34,
+      "market": "코스닥"
+    },
+    "178320": {
+      "name": "서진시스템",
+      "px": 30500.0,
+      "dayChg": -11.34,
       "market": "코스닥"
     },
     "140410": {
@@ -2383,14 +2305,20 @@
     },
     "257720": {
       "name": "실리콘투",
-      "px": 29350.0,
-      "dayChg": -7.41,
+      "px": 29450.0,
+      "dayChg": -7.1,
       "market": "코스닥"
     },
     "080220": {
       "name": "제주반도체",
-      "px": 53800.0,
-      "dayChg": -8.03,
+      "px": 54400.0,
+      "dayChg": -7.01,
+      "market": "코스닥"
+    },
+    "131290": {
+      "name": "티에스이",
+      "px": 167400.0,
+      "dayChg": -6.79,
       "market": "코스닥"
     },
     "053800": {
@@ -2399,142 +2327,136 @@
       "dayChg": -3.82,
       "market": "코스닥"
     },
-    "084370": {
-      "name": "유진테크",
-      "px": 79800.0,
-      "dayChg": -9.01,
-      "market": "코스닥"
-    },
-    "131290": {
-      "name": "티에스이",
-      "px": 164800.0,
-      "dayChg": -8.24,
-      "market": "코스닥"
-    },
     "095610": {
       "name": "테스",
-      "px": 94000.0,
-      "dayChg": -2.19,
+      "px": 95100.0,
+      "dayChg": -1.04,
+      "market": "코스닥"
+    },
+    "084370": {
+      "name": "유진테크",
+      "px": 80400.0,
+      "dayChg": -8.32,
       "market": "코스닥"
     },
     "005290": {
       "name": "동진쎄미켐",
-      "px": 35450.0,
-      "dayChg": -6.09,
+      "px": 35800.0,
+      "dayChg": -5.17,
       "market": "코스닥"
     },
     "068760": {
       "name": "셀트리온제약",
-      "px": 40600.0,
-      "dayChg": -3.1,
+      "px": 40750.0,
+      "dayChg": -2.74,
       "market": "코스닥"
     },
     "218410": {
       "name": "RFHIC",
-      "px": 65300.0,
-      "dayChg": -12.11,
+      "px": 66100.0,
+      "dayChg": -11.04,
       "market": "코스닥"
     },
     "098460": {
       "name": "고영",
-      "px": 25300.0,
-      "dayChg": -8.17,
+      "px": 25450.0,
+      "dayChg": -7.62,
       "market": "코스닥"
     },
     "440110": {
       "name": "파두",
-      "px": 33650.0,
-      "dayChg": -7.43,
+      "px": 34150.0,
+      "dayChg": -6.05,
       "market": "코스닥"
     },
     "035900": {
       "name": "JYP Ent.",
-      "px": 47300.0,
-      "dayChg": -4.25,
+      "px": 47450.0,
+      "dayChg": -3.95,
       "market": "코스닥"
     },
     "237690": {
       "name": "에스티팜",
-      "px": 78800.0,
-      "dayChg": -5.74,
-      "market": "코스닥"
-    },
-    "078600": {
-      "name": "대주전자재료",
-      "px": 101300.0,
-      "dayChg": -6.64,
+      "px": 79100.0,
+      "dayChg": -5.38,
       "market": "코스닥"
     },
     "067310": {
       "name": "하나마이크론",
-      "px": 23950.0,
-      "dayChg": -6.81,
+      "px": 24300.0,
+      "dayChg": -5.45,
+      "market": "코스닥"
+    },
+    "078600": {
+      "name": "대주전자재료",
+      "px": 102300.0,
+      "dayChg": -5.71,
       "market": "코스닥"
     },
     "043260": {
       "name": "성호전자",
-      "px": 21000.0,
-      "dayChg": -8.7,
+      "px": 21100.0,
+      "dayChg": -8.26,
       "market": "코스닥"
     },
     "950260": {
       "name": "인제니아테라퓨틱스(Reg.S)",
-      "px": 31600.0,
-      "dayChg": -2.47,
+      "px": 31700.0,
+      "dayChg": -2.16,
       "market": "코스닥"
     },
     "032820": {
       "name": "우리기술",
-      "px": 9000.0,
-      "dayChg": -7.22,
+      "px": 9080.0,
+      "dayChg": -6.39,
       "market": "코스닥"
     },
     "323280": {
       "name": "태성",
-      "px": 50700.0,
-      "dayChg": -12.28,
+      "px": 51100.0,
+      "dayChg": -11.59,
       "market": "코스닥"
     },
     "214370": {
       "name": "케어젠",
-      "px": 27350.0,
-      "dayChg": -6.34,
+      "px": 27400.0,
+      "dayChg": -6.16,
       "market": "코스닥"
     },
     "214150": {
       "name": "클래시스",
-      "px": 22150.0,
-      "dayChg": -6.54,
+      "px": 22250.0,
+      "dayChg": -6.12,
       "market": "코스닥"
     },
     "036540": {
       "name": "SFA반도체",
-      "px": 8160.0,
-      "dayChg": -10.13,
+      "px": 8240.0,
+      "dayChg": -9.25,
       "market": "코스닥"
     },
     "131970": {
       "name": "두산테스나",
-      "px": 69000.0,
-      "dayChg": -11.31,
+      "px": 69700.0,
+      "dayChg": -10.41,
       "market": "코스닥"
     },
     "089030": {
       "name": "테크윙",
-      "px": 35800.0,
-      "dayChg": -7.49,
+      "px": 35950.0,
+      "dayChg": -7.11,
       "market": "코스닥"
     },
     "290650": {
       "name": "엘앤씨바이오",
-      "px": 21700.0,
-      "dayChg": -5.65,
+      "px": 21750.0,
+      "dayChg": -5.43,
       "market": "코스닥"
     },
     "140860": {
       "name": "파크시스템스",
-      "px": 187300.0,
-      "dayChg": -6.12,
+      "px": 188300.0,
+      "dayChg": -5.61,
       "market": "코스닥"
     },
     "060370": {
@@ -2545,8 +2467,14 @@
     },
     "007390": {
       "name": "네이처셀",
-      "px": 20100.0,
-      "dayChg": -2.9,
+      "px": 20200.0,
+      "dayChg": -2.42,
+      "market": "코스닥"
+    },
+    "293490": {
+      "name": "카카오게임즈",
+      "px": 11790.0,
+      "dayChg": -3.36,
       "market": "코스닥"
     },
     "241710": {
@@ -2555,52 +2483,52 @@
       "dayChg": -3.29,
       "market": "코스닥"
     },
-    "293490": {
-      "name": "카카오게임즈",
-      "px": 11780.0,
-      "dayChg": -3.44,
-      "market": "코스닥"
-    },
     "003380": {
       "name": "하림지주",
-      "px": 11170.0,
-      "dayChg": -2.87,
+      "px": 11200.0,
+      "dayChg": -2.61,
       "market": "코스닥"
     },
     "086450": {
       "name": "동국제약",
-      "px": 26900.0,
-      "dayChg": -3.41,
+      "px": 27000.0,
+      "dayChg": -3.05,
       "market": "코스닥"
     },
     "039200": {
       "name": "오스코텍",
-      "px": 31500.0,
-      "dayChg": -6.11,
+      "px": 31450.0,
+      "dayChg": -6.26,
       "market": "코스닥"
     },
     "491000": {
       "name": "리브스메드",
-      "px": 47200.0,
-      "dayChg": -5.51,
+      "px": 47250.0,
+      "dayChg": -5.41,
       "market": "코스닥"
     },
     "328130": {
       "name": "루닛",
-      "px": 15930.0,
-      "dayChg": -8.08,
-      "market": "코스닥"
-    },
-    "096530": {
-      "name": "씨젠",
-      "px": 25250.0,
-      "dayChg": -3.99,
+      "px": 16010.0,
+      "dayChg": -7.62,
       "market": "코스닥"
     },
     "083650": {
       "name": "비에이치아이",
-      "px": 37750.0,
-      "dayChg": -9.8,
+      "px": 38250.0,
+      "dayChg": -8.6,
+      "market": "코스닥"
+    },
+    "096530": {
+      "name": "씨젠",
+      "px": 25300.0,
+      "dayChg": -3.8,
+      "market": "코스닥"
+    },
+    "232140": {
+      "name": "와이씨",
+      "px": 14370.0,
+      "dayChg": -6.93,
       "market": "코스닥"
     },
     "065350": {
@@ -2609,22 +2537,28 @@
       "dayChg": 29.97,
       "market": "코스닥"
     },
-    "232140": {
-      "name": "와이씨",
-      "px": 14260.0,
-      "dayChg": -7.64,
-      "market": "코스닥"
-    },
     "035760": {
       "name": "CJ ENM",
-      "px": 52600.0,
-      "dayChg": -2.77,
+      "px": 52700.0,
+      "dayChg": -2.59,
+      "market": "코스닥"
+    },
+    "089970": {
+      "name": "브이엠",
+      "px": 42050.0,
+      "dayChg": 7.41,
       "market": "코스닥"
     },
     "195940": {
       "name": "HK이노엔",
-      "px": 39300.0,
-      "dayChg": -4.5,
+      "px": 39400.0,
+      "dayChg": -4.25,
+      "market": "코스닥"
+    },
+    "950160": {
+      "name": "코오롱티슈진",
+      "px": 13060.0,
+      "dayChg": -15.69,
       "market": "코스닥"
     },
     "347700": {
@@ -2633,40 +2567,28 @@
       "dayChg": -17.62,
       "market": "코스닥"
     },
-    "089970": {
-      "name": "브이엠",
-      "px": 41600.0,
-      "dayChg": 6.26,
-      "market": "코스닥"
-    },
-    "950160": {
-      "name": "코오롱티슈진",
-      "px": 12850.0,
-      "dayChg": -17.04,
-      "market": "코스닥"
-    },
     "100790": {
       "name": "미래에셋벤처투자",
-      "px": 19590.0,
-      "dayChg": -9.52,
+      "px": 19860.0,
+      "dayChg": -8.27,
       "market": "코스닥"
     },
     "420770": {
       "name": "기가비스",
-      "px": 82000.0,
-      "dayChg": -3.53,
+      "px": 82800.0,
+      "dayChg": -2.59,
       "market": "코스닥"
     },
     "356860": {
       "name": "티엘비",
-      "px": 42800.0,
-      "dayChg": -8.35,
+      "px": 43350.0,
+      "dayChg": -7.17,
       "market": "코스닥"
     },
     "056190": {
       "name": "SFA",
-      "px": 26900.0,
-      "dayChg": -4.78,
+      "px": 27050.0,
+      "dayChg": -4.25,
       "market": "코스닥"
     },
     "082920": {
@@ -2677,80 +2599,80 @@
     },
     "251970": {
       "name": "펌텍코리아",
-      "px": 77600.0,
-      "dayChg": -1.77,
+      "px": 77800.0,
+      "dayChg": -1.52,
       "market": "코스닥"
     },
     "204270": {
       "name": "제이앤티씨",
-      "px": 16230.0,
-      "dayChg": -8.31,
+      "px": 16330.0,
+      "dayChg": -7.74,
       "market": "코스닥"
     },
     "121600": {
       "name": "나노신소재",
-      "px": 75200.0,
-      "dayChg": -4.2,
-      "market": "코스닥"
-    },
-    "253450": {
-      "name": "스튜디오드래곤",
-      "px": 30550.0,
-      "dayChg": -3.02,
+      "px": 76100.0,
+      "dayChg": -3.06,
       "market": "코스닥"
     },
     "032500": {
       "name": "케이엠더블유",
-      "px": 21800.0,
-      "dayChg": -11.38,
+      "px": 21950.0,
+      "dayChg": -10.77,
       "market": "코스닥"
     },
-    "356680": {
-      "name": "엑스게이트",
-      "px": 31900.0,
-      "dayChg": 23.4,
+    "253450": {
+      "name": "스튜디오드래곤",
+      "px": 30650.0,
+      "dayChg": -2.7,
       "market": "코스닥"
     },
     "122870": {
       "name": "와이지엔터테인먼트",
-      "px": 48400.0,
-      "dayChg": -4.16,
+      "px": 48500.0,
+      "dayChg": -3.96,
+      "market": "코스닥"
+    },
+    "356680": {
+      "name": "엑스게이트",
+      "px": 31450.0,
+      "dayChg": 21.66,
       "market": "코스닥"
     },
     "099320": {
       "name": "쎄트렉아이",
-      "px": 80300.0,
-      "dayChg": -10.78,
+      "px": 80600.0,
+      "dayChg": -10.44,
       "market": "코스닥"
     },
     "456160": {
       "name": "지투지바이오",
-      "px": 52000.0,
-      "dayChg": 2.77,
+      "px": 52900.0,
+      "dayChg": 4.55,
       "market": "코스닥"
     },
     "083450": {
       "name": "GST",
-      "px": 46800.0,
-      "dayChg": -4.2,
+      "px": 47350.0,
+      "dayChg": -3.07,
       "market": "코스닥"
     },
     "166090": {
       "name": "하나머티리얼즈",
-      "px": 43300.0,
-      "dayChg": -4.94,
+      "px": 43550.0,
+      "dayChg": -4.39,
       "market": "코스닥"
     },
     "092870": {
       "name": "엑시콘",
-      "px": 65200.0,
-      "dayChg": 4.49,
+      "px": 65800.0,
+      "dayChg": 5.45,
       "market": "코스닥"
     },
     "183300": {
       "name": "코미코",
-      "px": 16560.0,
-      "dayChg": -8.36,
+      "px": 16660.0,
+      "dayChg": -7.8,
       "market": "코스닥"
     },
     "093320": {
@@ -2761,15 +2683,15 @@
     },
     "476830": {
       "name": "알지노믹스",
-      "px": 29200.0,
-      "dayChg": -7.15,
+      "px": 29400.0,
+      "dayChg": -6.52,
       "market": "코스닥"
     }
   },
   "scannedTotal": 292,
-  "analyzedDetail": 81,
+  "analyzedDetail": 90,
   "regime": {
-    "score": 38,
+    "score": 41,
     "type": "bear",
     "badge": "🔴 선물급락/환율주의 (네 마녀의 날 D-6 (12/10))",
     "title": "신규 매수 최소화 · 현금 방어 우선",
@@ -2796,12 +2718,12 @@
       "pct": -5.26
     },
     "futNasdaq": {
-      "px": 27053.5,
-      "pct": -2.18
+      "px": 27131.0,
+      "pct": -1.9
     },
     "fxKrw": {
-      "px": 1323.18,
-      "pct": 0.43
+      "px": 1322.25,
+      "pct": 0.36
     }
   },
   "swing": [
@@ -2809,28 +2731,28 @@
       "code": "034730",
       "name": "SK",
       "market": "코스피",
-      "px": 559000.0,
-      "dayChg": -1.93,
-      "slPx": 531050,
-      "tpPx": 614900,
-      "ev": 2.8,
-      "winRate": 78,
-      "rs60": -1.9,
-      "tradingVal": 1409,
+      "px": 561000.0,
+      "dayChg": -1.58,
+      "slPx": 532950,
+      "tpPx": 617100,
+      "ev": 3.1,
+      "winRate": 81,
+      "rs60": -1.6,
+      "tradingVal": 1415,
       "posTags": [
         "주주환원"
       ],
       "why": [
-        "당일 누적 팩트 호재 5건(46/50점): 주주환원",
-        "실수급 반영(32/50점): 거래대금 1,409억 · 외인·기관 쌍끌이 · 고점대비 -8.8%",
+        "당일 누적 팩트 호재 6건(49/50점): 주주환원",
+        "실수급 반영(32/50점): 거래대금 1,415억 · 외인·기관 쌍끌이 · 고점대비 -8.5%",
         "핵심 기사: 반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]"
       ],
-      "score": 78,
+      "score": 81,
       "flowLabel": "외인·기관 쌍끌이",
       "chase": {
         "level": "normal",
         "badge": "💎 추격 전 눌림 구간",
-        "reason": "아직 급등 전(-1.9%) · 거래대금 1409억 · 외인·기관 쌍끌이",
+        "reason": "아직 급등 전(-1.6%) · 거래대금 1415억 · 외인·기관 쌍끌이",
         "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
       },
       "news": [
@@ -2851,6 +2773,43 @@
           "title": "SK | 에코플랜트 완전자회사화 추진, 2027년 주주환원 확대의 조건",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmhaSWYyMXFnRG91d2MwSWVvNTZEVEkza2w5d09FR0lwdzRVUHJHUU54Y2pNVDdzNlkwSEVscGx0MDRWa0Z5UjdZYWtwNDQ3R1B5SXhFQ0h5OU8yUF9ncmp0WHVHaDNib2lkWmF1UEtQdGdlbjUzb042U3VBUUhSQndvQTh4SE5D?oc=5",
           "date": "Thu, 03 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "108490",
+      "name": "로보티즈",
+      "market": "코스닥",
+      "px": 269000.0,
+      "dayChg": -10.78,
+      "slPx": 255550,
+      "tpPx": 295900,
+      "ev": 1.2,
+      "winRate": 62,
+      "rs60": -10.8,
+      "tradingVal": 1396,
+      "posTags": [
+        "실적 성장"
+      ],
+      "why": [
+        "당일 누적 팩트 호재 1건(38/50점): 실적 성장",
+        "실수급 반영(24/50점): 거래대금 1,396억 · 외국인 순매수 · 고점대비 -12.4%",
+        "핵심 기사: \"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\""
+      ],
+      "score": 62,
+      "flowLabel": "외국인 순매수",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(-10.8%) · 거래대금 1396억 · 외국인 순매수",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+          "date": "Fri, 04 Dec 2026"
         }
       ]
     }
@@ -2863,28 +2822,28 @@
       "code": "034730",
       "name": "SK",
       "market": "코스피",
-      "px": 559000.0,
-      "dayChg": -1.93,
-      "slPx": 531050,
-      "tpPx": 614900,
-      "ev": 2.8,
-      "winRate": 78,
-      "rs60": -1.9,
-      "tradingVal": 1409,
+      "px": 561000.0,
+      "dayChg": -1.58,
+      "slPx": 532950,
+      "tpPx": 617100,
+      "ev": 3.1,
+      "winRate": 81,
+      "rs60": -1.6,
+      "tradingVal": 1415,
       "posTags": [
         "주주환원"
       ],
       "why": [
-        "당일 누적 팩트 호재 5건(46/50점): 주주환원",
-        "실수급 반영(32/50점): 거래대금 1,409억 · 외인·기관 쌍끌이 · 고점대비 -8.8%",
+        "당일 누적 팩트 호재 6건(49/50점): 주주환원",
+        "실수급 반영(32/50점): 거래대금 1,415억 · 외인·기관 쌍끌이 · 고점대비 -8.5%",
         "핵심 기사: 반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]"
       ],
-      "score": 78,
+      "score": 81,
       "flowLabel": "외인·기관 쌍끌이",
       "chase": {
         "level": "normal",
         "badge": "💎 추격 전 눌림 구간",
-        "reason": "아직 급등 전(-1.9%) · 거래대금 1409억 · 외인·기관 쌍끌이",
+        "reason": "아직 급등 전(-1.6%) · 거래대금 1415억 · 외인·기관 쌍끌이",
         "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
       },
       "news": [
@@ -2907,6 +2866,43 @@
           "date": "Thu, 03 Dec 2026"
         }
       ]
+    },
+    {
+      "code": "108490",
+      "name": "로보티즈",
+      "market": "코스닥",
+      "px": 269000.0,
+      "dayChg": -10.78,
+      "slPx": 255550,
+      "tpPx": 295900,
+      "ev": 1.2,
+      "winRate": 62,
+      "rs60": -10.8,
+      "tradingVal": 1396,
+      "posTags": [
+        "실적 성장"
+      ],
+      "why": [
+        "당일 누적 팩트 호재 1건(38/50점): 실적 성장",
+        "실수급 반영(24/50점): 거래대금 1,396억 · 외국인 순매수 · 고점대비 -12.4%",
+        "핵심 기사: \"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\""
+      ],
+      "score": 62,
+      "flowLabel": "외국인 순매수",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(-10.8%) · 거래대금 1396억 · 외국인 순매수",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+          "date": "Fri, 04 Dec 2026"
+        }
+      ]
     }
   ],
   "rankedTable": [
@@ -2914,10 +2910,19 @@
       "code": "034730",
       "name": "SK",
       "market": "코스피",
-      "px": 559000.0,
-      "dayChg": -1.93,
-      "rs60": 78,
-      "ev": 2.8
+      "px": 561000.0,
+      "dayChg": -1.58,
+      "rs60": 81,
+      "ev": 3.1
+    },
+    {
+      "code": "108490",
+      "name": "로보티즈",
+      "market": "코스닥",
+      "px": 269000.0,
+      "dayChg": -10.78,
+      "rs60": 62,
+      "ev": 1.2
     }
   ],
   "news": [
@@ -3109,14 +3114,26 @@
     },
     {
       "src": "구글·리포트",
-      "title": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족, 가격 인상이 2027년 이익 성장의 핵심",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU9IVkZveXJYa0xrS0kwMGsyQ0FKTmZsOE5WWUxNbzBldVNoVXJPOEFZb3RwLWtfV3pneVFBZ0lBYms0VHNRZHAxSFQxSnh6ZjlWNTdVTnUzbkt0NmVVeG5mZTZFQjNzMERJUjE2Z3haTnpSbGtzRUg1bjZrQnJCRmdYbVFqV0Rz?oc=5",
+      "title": "롯데웰푸드 | 인도 초코파이 4라인 가동률 100%, 2027년 해외 증설 효과가 관건",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUJDMk5MMHJMWUJhYXZ5NmNWMHJobjFwcU5RcmVHWDAteFBRM0swV2dtTWx4cTRYMHhzNmFFaVp3a3ZfSVpCcl85Wktqand2M25oYlJQa3g1R0lWbm5ZRHBYeUNFOGlZVVVrYVNtQU81WGhyVlRHVUhvX2tXcTdXNWZrWnVCQXFk?oc=5",
       "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "증권사 목표주가는 왜 맨날 틀릴까? 목표주가의 의미부터 증권사 리포트 제대로 읽는 법까지 💸🎯",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yNFBZbnFVM0RaczN6ZFhpeW9tcmJXc2NTRV9SV093YUxlclh1YzZFZWZZZ2xWY1JyQk8ySl9kZ2JUVGdpS0F3ZktveGNpZFM0T284?oc=5",
+      "date": "Thu, 03 Dec 2026"
     },
     {
       "src": "구글·리포트",
       "title": "[모닝 리포트] \"한화비전, 반도체 장비 추가 수주 기대…지금이 매수 적기\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TUnBLOV9fRG5FWGxabm5pWWZVcC12d0FlWW52ZXprZG95a3M0c0hoN0dBTE1JUnZsQTZlTTBQRzFIaDFiWXIwdnhxWkVUQllhajZGMEpVMFVlM2VS?oc=5",
+      "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족, 가격 인상이 2027년 이익 성장의 핵심",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU9IVkZveXJYa0xrS0kwMGsyQ0FKTmZsOE5WWUxNbzBldVNoVXJPOEFZb3RwLWtfV3pneVFBZ0lBYms0VHNRZHAxSFQxSnh6ZjlWNTdVTnUzbkt0NmVVeG5mZTZFQjNzMERJUjE2Z3haTnpSbGtzRUg1bjZrQnJCRmdYbVFqV0Rz?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
@@ -3127,15 +3144,15 @@
     },
     {
       "src": "구글·리포트",
-      "title": "코나아이 | 지역화폐 예산 2.56조원으로 확대, 2027년 플랫폼 이익 성장의 조건",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFB0bGJSYnA3M0huNURUMHFacFg1NmVRVUhYZDZmc21ac3RRcGR1bjAxeTZvYkJ2VkhuendSeVNsQ3dsRGJHRnRTSlpQOUN4TG42UldPOFNETC1JNjBxbWp2WHVITk1rUmNkNVl5SWdkUXlOQ21INGdkX3lDYzdIN3NmamVGVlR1?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[모닝 리포트] 다올투자증권 \"K-방산, 나토 품질인증으로 EU 공급망 문턱 통과\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTzdoR21iNjAyU0ltamk1dVJBU25pOW81ZGoyRlBpczZmWFpyanBBSjZzbUQxSExSVHU3TldjXzFHZUZYVVFVcjNPOU41NFZqU2dTd0RwbmpTdFhV?oc=5",
       "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "코나아이 | 지역화폐 예산 2.56조원으로 확대, 2027년 플랫폼 이익 성장의 조건",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFB0bGJSYnA3M0huNURUMHFacFg1NmVRVUhYZDZmc21ac3RRcGR1bjAxeTZvYkJ2VkhuendSeVNsQ3dsRGJHRnRTSlpQOUN4TG42UldPOFNETC1JNjBxbWp2WHVITk1rUmNkNVl5SWdkUXlOQ21INGdkX3lDYzdIN3NmamVGVlR1?oc=5",
+      "date": "Thu, 03 Dec 2026"
     },
     {
       "src": "구글·리포트",
@@ -3151,14 +3168,14 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] \"2차전지, 전기차 수요 부진에 ESS 수혜주 주목\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gc3lOZDFzb245RVBqeUNTRW9lTW5Ea1EybnRCMG9pQkxTM3B5QkM4WnFJWXFidjM5cTd4czZBZFd6dDI2NDg1T09nTm56b1h2TTd2ZzQyTDlHYnZT?oc=5",
+      "title": "[모닝 리포트] \"엠플러스, 전고체 배터리·방산 장비 수주 확대 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzX1R4WXlXeGNLdDhzRFhWTTdkRmd5ck9MRHZCa3hqeXY0aDhhSHRkYy1xM3BZOFNzNFdFSWQzOWdzMDZIWWxQNDY5ZEowQVhlcEZiU2pKN3JkYnQw?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] \"엠플러스, 전고체 배터리·방산 장비 수주 확대 기대\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzX1R4WXlXeGNLdDhzRFhWTTdkRmd5ck9MRHZCa3hqeXY0aDhhSHRkYy1xM3BZOFNzNFdFSWQzOWdzMDZIWWxQNDY5ZEowQVhlcEZiU2pKN3JkYnQw?oc=5",
+      "title": "[모닝 리포트] \"2차전지, 전기차 수요 부진에 ESS 수혜주 주목\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gc3lOZDFzb245RVBqeUNTRW9lTW5Ea1EybnRCMG9pQkxTM3B5QkM4WnFJWXFidjM5cTd4czZBZFd6dDI2NDg1T09nTm56b1h2TTd2ZzQyTDlHYnZT?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
@@ -3205,14 +3222,8 @@
     },
     {
       "src": "구글·리포트",
-      "title": "증권사 목표주가는 왜 맨날 틀릴까? 목표주가의 의미부터 증권사 리포트 제대로 읽는 법까지 💸🎯",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yNFBZbnFVM0RaczN6ZFhpeW9tcmJXc2NTRV9SV093YUxlclh1YzZFZWZZZ2xWY1JyQk8ySl9kZ2JUVGdpS0F3ZktveGNpZFM0T284?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "롯데웰푸드 | 인도 초코파이 4라인 가동률 100%, 2027년 해외 증설 효과가 관건",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUJDMk5MMHJMWUJhYXZ5NmNWMHJobjFwcU5RcmVHWDAteFBRM0swV2dtTWx4cTRYMHhzNmFFaVp3a3ZfSVpCcl85Wktqand2M25oYlJQa3g1R0lWbm5ZRHBYeUNFOGlZVVVrYVNtQU81WGhyVlRHVUhvX2tXcTdXNWZrWnVCQXFk?oc=5",
+      "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
@@ -3223,9 +3234,57 @@
     },
     {
       "src": "구글·리포트",
+      "title": "[리포트 브리핑]코나아이, '정책은 확정, 선명해진 성장의 방향' 목표가 44,000원 - 신한투자증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14QUVnSVlKallBVGNwWWNyTUtwbk9JQktYRl9mX2VhUUFkYUdrR194OUkxeXJCSW1NaXliYUtFejVCTF9aZWloY0JENUpfbnkzb21DNUJ4OVpOOC1H?oc=5",
+      "date": "Thu, 03 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] LS證 \"코나아이, 지역화폐 예산 확대 수혜…내년 영업익 43%↑\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVERVMkZCM0F5eWp5M2VhbmJ5TEdaRWxwVnFSTmhrdWF5QXBvSGxwVndndVZqMWxLZS10X0pFNVRDVXM1NVl6aVZaSGFLdXV1eGRBZ0pkREEtX0Q1?oc=5",
+      "date": "Thu, 03 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "와이씨 | 삼성전자 P5 투자 확대와 MT8311 공급 증가, 2027년 이익 성장 본격화",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG15ZFg4ZlEyd25FUVcxaEFXMUxlWjd2aC0xSUpLN2FTR3Q4ZDZUYk9VdFQzdktyOGdOTWYtUmowOFQwVGxrcXo1NFd1eUtfbS1WM0p1TU8zYmpZMVBwckd5ZzR1dkhKSVFlTmNrODRUaloxbnk2VVdWazFGbE1kRnpJcTkxMmJs?oc=5",
+      "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]현대오토에버, '데이터센터와 로봇, 자율주행 사업 모두 가시성이 생기다' 목표가 500,000원 - 삼성증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Yb0hacXQ3b1Bsa2FGRkNkV3FCYzVFMktaTGtzZHE1Z3p5dWdiZV9pQnc2UzI5TF9uazlVUUZpZFkzTEFrODh5OWdDY3dfVWNhbTZBa3BlUTlKUi1Q?oc=5",
+      "date": "Thu, 03 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[장중수급포착] 해성디에스, 외국인/기관 동시 순매수… 주가 +5.43%",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWNkFxR29XWlQxYmF4M2NIUkpRbGpyNnYtT1dBWjJzNTMtV3EzeFcwV2trc1dOQ0xNQVNEWTItNGtnWGZSR2ctNlhGTG5IMWNtNE16UlJKanJpYVdp?oc=5",
+      "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "[모닝 리포트] \"티앤알바이오팹, 본업 성장·화장품 사업 호조에 내년 흑자전환 전망\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pbHVhZnd1S0c0VnRNVUJkRFMyTVZ5c0k1UUlsb2lWUGhfUmM3TnhVeUx1MlRLdWI5ZmJ1ZkJUZ2lyaTROVkFDTWdvVmxiNERkUkVFRHZQd09zTTBy?oc=5",
       "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]SK, '2027년 연간 전망' 목표가 700,000원 - 삼성증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uNl9VcVYyajRtWG15Qms5NFBKSTFTQWNBQWQtSUxsd1F5RGVOVG91WnY5UGZvM0pKUTdwQS1tRWcxOTBHdW9NRGEwaG1TUnZsOVJ6ME1pTURjLTRN?oc=5",
+      "date": "Thu, 03 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[장중수급포착] 해성디에스, 외국인 6일 연속 순매수행진... 주가 +6.47%",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBRFRpRUxYU21PMC1DT0hhREJUZ3dpUFoxS0RaNjNOakxySmljbWwtTnF6UXpkZVVzN1FwcWQySk1KanAyR2JrczRyOEx5R3otVWtTTkR2dFZLTGdL?oc=5",
+      "date": "Fri, 04 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"흥국에프엔비, 딥워터 수출·디저트 사업 확대에 성장 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xRXFwUUlGTjM5VUN6N1RCYWJVTzI3WGpmbkhhdnpxU2hGRlN3N0JkMURkV05FcklqLVhneTBsa3pNOVk4SXhzMFhGa2xXV1JHZDFqMUNVRy14S1hM?oc=5",
+      "date": "Thu, 03 Dec 2026"
     },
     {
       "src": "구글·수급",
@@ -3247,14 +3306,14 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피 한달만에 5500선 회복… 외국인, 5거래일간 7조 순매수",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwRFpGN1lfWWhRZ1FTTkY5bjZoZ3R2Q3B3NmE4bGduaGNvcXRLSThFN3Bsb3B5QnpYWlRLamFhN0hJblhyMnNjWTJEVC11WFROTlUyNF8ycDl5aEpGd0pVeHdYeEtoczJJZnBTVkp0VC1icGJROGfSAWZBVV95cUxONHducVRTUkFhN3lwcWN2cVZPMUVoZWIya0dkNV9WX0x6N016cFI4d0JMNTdpZkRjc1d4amxjWFZJa3pmZFJEaU91VEY5c2tfTDZucnE2X3d1d3BEaDFSVGR6TDVGYnc?oc=5",
-      "date": "Thu, 03 Dec 2026"
+      "title": "[장중시황] 코스피, 외국인 매수에 2%대 상승…5640선",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdWh0S1lDQi1NUXhrV1ZMcDFmZjZzZ2hKVXhTZ1RabTNBSTlaYXJuYlJZNjRGT0xpc19kOWpFb0hScEJBQ1Bzc282Rmg2VjF4UlpwalZlbmZpQQ?oc=5",
+      "date": "Fri, 04 Dec 2026"
     },
     {
       "src": "구글·수급",
-      "title": "[장중시황] 코스피, 외국인 매수에 2%대 상승…5640선",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdWh0S1lDQi1NUXhrV1ZMcDFmZjZzZ2hKVXhTZ1RabTNBSTlaYXJuYlJZNjRGT0xpc19kOWpFb0hScEJBQ1Bzc282Rmg2VjF4UlpwalZlbmZpQQ?oc=5",
+      "title": "상승세타던 코스피 '오픈AI발 암초'에 하락전환…반등세 꺾일까",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZU5Hc1NqOFNrLXFnbVpqOW44MURBWGVqNzF3aHBmZ3UzallIbFljbDhJYzU4eU5Db0xaVG9YR3ktam9heUxPX3VEYnZpcndmN00zODloMzRVR2_SAWBBVV95cUxQZDN6STJrcVBZdmlrR1JrbmQ0VjAtR2VMOUk1djdocUF5aVNVYUtuLUY1VThpQW9USmd3Sm4wbVZGUFVXTTVXYkhrQXhXU3V1bm82SC1YTnFtbjVmYUxPd3g?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
@@ -3271,14 +3330,20 @@
     },
     {
       "src": "구글·수급",
+      "title": "코스피 한달만에 5500선 회복… 외국인, 5거래일간 7조 순매수",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwRFpGN1lfWWhRZ1FTTkY5bjZoZ3R2Q3B3NmE4bGduaGNvcXRLSThFN3Bsb3B5QnpYWlRLamFhN0hJblhyMnNjWTJEVC11WFROTlUyNF8ycDl5aEpGd0pVeHdYeEtoczJJZnBTVkp0VC1icGJROGfSAWZBVV95cUxONHducVRTUkFhN3lwcWN2cVZPMUVoZWIya0dkNV9WX0x6N016cFI4d0JMNTdpZkRjc1d4amxjWFZJa3pmZFJEaU91VEY5c2tfTDZucnE2X3d1d3BEaDFSVGR6TDVGYnc?oc=5",
+      "date": "Thu, 03 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
       "title": "“코스피, 추가 상승 시험대…5,700선 추세 전환 분기점”",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iY0Mtdnc4TE56Ny11RG5qM0JMVU1OTkE4bUM3cEtqWC0tbXVNUkkzdlNLVmJkcnUxRHhabDAtZXdGMkJia21mTnhOOHRTVGNpSWZYbEMxN2ZaTFNHd0E?oc=5",
       "date": "Fri, 04 Dec 2026"
     },
     {
       "src": "구글·수급",
-      "title": "증시 반등에 '탈출러시'? 개미 11조 팔아…외국인은 5조 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTDY1TlphYW4wWDVXNzhhVllTVEhFQ0pnZHhCQW40THBZcVllaERJQ01wZkVXeGFaWDRoak1raTVuakJCV3FuOGdQR2ZwZk54Mnc5aS1Fa0ZkaVnSAWBBVV95cUxNM3o5ZlBObDFDOS0wc1dSX2tLMTdJT0t6ZlN2U0NPSzA0LXlxcjNKNzRqdEtlTW5lVFVsRl9TbFY5Y0hVNjJ2V2dXbF9BMjZwUTktMTRac2JzY1hvV0tsS0E?oc=5",
+      "title": "'돌아온 외국인' 덕에 코스피, 6일째 랠리 3%대 급등 5518선",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TcW1QUU9MN0dsRkZpc251UVRhYXI0Wmd2aVM3THQ1UzN5S1YzOHg4ZDl3WDliTGJuMEpjTml4UHg4alJnanBvMnViV2lxZTM5aTJoOVhfdFh0SWZ3UjU2eDJYTHdCZEdGYTRKQUk1aGpCeHc?oc=5",
       "date": "Thu, 03 Dec 2026"
     },
     {
@@ -3286,12 +3351,6 @@
       "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRmU5Q0Q5d2lsMTNlU3U3NEVVVFZVV1Q3QnZzLVBaY01qRVB3Ylc3aTVZZDJCcjRHS19qc3NkenQzVllrTkhDWVJZZ0Q4dVByMEE?oc=5",
       "date": "Wed, 02 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 18% 급등에도 “추세 전환 미지수…5700선이 분수령”",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3FLZlVCYlFRSmJZVnpZOHBheTFWZ1NEWVplV1FEeE1nb3FmMmQ4TnA0bmV0T2VCT1pyVDEyTXdXa1NVeDVPd1d3TEtUdXJGSkZSc0oyN1JlN2hsMUpMY19HcC03RTQ3NkZiQk9XTmJkZ3JWMlQwU2lORlZmcmR4Vg?oc=5",
-      "date": "Thu, 03 Dec 2026"
     },
     {
       "src": "구글·수급",
@@ -3313,14 +3372,14 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피 7거래일 연속 상승…5650선 돌파, 외국인 쓸어담아",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGamotc1RCQTh5MHl3UzA3X3g0dWNCbWtfa2cyNmhzUjhIa2ZIT2NfTkptejZmYzdNa0VJSzRYTFZzTXhjVFY5dU5qc1hCSURXR1NJUHBnRGFtSnRYX1p5UUZxRGxpb1NT?oc=5",
-      "date": "Fri, 04 Dec 2026"
+      "title": "코스피 반등에 개인 11.5조 팔았다…외국인 5.5조 순매수",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQVFA3Y3NHekdiQ1JMRWFkckJ2YmZjdUpZbG5lZ2NTMmZlSzU2V1RieEQ4OVNHQjVHX0p1eE1WVk12SEpMWGw5enRYTV9lRW0tZVdIaTBoVzBzbzlXdFJsXzcxYnlhZzlBTTN6N1ZsVlHSAXRBVV95cUxPRXNVakVvc0dwbVhGRlV3Mk9GdEFNMnJnb0l5dnFMdkwzZzdBNWF4andBcmlKSDJDcVBuSko4amVBTHV5b1hEcTJ1X0YxcUhJcVdveWlYWW1fNHg1blJFS1dkV1c1Z3dpV1BlZE1PaXItbkJqaA?oc=5",
+      "date": "Thu, 03 Dec 2026"
     },
     {
       "src": "구글·수급",
-      "title": "코스피 반등에 개인 11.5조 팔았다…외국인 5.5조 순매수",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQVFA3Y3NHekdiQ1JMRWFkckJ2YmZjdUpZbG5lZ2NTMmZlSzU2V1RieEQ4OVNHQjVHX0p1eE1WVk12SEpMWGw5enRYTV9lRW0tZVdIaTBoVzBzbzlXdFJsXzcxYnlhZzlBTTN6N1ZsVlHSAXRBVV95cUxPRXNVakVvc0dwbVhGRlV3Mk9GdEFNMnJnb0l5dnFMdkwzZzdBNWF4andBcmlKSDJDcVBuSko4amVBTHV5b1hEcTJ1X0YxcUhJcVdveWlYWW1fNHg1blJFS1dkV1c1Z3dpV1BlZE1PaXItbkJqaA?oc=5",
+      "title": "증시 반등에 '탈출러시'? 개미 11조 팔아…외국인은 5조 순매수",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTDY1TlphYW4wWDVXNzhhVllTVEhFQ0pnZHhCQW40THBZcVllaERJQ01wZkVXeGFaWDRoak1raTVuakJCV3FuOGdQR2ZwZk54Mnc5aS1Fa0ZkaVnSAWBBVV95cUxNM3o5ZlBObDFDOS0wc1dSX2tLMTdJT0t6ZlN2U0NPSzA0LXlxcjNKNzRqdEtlTW5lVFVsRl9TbFY5Y0hVNjJ2V2dXbF9BMjZwUTktMTRac2JzY1hvV0tsS0E?oc=5",
       "date": "Thu, 03 Dec 2026"
     },
     {
@@ -3331,8 +3390,8 @@
     },
     {
       "src": "구글·수급",
-      "title": "[속보]'돌아온 외국인' 덕에 코스피, 6일째 랠리 3%대 급등 5518선",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmU3VHhlSnVOQ2tDbUllWWpFQ2FfclFYRi1ZX1pPMkI2anZqMmdEWGZIbWw0NjRlemhVcmZTZGtsRjZBOXZJd0pHQTUzVW5kSGNsMWtiaXB3Z1NuMVhreVBfa0F3czdETkR6ZWJHLXF2WFN6UlJPdFZ0REtsQXEwTg?oc=5",
+      "title": "“안심하긴 이르다”…18% 급등한 코스피, 5700선이 분수령",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3FLZlVCYlFRSmJZVnpZOHBheTFWZ1NEWVplV1FEeE1nb3FmMmQ4TnA0bmV0T2VCT1pyVDEyTXdXa1NVeDVPd1d3TEtUdXJGSkZSc0oyN1JlN2hsMUpMY19HcC03RTQ3NkZiQk9XTmJkZ3JWMlQwU2lORlZmcmR4Vg?oc=5",
       "date": "Thu, 03 Dec 2026"
     },
     {
@@ -3345,60 +3404,6 @@
       "src": "구글·수급",
       "title": "외국인·기관 쌍끌이 매수에 코스피 5500선 탈환",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JZndMYVFJZFNzUllqTmtEV05LUGlyLThlUk1ZQjJ2dTdjNzd2VWFheXFKZEZYQTVrRUxzZk1sQ2xHamZZRUZ0clFUOGN2TU8xeDFHUTBYTUhQU0hB?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[1203마감체크] 코스피, 외국인·기관 쌍끌이 매수에 5500선 탈환...6거래일 연속 상승",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUERoTktnSHhVdTdxa3hPbFozRXdKOWozR2wwM0hVN21DWDN5b0JUOW8yTlZrV3dsVFQtN21lMmlnTloxdHk1NEZORmRRcEtZRTY0U085WWczY01HX3UtOFFHWEdqRUZjOWJqd0RoRGhoaEs1aXc?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 2.74% 급등…외국인·기관 매수에 5500선 눈앞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVYnh5aW5jV2pXOWJtY3pYNmdnLUFBT2ZPWmpQNGhzdzE3dU1kS1h3RWFIR0tsbmNRQ0JDZng4RHRkOEQ0RjJ6X2xDMWRaRl9MX1pnN190SGw2WFdoWFo2dnF3c1RWQUhPT21acXYwQQ?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "반등장서 개미들 11조원 팔았다…외국인은 전기·전자 6조원 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1odVcyZlU4MDZ2WDh2VnV3b3pUeWJyQzltdTRyd0l6cWtSZnVjbEU4VEZWVnExQ3ZEdHVXUUhhNmlnVG1CWDVHakQxRHpKeTIxaFBVT292WHBOQnhuMGcxY1BqYW5nT2c?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인·기관 동반 매수에 5400선 돌파…6거래일째 상승",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Vb3pMZ1RoaWgwbnFSZnR1X295ZDlJYmh5V2F5U3F0c2h3NlNCaEZodU9pR0JyWXV0aDJXVzVxRTBhU3ZiU0tfN01fUzBGUnAyZURXelBNSTJsTjZOUFhqYjFfT0tuMjU5S0xDUndnN1XSAXRBVV95cUxQYXhVU1VreDR5WG5OQmlqcFlJck1BQmdQazl5RWxvdjV2dDFSNjQwT0lGTFMweUhrZnBpS1AyT09QbEhUXzZ2cXBUYVdUdC1qZkdodFpmSi16d09oN3BERUR5TkpvT2x4TGg0MmJuYVNKVFQyeg?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "모닝 숫자 12월 3일, 외국인 나흘째 샀는데 밤사이 미국 반도체는 2.6% 내렸어요",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTRoamttMzlmbW9sTWYteGwwZ3JfanNRTlNTT2JibDlqSFlGMmwzc19rbG5GVHV0aklnU3hFaU1jcnJpTG5GaW14bjJveFpkTXlGV2MxZDBLalRQRnFaOVhvcE9meWtsY09tdjEzWW5qR0Q3azZBWmk3OVlGbm8tSm9kaHlNb0k?oc=5",
-      "date": "Wed, 02 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 한 달 만에 5500선 회복, 양대시장 3%대 상승 마감",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjOFRKNVA0WkxjU0NJNEI0RzJ3MVNrYjVmejJ4cWF3YTJyenM0UktsbDJydDhaTURRWno5dThrUktqQzhaWWF4R2doRlJONnVhWXp2cHZTaGxJMlM5Q2tUa215TWxsZGxRWlN1S1h30gFuQVVfeXFMUGM4VEo1UDRaTGNTQ0k0QjRHMncxU2tiNWZ6MnhxYXdhMnJ6czRSS2xsMnJ0OFpNRFFaejl1OGtSS2pDOFpZYXhHZ2hGUk42dWFZenZwdlNobEkyUzlDa1RrbXlNbGxkbFFaU3VLWHc?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인·기관 동반 매수에 6거래일째 상승…5500선 회복",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VUElOOHMyU18zZWNvV192OHBpb2NraUlNVGNBSFRCLXhiRTA5cUE5Q1k5REgzV3dCbVlqcUpEQ2cwcEpybjN5Yng1MHF1ZEtIMzI3bGxPRWpkclVKYmt3OXp2TEVjYzNhVFJtMw?oc=5",
-      "date": "Thu, 03 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인 매수에 5,600선 안착…삼성전자·SK하이닉스 강세",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbUtjcDhsaE9uVFFuZWhPVXBkSVB3R0hyc3p0TmR3WWVrNlNCTkttYWpzNE1JTkhjQUZISmozeHRXT21lZ3NkYXQxZ3BCb3NWSDF0Tk5ib0ZCR1ZBNzFGMWxmMHdyaEFQdWMxbkZSX1ozRUk?oc=5",
-      "date": "Fri, 04 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 한 달 만에 5500 탈환…젠슨 황 청문회에 '촉각'",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNktkMTN4WGpnUFRGRUdHeFgyMy1Ud0w3dGpySF9vM3FlZ2l5bERfZm1lZDY3U2M1dFowbUtxRGRJbTNQZGNRLVpOWTltZEpZY3pLZ3NsMU90Q3E5VkptNmZmWUFycGFaOGlZWVR30gFuQVVfeXFMTlA2S2QxM3hYamdQVEZFR0d4WDIzLVR3TDd0anJIX28zcWVnaXlsRF9mbWVkNjdTYzV0WjBtS3FEZEltM1BkY1EtWk5ZOW1kSlljektnc2wxT3RDcTlWSm02ZmZZQXJwYVo4aVlZVHc?oc=5",
       "date": "Thu, 03 Dec 2026"
     }
   ]
