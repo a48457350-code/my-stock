@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07 21:32 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-07 22:40 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-07 21:32 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-07 22:40 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 42,
       "type": "neutral",
       "badge": "🟡 미장 혼조 · 선별 대응",
       "title": "목표가 상향·덜 오른 실적주만 50% 분할",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 117건(호재 21 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 114건(호재 18 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -23,8 +23,8 @@
         "pct": -6.4
       },
       "vix": {
-        "px": 22.27,
-        "pct": 2.77
+        "px": 22.65,
+        "pct": 4.52
       }
     },
     "picks": [
@@ -40,28 +40,29 @@
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 13건 포착: 실적 서프라이즈",
-          "핵심 기사: Nvidia faces fresh uncertainty as Justice Department expands scrutiny",
-          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
+          "미국 실시간 기사 17건 포착: 실적 서프라이즈",
+          "핵심 기사: Nvidia leads chip stocks lower as Micron gets a downgrade",
+          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%",
+          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
         ],
         "score": 99,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Nvidia faces fresh uncertainty as Justice Department expands scrutiny",
-            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-uncertainty-justice-121510994.html?.tsrc=rss",
+            "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+            "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
             "date": "Mon, 07 Dec 2026"
           },
           {
-            "src": "WallSt·PT",
-            "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
-            "date": "Sun, 06 Dec 2026"
+            "src": "Yahoo·US",
+            "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+            "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+            "date": "Mon, 07 Dec 2026"
           },
           {
-            "src": "US·Movers",
-            "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+            "src": "Yahoo·US",
+            "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD “Such a Buy Here”",
+            "url": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-sell-nvidia-stock-and-calls-amd-such-a-buy-here/?.tsrc=rss",
             "date": "Mon, 07 Dec 2026"
           }
         ]
@@ -79,18 +80,12 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 4건 포착: 실적 서프라이즈, AI·수주·환원",
-          "핵심 기사: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "미국 실시간 기사 3건 포착: 실적 서프라이즈, AI·수주·환원",
+          "핵심 기사: Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
         "score": 99,
         "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
@@ -102,44 +97,12 @@
             "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age",
             "url": "https://www.cnbc.com/investingclub/2026/11/18/palo-alto-surges-as-all-signs-point-to-cybersecurity-need-in-the-ai-age.html",
             "date": "Thu, 19 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "MU",
-        "name": "마이크론",
-        "sector": "메모리·HBM",
-        "px": 727.08,
-        "dayChg": -4.47,
-        "slPx": 683.46,
-        "tpPx": 814.33,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 4건 포착: 월가 목표가 상향",
-          "핵심 기사: Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
-          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
-        ],
-        "score": 96,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnRpS1JVVUZzTlFuR3lxZTRTOHNjRkpDSVJoRFVFay1OaEdOZUFWS0c5NDQ1aHNXT1VpbG5LWlJCSmg4QnZPVk1GTEtVek9CbnFENTBMRTN2VGw3a1BlOWdlY29Yc1RTMDNCMkRDUUkzZXBKbGxfaWpNZDJJUF9SWUh5d0ZPb2dwN3JQNFRsSDBDTnozVkVjVWZ4SW9DQWp0eGQtWm9XcWVraDNpVkdaVWczS3lhVE1nYnYyOXd4NGtFZUxaWFplTlk1cWFKcTR6RldUMk5LTm1XSFY0Q1cwajd3cVFxTlU?oc=5",
-            "date": "Sat, 05 Dec 2026"
           },
           {
-            "src": "WallSt·PT",
-            "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
-          {
-            "src": "구글·미장",
-            "title": "[월가 콜] 투자의견·목표가 상향...마이크론·포티넷·울타뷰티(12/3~6)",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rdk1zTTYxeVA3OTlvUk1YUkxzYk85cmg3NWttU1FiZHJCNENhcnd5c1l3ZHVfMWdTai1xX1dBYzRHSlV5LUF2RVJiSUhVdmUxRzJaNVN4d2MxN3NE?oc=5",
-            "date": "Sun, 06 Dec 2026"
+            "src": "CNBC·US",
+            "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings",
+            "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
+            "date": "Thu, 19 Nov 2026"
           }
         ]
       },
@@ -235,6 +198,71 @@
         ]
       },
       {
+        "code": "MA",
+        "name": "마스터카드",
+        "sector": "결제",
+        "px": 668.06,
+        "dayChg": 0.18,
+        "slPx": 627.98,
+        "tpPx": 748.23,
+        "posTags": [
+          "월가 목표가 상향"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
+          "핵심 기사: Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
+        ],
+        "score": 81,
+        "news": [
+          {
+            "src": "WallSt·PT",
+            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
+            "date": "Mon, 07 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "sector": "메모리·HBM",
+        "px": 727.08,
+        "dayChg": -4.47,
+        "slPx": 683.46,
+        "tpPx": 814.33,
+        "posTags": [
+          "월가 목표가 상향"
+        ],
+        "why": [
+          "미국 실시간 기사 5건 포착: 월가 목표가 상향",
+          "핵심 기사: Nvidia leads chip stocks lower as Micron gets a downgrade",
+          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%",
+          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
+        ],
+        "score": 76,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+            "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
+            "date": "Mon, 07 Dec 2026"
+          },
+          {
+            "src": "Yahoo·US",
+            "title": "Why Bernstein is downgrading only Micron among memory stocks",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/why-bernstein-downgrading-only-micron-131156876.html?.tsrc=rss",
+            "date": "Mon, 07 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnRpS1JVVUZzTlFuR3lxZTRTOHNjRkpDSVJoRFVFay1OaEdOZUFWS0c5NDQ1aHNXT1VpbG5LWlJCSmg4QnZPVk1GTEtVek9CbnFENTBMRTN2VGw3a1BlOWdlY29Yc1RTMDNCMkRDUUkzZXBKbGxfaWpNZDJJUF9SWUh5d0ZPb2dwN3JQNFRsSDBDTnozVkVjVWZ4SW9DQWp0eGQtWm9XcWVraDNpVkdaVWczS3lhVE1nYnYyOXd4NGtFZUxaWFplTlk1cWFKcTR6RldUMk5LTm1XSFY0Q1cwajd3cVFxTlU?oc=5",
+            "date": "Sat, 05 Dec 2026"
+          }
+        ]
+      },
+      {
         "code": "MSFT",
         "name": "마이크로소프트",
         "sector": "빅테크·AI",
@@ -246,55 +274,17 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 기사: Cerebras pops after beating on quarterly revenue and announcing Microsoft deal",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
-        "score": 74,
+        "score": 69,
         "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
-            "url": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/?.tsrc=rss",
-            "date": "Mon, 07 Dec 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "Cerebras pops after beating on quarterly revenue and announcing Microsoft deal",
             "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
             "date": "Fri, 13 Nov 2026"
-          }
-        ]
-      },
-      {
-        "code": "AMZN",
-        "name": "아마존",
-        "sector": "클라우드·커머스",
-        "px": 254.52,
-        "dayChg": -1.65,
-        "slPx": 239.25,
-        "tpPx": 285.06,
-        "posTags": [
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
-          "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
-        ],
-        "score": 74,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
-            "url": "https://finance.yahoo.com/technology/articles/amazon-makes-bold-bet-jeff-121034901.html?.tsrc=rss",
-            "date": "Mon, 07 Dec 2026"
-          },
-          {
-            "src": "US·Movers",
-            "title": "Amazon Enters a Critical Week as AWS AI Demand Surges — Can AMZN Break Above $239?",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORnRMMGQzSXVrUjFkN3UwSTcxZVVQRlRsYno5T0ktdXJmd1hzVXBKOTVxT05WaU5vMDczeGZsQ2ktenhweG9mdGFpaXZoUmtOTlcxUkViSU9jMEpBTUhsbHVvYnNHUVE5Rk5CZ1dZSWlPemtGUFdPd2JJY0VreTRTV1d0QzdhaGVKMUd1dXp3U0xJWGd4NHVsalk1R1d0UVQ1eDdwbWNLa19sTTljV1VHV1psRmJXR2tDdGNYQzlFQWs1NkR4M0FB?oc=5",
-            "date": "Sat, 05 Dec 2026"
           }
         ]
       },
@@ -310,18 +300,12 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 기사: Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
-        "score": 74,
+        "score": 69,
         "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
@@ -371,18 +355,12 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 4건 포착: 실적 서프라이즈, AI·수주·환원",
-          "핵심 기사: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "미국 실시간 기사 3건 포착: 실적 서프라이즈, AI·수주·환원",
+          "핵심 기사: Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
         "score": 99,
         "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
@@ -393,6 +371,12 @@
             "src": "CNBC·US",
             "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age",
             "url": "https://www.cnbc.com/investingclub/2026/11/18/palo-alto-surges-as-all-signs-point-to-cybersecurity-need-in-the-ai-age.html",
+            "date": "Thu, 19 Nov 2026"
+          },
+          {
+            "src": "CNBC·US",
+            "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings",
+            "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
             "date": "Thu, 19 Nov 2026"
           }
         ]
@@ -463,34 +447,28 @@
         ]
       },
       {
-        "code": "AMZN",
-        "name": "아마존",
-        "sector": "클라우드·커머스",
-        "px": 254.52,
-        "dayChg": -1.65,
-        "slPx": 239.25,
-        "tpPx": 285.06,
+        "code": "MA",
+        "name": "마스터카드",
+        "sector": "결제",
+        "px": 668.06,
+        "dayChg": 0.18,
+        "slPx": 627.98,
+        "tpPx": 748.23,
         "posTags": [
-          "AI·수주·환원"
+          "월가 목표가 상향"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
+          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
+          "핵심 기사: Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
-        "score": 74,
+        "score": 81,
         "news": [
           {
-            "src": "Yahoo·US",
-            "title": "Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
-            "url": "https://finance.yahoo.com/technology/articles/amazon-makes-bold-bet-jeff-121034901.html?.tsrc=rss",
+            "src": "WallSt·PT",
+            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
             "date": "Mon, 07 Dec 2026"
-          },
-          {
-            "src": "US·Movers",
-            "title": "Amazon Enters a Critical Week as AWS AI Demand Surges — Can AMZN Break Above $239?",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORnRMMGQzSXVrUjFkN3UwSTcxZVVQRlRsYno5T0ktdXJmd1hzVXBKOTVxT05WaU5vMDczeGZsQ2ktenhweG9mdGFpaXZoUmtOTlcxUkViSU9jMEpBTUhsbHVvYnNHUVE5Rk5CZ1dZSWlPemtGUFdPd2JJY0VreTRTV1d0QzdhaGVKMUd1dXp3U0xJWGd4NHVsalk1R1d0UVQ1eDdwbWNLa19sTTljV1VHV1psRmJXR2tDdGNYQzlFQWs1NkR4M0FB?oc=5",
-            "date": "Sat, 05 Dec 2026"
           }
         ]
       },
@@ -506,18 +484,12 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원",
-          "핵심 기사: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 기사: Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
           "미국 지수 반영: S&P500 -1.47% · 나스닥 -2.37% · 필라반도체 -6.40%"
         ],
-        "score": 74,
+        "score": 69,
         "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
           {
             "src": "CNBC·US",
             "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
@@ -556,110 +528,98 @@
     "news": [
       {
         "src": "Yahoo·US",
-        "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html?.tsrc=rss",
+        "title": "Winners and losers of the failed Tesla-SpaceX merger",
+        "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Tesla and SpaceX call off merger talks",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html?.tsrc=rss",
+        "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Tesla and SpaceX Won't Merge After All. The Former is Plummeting, the Latter is Surging.",
-        "url": "https://www.ibtimes.com/spacex-tesla-end-merger-talks-valuation-dispute-3810572?.tsrc=rss",
+        "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
-        "url": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/?.tsrc=rss",
+        "title": "Amazon stands out as the best all-weather consumer stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stands-best-weather-consumer-132901985.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-121838226.html?.tsrc=rss",
+        "title": "Google Wants to Know You \"Extremely Well.\" That's Alphabet's Biggest Moat in the AI Agent Race.",
+        "url": "https://www.fool.com/investing/2026/12/07/google-wants-to-know-you-extremely-well-alphabet-biggest-moat-in-the-ai-agent-race/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?",
-        "url": "https://247wallst.com/investing/2026/12/07/a-cyberattack-halted-a-key-tesla-and-gm-battery-supplier-how-much-did-it-actually-disrupt/?.tsrc=rss",
+        "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+        "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Nvidia faces fresh uncertainty as Justice Department expands scrutiny",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-uncertainty-justice-121510994.html?.tsrc=rss",
+        "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD “Such a Buy Here”",
+        "url": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-sell-nvidia-stock-and-calls-amd-such-a-buy-here/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
+        "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
+        "url": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-makes-bold-bet-jeff-121034901.html?.tsrc=rss",
+        "title": "Why Bernstein is downgrading only Micron among memory stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-bernstein-downgrading-only-micron-131156876.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "3 Top Growth Stocks With Earnings Growth Up To 72%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-growth-stocks-earnings-120949215.html?.tsrc=rss",
+        "title": "Eli Lilly (LLY) Retatrutide Beat Its Lead Obesity Drug In Phase 3",
+        "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-retatrutide-beat-130736446.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Futu Stock And Two Brokerages Gaining From Longer US Trading Hours",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/futu-stock-two-brokerages-gaining-120937123.html?.tsrc=rss",
+        "title": "Premarket movers: Tesla drops; Nvidia, Anthropic slides",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Canarys Automations Ltd (NSE:CANARYS) (Q2 2027) Earnings Call Highlights: AI-Driven Margin ...",
-        "url": "https://finance.yahoo.com/technology/ai/articles/canarys-automations-ltd-nse-canarys-122018761.html?.tsrc=rss",
+        "title": "What Is Driving Broadcom Stock?",
+        "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund",
-        "url": "https://unchainedcrypto.com/binance-puts-10-million-into-post-quantum-grants-after-okxs-call-for-an-industry-fund/?.tsrc=rss",
+        "title": "1 Glorious Growth Stock to Buy Heading Into 2027",
+        "url": "https://www.fool.com/investing/2026/12/07/1-glorious-growth-stock-to-buy-heading-into-2027/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Vertiv Holdings Fell 18% This Month: It Still Has Doubling Potential Followiing Re-Ratings According to This Wall Street Pro",
-        "url": "https://247wallst.com/investing/2026/12/07/vertiv-holdings-fell-18-this-month-it-still-has-doubling-potential-followiing-re-ratings-according-to-this-wall-street-pro/?.tsrc=rss",
+        "title": "Cybersecurity Stocks Buck Nasdaq Sell-Off But IT Budget Questions Loom",
+        "url": "https://finance.yahoo.com/m/7a3137ee-51de-3852-b7c5-e42dd6f00a42/cybersecurity-stocks-buck.html?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "BlossomHill Therapeutics Announces Senior Leadership Changes",
-        "url": "https://finance.yahoo.com/healthcare/articles/blossomhill-therapeutics-announces-senior-leadership-121000312.html?.tsrc=rss",
+        "title": "Grid Fears Are Filling Costco Carts, but Will the Demand Stick?",
+        "url": "https://247wallst.com/investing/2026/12/07/grid-fears-are-filling-costco-carts-but-will-the-demand-stick/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
-        "url": "https://247wallst.com/investing/2026/12/07/snowflake-is-jumping-after-earnings-and-up-30-this-year-can-the-rally-keep-going/?.tsrc=rss",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "4 High-Yield Dividend Stocks That Are Perfect Picks for 2027",
-        "url": "https://247wallst.com/investing/2026/12/07/4-high-yield-dividend-stocks-that-are-perfect-picks-for-2027/?.tsrc=rss",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Should You Forget Joby Aviation and Archer Aviation and Buy Beta Technologies Instead?",
-        "url": "https://www.fool.com/investing/2026/12/07/should-you-forget-joby-aviation-and-archer-aviation-and-buy-beta-technologies-instead/?.tsrc=rss",
+        "title": "Investors May Be Overlooking This Stock’s Biggest Growth Opportunity",
+        "url": "https://247wallst.com/investing/2026/12/07/investors-may-be-overlooking-this-stocks-biggest-growth-opportunity/?.tsrc=rss",
         "date": "Mon, 07 Dec 2026"
       },
       {
@@ -670,8 +630,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Janus Living, Inc. Stock 12‑Month Price Target Raised to $36.12, Implies 3% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMGhUdEtSY1h2VV92cGsybUtVbEI3SllzbjBrVkFpLXV2cExNWldpV0VCcUc0UjBxdzhLS1ZPQk9TVGtkNXFXM3hWN0dZZWt6NXVnb2dLZ3liMW01YUNuUFE2bVd1NWlDOXdndWY2aGVyR0EtM1BMWTdQdFpWM3RyOFJ0OXkyY3NHWHRQQUNGaUx6X2lHZ1I3TGxhR2R0UTNjS3A5V3RydlVFendiNmVtcG02NmRuSFZyVUJzOFVfaEI0OVpXLVZHbVZuY2tFUk8yeGJQOVFudGk4WUtJejJ0QVgtQU9IQVk5eFhkbjVVUQ?oc=5",
+        "title": "Rambus To Rally Around 74%? Here Are 10 Top Analyst Forecasts For Monday",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeUYxVzBPTWdXby1mUjZXWTZTVW93ZkMyMS1aRlVkMmk0NS13S1FWSmZYVUM5QVM3SU9wbkZHQVp0czBsdlJRcmRGRzdpZndsejVuZDhQZ2V2QW1tZTNqYkhvbUYwLUFlaURkem5zUnl2UHZNdW84UzQ2TzJodmhqZUpVd2daeGdjeG5rTXhXdTBQSXI5RWVpWVZ2c3Jhd2RmMGRzeDhrU2VoeGNUbHdtdE9ES21vUVlTV0R2OEhaTzNZOXc0ZHR4RGlRSkRGWC1zdURobVlxdzNKMk44?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Glacier Bancorp (GBCI) Receives a Buy from Piper Sandler",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdW5nNVloVHFtRmd6Um9YTlRXVmk5ZXRUam1CY2wyOGJsbG9iUEtySnZBOFJld19rSlp5SGNxeTNwMGhvR19iZHRLMjlYNHdaUWppWG9EYlRqWWRsNjVpMFEtTlFsd2d5U29ldTE3Q3dPYXhIUVhTSTFmQ0JKNTZJbjJ1M0JPYmRVYjlqOFd3a2VweUVoYWRFQ3N4Ql9SUlhNODRabzdrZnVqcjNZN25oeXdkbUFzM05zOE96c0lqTnc0bHJLOEdPVmhxWG9oMnFF?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
@@ -679,6 +645,66 @@
         "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
         "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "American Healthcare REIT, Inc. Stock 12‑Month Price Target Raised to $68.25, Implies 10% Upside",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNmtSMndlSTdFMnd2ZHJVaHM5R0ZiNFFsM1cyYTZiTWxnS05IVDBWbDNUOEpJa0N0R1NxeElNUTc1b1BKaGY2OTJBZlA5Mk9iUk5sNVQ0NEotWERnb2M5ZU5KYkEzeUZDdGFlcTFsaVVDcXprQTdiTXM3blpxbml4dzUwQ3JzYVNiTDlnVmV5U2JBck1Ra1l3ZVpsb1hqa3Bxc0pNc3p0ZlIxaGFLTWlTSEZpOXRtbUZ0YXNVOHJieExTNmVTbV9GeVRLTTloaWhYVl93clJpR0RRbkExWXBjbjgzODdLRWJCX3NIOGFqRy1zdFA1bnk0c1c4LTk5SG9i?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbUt0RGUyTUhHRGFKOGpaLWRYdnRYYlI5dTdzYU51UWJOcExLeWhmWHdGcXZsOEdlTklPS0FNdlJlczFQTHFUZ1RSaHZCZFdjN1FhOWlTdGpKeXk4N0ZYZE9pRVM4VU5XRUFLWTQ5dm5mOGZ5cVRJd3pLaFJ0c2hQOGNiNlFPNXZfR2JwVG9MT2VtU1dYaTBMalpCbDZEVDg4eW9jV1dWVm1EdDZnemtvczEwUTRfMEt1RWMyelN1T1BBMC1NdVF0N214X0YzTmgxanNfbzhCV1pGOHRPeWszcHh1UlYxdWNEeHc?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Roblox Corporation Stock 12‑Month Price Target Raised to $52.13, Implies 13% Downside",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ3lUNFpUN0U5UTRwdFhsaTg2cjI5MjB2MGZpNlRFc2pBX3kzbEl1c1lkbU9JRDcwNHE4dDhNUG5TS182Y3V0Z0duRWxFU3paNkVMMjFqeHMtaUljMF9ZSkdWZGcwSGlBWS1kd1hqVzhYalFHcmthRTUxZ1EyN2MzUVU1ZDhIMzA1QnNUMENKVmxjTWxwVENYMlc2Qzlid2N5T1JzUl9VNm1tRXMzYjNaMHY4NVo1TXZzQmVqQ045clZJZXFkdURpRXZ5clZOX2RQU0EzUjRnajN5YkNjY1FQanhjYnJmZlYtV3dKZHJRdXh3cEYwQmc?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Hewlett Packard Enterprise Company Stock 12‑Month Price Target Cut to $64.16, Implies 39% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlBKWWpQY2tfLUp4UWVFYVBOUW8xejJ2TGxwMlVHS1dpcE43cDFrdmRpbWxjb2dkOG9LRWo4dFlrRGRZazRnb0N0NFNBN0dmRzBCRVZiWGg0V3FxRDB6S1I1UFN4di1wZkJ6R2YtLUU0RHlGN3pPenljY09YTmVmTmI1YzFMckNPMVZqWDZ6N2hDRHhZWkRibXl1ZUN2MWdRbXZBbE4zWmpfRmtVVHlWbHFfZFltS1VRNW1HSk84cVFjYWZIdC1qdi1wZmtJTTNZTXZJWWZYTG9hOUtxczUzSzkxWFdFMTc4UUFN?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: Personalis acquisition and Stifel's Buy upgrade",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVhIR01obXZCSFlFMk9RZHhoUzBhLV9oM0RjUWpfNWR5VFdVN1ZBRWhiVE1YclpDczB3Q3JjVVNnRG5qZ2ZmeEdRbmlLNFJBVjA2QVFVcWFPTDRhVFpFa0dhWTQzZDB2cjZWTnZJaEdLbkxGWHh3S1JKZXpWRllvam9hQVF0c2pWMUhfNkU2N0w5eHF3WGRrT1dGbzNrNVZubHRKLW1fd0JfV3N6M2RvMVlJaUtEa05zc0VsQXZudw?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: Price target raised and UK oxygen deal dropped",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGJ1QWVNQ1dPQUJhNmdPRjl1a1ZPZzdPTTNPeURma2RnZTZOMFk2WGdtZnhSeGQzdG9jM0lGRjZHVHFpOHBSM2V1cGJFZ1pzc1dKNk0wenpWZkI1TU5vdlA5T1pMcGRtbG9sZktYSDV0T0pwUjYtenVPWlNTbVVhdFE1RVFBNnVEbk9iM1l1dU5RRFdfVWNHQkRJWDA1Q3BYVWZ3QURDc2tSVU44Zy1tVllDOFI5UXBRUmdEUkJn?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Moreld ASA (MORLD) Purchased 87,750 Shares in Buy-Back Programme",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlFmeEhXUU5taUxKUVpJamx4ZVB1ang3R1ZZeVY3cDFkUExQUGNUek1jb1NXNGxNRVZNX3lpQndRampiZEU5WFJyVG1ESFNhVVVjVkRhSlhNNW5WNm9LUUk2dk9jY09MYnRjcm5mOUREV0N5b0Q2bkRRTnpfNjhBSDd4eTBhSGo0SHc3LS03eFB5NDNhT0FKZmQxWkhtMDhlX3g4YVhaVmxoRUFlUmF0NS16bHFMRkp3TnFrWUFHZUhGZw?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: UBS upgrades to Buy and GMV growth edges up",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1Y5OW1zaE15cnQzM2VrRGt6SEhCMmdla05FME9oNkJ3ZEJXa2ZGSW9LTVh4dHExRnFuaGJpRUlJUE82WmpLbWJJY3ZVSU1tdVM3aU9GMjgzQ2N3am1LRmdlbzdqVThPb3hIcWc3SkdjYlZuNW1TYi01X3dRNldMZFk2bEN2M1ozcldZc3B6bjZoV3h4cE5tbjhEZWJRa3VZaXNRdC1kNm40UXhYQTd6NE11WTcydGVISmc?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: Jefferies lifts target and Galderma buyout ruled out",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGVXU051SWNtY3hpeEN4V3FKdHhtdjRMT2Fwc25RYm1ENXpjT3FwN2FXeXppb0Q3VzRNLTVEeGY3ZC1qaURsS191VUhkNzRkZ003Sno3VDU1emI0RkltSG9ETlRZdm1wMnNNRWVTLWFCOTl3MWZOcjR6SUs1QkV3QzJYeUlDaUN2YU5YWmlnVUdYRUhvcEtiMEVZa1QwSFdsYlh1dkJTNFRoRDBhaE5HZkNEVUMtMm9idThpNTZ4VXNhTFZfVkE?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Weekly Recap: Court accepts decree challenge and Goldman Sachs cuts target",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnVZQk56U0hTdkUzOHE1R205eDZDY1puX2RSZnU4NUd4azlKbTJHQW9xNExkamJyVlBLUVc2UzVlNEw1UktVZDk1VFVSN0hRekM1WTlSM0VuazNlN0pvY3pkM2xwU0p5eTItOEdYdmxjZktCR0QxV050aHJNZDVNdG1NNGtaQ1p5NWdCb0lrSkJXRmZJT0xpU0xNNEhrSzZseGJwekNzbkk5ZHVJQ0VIUG9sZzlwMzZYMm1GWGlMQ0ktWDM0ejM0TjZ5bUhtV0lX?oc=5",
+        "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -694,8 +720,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnRpS1JVVUZzTlFuR3lxZTRTOHNjRkpDSVJoRFVFay1OaEdOZUFWS0c5NDQ1aHNXT1VpbG5LWlJCSmg4QnZPVk1GTEtVek9CbnFENTBMRTN2VGw3a1BlOWdlY29Yc1RTMDNCMkRDUUkzZXBKbGxfaWpNZDJJUF9SWUh5d0ZPb2dwN3JQNFRsSDBDTnozVkVjVWZ4SW9DQWp0eGQtWm9XcWVraDNpVkdaVWczS3lhVE1nYnYyOXd4NGtFZUxaWFplTlk1cWFKcTR6RldUMk5LTm1XSFY0Q1cwajd3cVFxTlU?oc=5",
+        "title": "CI&T Inc Stock 12‑Month Price Target Raised to $5.41, Implies 99% Upside",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVQxdWdYQlo4YTM5ZTI5RnE4Nl9EWHliSkJ4MnNXXzVRT3dzZU1iZUZqUUtaek9nbk5PRm1oZl81cjhCdkZiNFBBTEg0djI2VEdGR0o5R2F1UExHX18tVVhZWWw3SEhOeVRqMU9rbEdFUHZuM1JONXZzMmtuN2ZHcEwxdzZMaDFoSTVCbFYxeFZXdHpTbENuOW5XWGs0OTlDNzcwUDlrc05jeEZidkFucWVLY2I3TnhKTzd4RkhNQlBfOHJFME5NdUNxSQ?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Analysts’ Top Real Estate Picks: Welltower (WELL), American Tower (AMT)",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZkxLdFpWeDVjRjhHUF9sYlU2SFByZkRBcnVGSk1INmVMZ3plTTc3dDR1cXBjekJ3QXR6S3AzTUsxd3UyYW45TDJTNldNbm1wV0RBNnlmMkFxRmtqdmUxb0RteDRCeG5HcjRpSDhsaFRRSjRNRVVXSzNGY1VOX095NS1fM1o2aUJfNE5pVWxNV2YweDdKT1BYdjBJanJRQ2c5Y3lTd3hobGhvUnNfcUtVaG5BNnc1QUlPT2s1VlRlVHNXdm5DOExoOUV1Q0NQNDBOX3JqRC1rTllQUGF5OUNoX0FSRXUwdw?oc=5",
         "date": "Sat, 05 Dec 2026"
       },
       {
@@ -706,50 +738,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts’ Top Real Estate Picks: Welltower (WELL), American Tower (AMT)",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZkxLdFpWeDVjRjhHUF9sYlU2SFByZkRBcnVGSk1INmVMZ3plTTc3dDR1cXBjekJ3QXR6S3AzTUsxd3UyYW45TDJTNldNbm1wV0RBNnlmMkFxRmtqdmUxb0RteDRCeG5HcjRpSDhsaFRRSjRNRVVXSzNGY1VOX095NS1fM1o2aUJfNE5pVWxNV2YweDdKT1BYdjBJanJRQ2c5Y3lTd3hobGhvUnNfcUtVaG5BNnc1QUlPT2s1VlRlVHNXdm5DOExoOUV1Q0NQNDBOX3JqRC1rTllQUGF5OUNoX0FSRXUwdw?oc=5",
-        "date": "Sat, 05 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "Allison Transmission (NYSE:ALSN) Stock Rating Raised to Buy at Wall Street Zen",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpPMUx3WHVHZ2M5aVV5aGNnNXZHdzV1M3QwaXBaeFNtb19QVHoxdVhLc0lLRjZrcHNJNFEybDNsMzBrbms3ZGlpOEpnRUlXX3hYZkhmS1hOaDJvLTIwU05PYWotRW0zN2VlTFNyNHNQUGg3VlZBOTd5R0lqVHJwMkNma0U5cm44MlB5OUdlTjRoalIxMTU1LW4wa2UxdGlYdk1rZUkxOFNNNDFJNUUwNWlQTTFvNzBYMWRaMWx6V0dMMVFGTlZsOEhNVjA0VDZ4QmI2Tg?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Hewlett Packard Enterprise Company Stock 12‑Month Price Target Cut to $64.16, Implies 39% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlBKWWpQY2tfLUp4UWVFYVBOUW8xejJ2TGxwMlVHS1dpcE43cDFrdmRpbWxjb2dkOG9LRWo4dFlrRGRZazRnb0N0NFNBN0dmRzBCRVZiWGg0V3FxRDB6S1I1UFN4di1wZkJ6R2YtLUU0RHlGN3pPenljY09YTmVmTmI1YzFMckNPMVZqWDZ6N2hDRHhZWkRibXl1ZUN2MWdRbXZBbE4zWmpfRmtVVHlWbHFfZFltS1VRNW1HSk84cVFjYWZIdC1qdi1wZmtJTTNZTXZJWWZYTG9hOUtxczUzSzkxWFdFMTc4UUFN?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGRqV25ZS05UQzBlQUlRaFN0SWMzZkxvNnZ1d2R6MkVHUFpuTU93Yk5wSG0zUkJuYXcyWF8yMkVOQnZuZWwwWWluTUh3b0pBOFRfUC1VclpFUHI0WE5fdlROOEtKZVVwMHQwRlJyNDViQ1psRWt1OHdhUVB2WGJoS0JGUjVHQk5yQXVyVGZaTHBCWHdsYXhvZVBibTBvZmpoZTl2MGZKU1R1WE5UaTJ2d2MyMk1LNUlqNVFDSlVPVjEzQVdqcTMxeU5jRmNEXzFOd2MtdENfOWNqMkJ1bkVlUXJiamhBdXhlM0dSckNNUlM3QnMtbjl2el9VeHlFVmZnZC1HREdTUDlDZjg?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Price target raised and UK oxygen deal dropped",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGJ1QWVNQ1dPQUJhNmdPRjl1a1ZPZzdPTTNPeURma2RnZTZOMFk2WGdtZnhSeGQzdG9jM0lGRjZHVHFpOHBSM2V1cGJFZ1pzc1dKNk0wenpWZkI1TU5vdlA5T1pMcGRtbG9sZktYSDV0T0pwUjYtenVPWlNTbVVhdFE1RVFBNnVEbk9iM1l1dU5RRFdfVWNHQkRJWDA1Q3BYVWZ3QURDc2tSVU44Zy1tVllDOFI5UXBRUmdEUkJn?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: UBS upgrades to Buy and GMV growth edges up",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1Y5OW1zaE15cnQzM2VrRGt6SEhCMmdla05FME9oNkJ3ZEJXa2ZGSW9LTVh4dHExRnFuaGJpRUlJUE82WmpLbWJJY3ZVSU1tdVM3aU9GMjgzQ2N3am1LRmdlbzdqVThPb3hIcWc3SkdjYlZuNW1TYi01X3dRNldMZFk2bEN2M1ozcldZc3B6bjZoV3h4cE5tbjhEZWJRa3VZaXNRdC1kNm40UXhYQTd6NE11WTcydGVISmc?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Court accepts decree challenge and Goldman Sachs cuts target",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnVZQk56U0hTdkUzOHE1R205eDZDY1puX2RSZnU4NUd4azlKbTJHQW9xNExkamJyVlBLUVc2UzVlNEw1UktVZDk1VFVSN0hRekM1WTlSM0VuazNlN0pvY3pkM2xwU0p5eTItOEdYdmxjZktCR0QxV050aHJNZDVNdG1NNGtaQ1p5NWdCb0lrSkJXRmZJT0xpU0xNNEhrSzZseGJwekNzbkk5ZHVJQ0VIUG9sZzlwMzZYMm1GWGlMQ0ktWDM0ejM0TjZ5bUhtV0lX?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "CI&T Inc Stock 12‑Month Price Target Raised to $5.41, Implies 99% Upside",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVQxdWdYQlo4YTM5ZTI5RnE4Nl9EWHliSkJ4MnNXXzVRT3dzZU1iZUZqUUtaek9nbk5PRm1oZl81cjhCdkZiNFBBTEg0djI2VEdGR0o5R2F1UExHX18tVVhZWWw3SEhOeVRqMU9rbEdFUHZuM1JONXZzMmtuN2ZHcEwxdzZMaDFoSTVCbFYxeFZXdHpTbENuOW5XWGs0OTlDNzcwUDlrc05jeEZidkFucWVLY2I3TnhKTzd4RkhNQlBfOHJFME5NdUNxSQ?oc=5",
+        "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnRpS1JVVUZzTlFuR3lxZTRTOHNjRkpDSVJoRFVFay1OaEdOZUFWS0c5NDQ1aHNXT1VpbG5LWlJCSmg4QnZPVk1GTEtVek9CbnFENTBMRTN2VGw3a1BlOWdlY29Yc1RTMDNCMkRDUUkzZXBKbGxfaWpNZDJJUF9SWUh5d0ZPb2dwN3JQNFRsSDBDTnozVkVjVWZ4SW9DQWp0eGQtWm9XcWVraDNpVkdaVWczS3lhVE1nYnYyOXd4NGtFZUxaWFplTlk1cWFKcTR6RldUMk5LTm1XSFY0Q1cwajd3cVFxTlU?oc=5",
         "date": "Sat, 05 Dec 2026"
       },
       {
@@ -772,6 +768,24 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Costco stock faces a major Wall Street test ahead of earnings",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYlRfYXVJVnhiU3F2WXpBdTVoYkQyYUxBQzZfWEZxQ1UtNG5HOTRPZjFfZHhjUk9OODQwTGxSWV9FcWZma1FOQjExaFlVbUMzb01FQlBCSnBQaWh6WWhCSlFySjR5c05UN0RyV2JvZEdWQVpXTkgwbV9ZWTROOWUyN2czLVY4MUQ0enJHSFljT2d0dHpUS0hwTEVvOVNnS0lNUkxNMzJCYVI0ZGV3RUJKU1BaV0t0VTNQTjh1cmRR?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "This Roblox Analyst Turns Bullish; Here Are Top 5 Upgrades For Monday",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSF9zNGZJN3VGdzRhcUJ0R2YwTnh6YmEzdUJicGFKelo4NURYcy02MERzbXB2b3hCZDFTc1JHYWt4ZTNOZ1gzb3pqZFZrLXNlUmx0V0xxdXB1Vk9sVEl0bHVpUGt3THZQbUdwcENYWlR6QUxlNFFoSEI4WXBQLUVnMmFFOFBGZHNKYW5zcExxSFNfNm44NjRCdXM1TGQ4RmJZUElrRXRianROZEFwMnF2NkpRR2dCQ3ZBWndMU3ZMN3FSTF9oblFGRFZZZmpuUzFfSm9rOXE5YTE?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTl6VXh0dlVMZnNZUUtsTlVXYm9hUzkzSGh6dmdBcVU0ZmJORTNyUmZBSnFhV3FlMVZ6eHYzbnYwLXNLSkJvbXJNek9wQzVHaFVjenhuV1JvVlhkMFNBOW5OUmZVWjJNa0Mtb01MNlJSM1hoQWpzcVdHLVpWSm4xaXg5YWR6aGhxaVdF?oc=5",
         "date": "Sun, 06 Dec 2026"
@@ -789,66 +803,6 @@
         "date": "Mon, 07 Dec 2026"
       },
       {
-        "src": "WallSt·PT",
-        "title": "Navan stock price target raised to $35 by Needham ahead of earnings",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWdvNnNkaERvTE8wQk91MlBRN09IMnpFTlgyMld4NDhWSGdNWklzUXQ3a3dCaVA1QVAyMHYtWHBlMkl4aDdTalFjX1lXVzBrU0pKdmJBb3NKM0N0bXlKYndMQ2RsUHlzV01qLUdxb2ZfVHFYNU93ZTFienJEcTBvcWNzakR0eE53cFJTb0JkS1hYX2RxN1lKWjk5S0o0bXZVVmxsRnJQb1NGaUVoRmZjVi1yMDJMRmR1eGQ2Rlk5OUtlbE9kdGc?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Notes redemption and Citigroup downgrade to Neutral",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHhrZHd4T2pXSS1HamZWMk9Ic1RINUdVRWNNZ3hMTS1oaTZxZ3hsTHRfR3N3dG5LNk9GdmJ5ellnaGtLRGNfU1JmSlMtSjlMVmhmYndnenlwelI2X0VDWHZ6WTFMR0ZZRVZveG12NjlyY1NPb01Tbm14c190SGlTS2xqazh1dGxqN21XUjlza3FEUV9tOENqWDN3NzdLZW56NUctemNPM3UyVEd3UXBCZWZDSmQ3UjJyb1VXWlJuN0t3b3Ay?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Share buybacks and first voco hotel deal in Maldives",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkJPV0NfQTkwYXV3blUxWW5tZG5SdGJiTWJmZFJnT2Ezd3BoMm9MQ3JvNUNWaEdsQ3dib0tRSEtXQWR1eTB2dVItMVJSYm8tNFV6WmVmUE5HcTVVcmlCd0ZQTnJaMHBJV0w1WEhQTzdIc0xZdDhYUUdFRldPY3RYc180SVJDcXRlRGhQZlFWR05fZmZSYl9ldmFjZTZybFBMZWZoaklCaHFaOFBhQVVUNVlnRkpiZTNUV2w2a3Jlc2tHaTAzS3c?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Q3 EBITDA and profit growth and Bankinter Buy upgrade",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGFrUnc2MkhiN3dmUFh6cERZOFVQYzJqRmlrSGxEdEphbGY4SWlseVRMOWJyM0dwcmlnQTBLZFBkZHJNMVVhQzg0MW9xTmFseE4zNVZGbmlianZBZy1VVHJjMDhRdmRjSnNleDdKekF1M1FIX0tlWWFaYzh1b3o2WkRsZ2FzcjhCMjFMa2phSGxEcWFueFZGc2VuNDVlMU52Zlg2YVJCemdyTmoyRnJwd1E2Q082OHQzVzdPWXc5UTlpUTRHUm9R?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Caterpillar Stock Is Down 45% From Its High. Jefferies Says It’s a Solid Entry Point",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWEwMWFfalFQZkVMaGFLNV9ZSjJULUFENjMtWGN0MFNCc1daRGJobUF4dkRXNG11UjV5cDc0MmRDbXAtTDRya3lwR1pnS0tieXFWbGh1OERhQ1hmMXhTRXNCMHVaOVRwdXR5NDgzQ3hwclFWb0szQml6c29pdWpISmxLWUxQLXFPcS1GVVdwWlZWOVc5UTlpWGZZRUJXbGh1Zk84dnh5ZGViekktMEpkaDE1eU9IbG13NFc2NkFFLUM0Y2s?oc=5",
-        "date": "Sat, 05 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Weekly Recap: Accor rating cut and Ennismore stake purchase and Adani hotel deal",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVUZyQ2pRM1ZIYTF5LVIydEU1VklqNTBWRmNxYUpjT0dXUjI5Z0hsNEowNEZNcGhRc0wwS1Jma3EtdkVWUXdBdlZlZHB6U2hja05JdlpLU0dZT2Q4anVoTGRaMFBEWHBkRmNYa0ZQQ1RGdXJtbklqWXhvN3JSeGxKRGRGT0N4aFZ3N3JVbkZuTnNTRjAwR2d5RHlMdk90bXU0YXZSdlU5UnNhdWpsamIyRHc2RGx2S1ptZzJMZ1dCeFhOc3ZfTVFqSlUzb2RnT0ltWHlkUFZ1TTI?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "BMO Capital Remains a Buy on TC Energy (TRP)",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcU0zWHpyLUlOcG92MjJWUTZsZy1nRmVrckJBNGt6ZFh0TElsOENNNkJEcVRkblV6MXdleklhNk1SdktqRHZyaHlpR0dtcHlvVTRjWjh0U1ZMa3FJaWd6V1kyZVFtWmMxZTMxSWFmWEZHYmJGbEpXbGRGeU96ckFHOUdSbkM1VWkwams2b0JlLTRWcmFpOFlLMmgyc0FObE8zWHRmWnhUM3BXR0V1MS16UkZEU1RoMlpONjdKY1hyT19yZEpi?oc=5",
-        "date": "Sat, 05 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Coca-Cola Is Up 34% in a Year. Deutsche Bank Says That’s Enough",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOS02MUMzNURYZXJvdjJobVdaWWl5TGZXVWx5dUVPajZlYjQ5NUhaNTRkSWlrQTNPUi11a2FFOWJSM1hzOTZVZGV3Yk1oMkJvRFltcG9MVTVFdHpPOUhZTHpFNE1xM09YX09Uak1lUkdXR1RBTHc1dXd1eWZOUktYZUt2cVEyUTllcXhmeHdXbw?oc=5",
-        "date": "Sun, 06 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "General Dynamics (NYSE:GD) Raised to Strong-Buy at Wall Street Zen",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2lPSjhkVEJQUHRwM0dIMlVqczU4MDlPajZOMmVLYmdReWRXVTJOSVNTSzN6dTF5azBkeFRscDZ1VGwxdVNXVlQ4SDhMcXZhQmxSQWs2SHRBM2JUUnZ0NGplazlMcWtndkZfY24zWXFXUElVR3kwOElxMktDbW01X2NTbnlrQ2FqaFlpV0wxU2F6UlltVWx6eGZwZ3cxRTdpN0NSX3psbld2U1NnT2QtTmdPRmlhRjJRaGpITHRtMkxtdHJm?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Cardinal Health Launches Second Buyback as Pharma Profit Surges 17%",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWhEVHJHUW51Y0tVbFlrdFE1N3NveDRaMzZxVFAtdndUUGs3MzMtWUNreDd2RUJSRlZrR2lBbjJVeldsZm82Z1I3eVVadm9udE42aWlYUktpQlhvT2x3VkZLZjRnOTJrN3JDclRZaFhHdHNmVG0wYVJGdnByMFVKSDFlTy1BVHdnUjUzYU9iVFVwTk9pUWdYN2ZvYw?oc=5",
-        "date": "Sun, 06 Dec 2026"
-      },
-      {
         "src": "US·Movers",
         "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
@@ -857,8 +811,14 @@
       {
         "src": "US·Movers",
         "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX3lYUXNzNzJEN0hzdkhiNUI5OC1FYjBnNzdiaW1xNi1aRXhfcU9UdGZXT2RQRjM1X3BrY2duRW1RUEg0VnRiV29hcUdBb3ZIRDFWZlBZM0M1cG5oY2NHdmJ4Y2paMndfcFRLN25CM0IzbjNaMlZ3WDJEOHdpMEJKc0JqYUNySFd4TWtkWDVkakVPUTVtejlZTVVBTVRvM1JGdGRJMQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXdBNzhXX0JORUJWTl9MaDFVek56TUNrY0lDS0lYM04xS2JyX3J5SHgyd050NzY5Y3FuZkttcXhuaHFjS05Yc0NYWXhyUTZ0WktXemd0c19iamdXOXU3a0xXN1dxMVgyM2JUY0dwTFZDZmhuaXhwLXFoeTY3dXhlZnU5UUw4UjkzUUo1bFJVNFpKSG1ZSGdfeDBGam1LRjNVN1dvM2hZVi1CWU8zaGNnbtIBsAFBVV95cUxQeXdBNzhXX0JORUJWTl9MaDFVek56TUNrY0lDS0lYM04xS2JyX3J5SHgyd050NzY5Y3FuZkttcXhuaHFjS05Yc0NYWXhyUTZ0WktXemd0c19iamdXOXU3a0xXN1dxMVgyM2JUY0dwTFZDZmhuaXhwLXFoeTY3dXhlZnU5UUw4UjkzUUo1bFJVNFpKSG1ZSGdfeDBGam1LRjNVN1dvM2hZVi1CWU8zaGNnbg?oc=5",
         "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Meet Brazil's internet-famous giant rodents",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CNkZCRGVPelFtZXFKb2RBWVdTdVF1aDJIYW5PdXlla3pqMENUeWdZRnV0QkRHaUxTWGc0YW1RZE1KQWpwbnVwNHlxLWE3c3Zid0F4cU8tSUo?oc=5",
+        "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -868,15 +828,15 @@
       },
       {
         "src": "US·Movers",
-        "title": "Dow closes up 1,500 points as Democrats take control of Congress - ABC News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanFEUE5kaEgtUXVlb3Voc1JfbHIzVDRkR3RNXzVZc1RiLUhTelpvWFFLRzVCekJIc1k4bDhMQVlOTDJFRUJJY0NOMm91M2JEbzdRTVNDd0FWM0VzX3g4SUZ5Q19hZGhtQjFCMmY0djVjbTNPcG5QVVA5bENpVlZCRjhKSmpmS3hJR3pJcy1fOXZIVlg3ZV9PcVg5MTFrQdIBowFBVV95cUxQSEdzMU01ODFna1Qya1RpcG1qNUlXd2Q3MHFIVXEwdlFUMmhEUDZKWGVsUldLTnZULVJPVWJJZGR6S1NtTkdIbmtucWczcVdtNzRPR0RGd2hidDR5bVBHeHE5X3VIb1FfdlhqNWJzZXZUQVBPVlBUdzFFeGlDYi13UmxfRDJnXzNkcGlFa3ZnM0tyaGx4M205WXRIc1BsTFdsSkJz?oc=5",
+        "title": "Nasdaq 100 Forecast: NDX rises as Nvidia CEO heads to Congress",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLS1uTGtEeWNfOTFoVWdqcUQ5WlJhUi1DMUw2RHA3dldNcE5PSHpSV2JpeWtTTXQzME5Sc3hvQ19tVG50bm1aeS1xQTlxd0FGZVZZOUNyUzVZdmd3SGZYdUJFd3pQMWlYUHVaOUxSdG1ORWFrR2lUQ25DVm4zeWdsZVFudU5jcmpNb3NiX3hwM0IwUDZza01TbndzVm1lcnk2NW1heXFISEt6Z2hPcmc?oc=5",
         "date": "Sun, 06 Dec 2026"
       },
       {
         "src": "US·Movers",
-        "title": "Nasdaq 100 Forecast: NDX rises as Nvidia CEO heads to Congress",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLS1uTGtEeWNfOTFoVWdqcUQ5WlJhUi1DMUw2RHA3dldNcE5PSHpSV2JpeWtTTXQzME5Sc3hvQ19tVG50bm1aeS1xQTlxd0FGZVZZOUNyUzVZdmd3SGZYdUJFd3pQMWlYUHVaOUxSdG1ORWFrR2lUQ25DVm4zeWdsZVFudU5jcmpNb3NiX3hwM0IwUDZza01TbndzVm1lcnk2NW1heXFISEt6Z2hPcmc?oc=5",
-        "date": "Sat, 05 Dec 2026"
+        "title": "Dow closes up 1,500 points as Democrats take control of Congress - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanFEUE5kaEgtUXVlb3Voc1JfbHIzVDRkR3RNXzVZc1RiLUhTelpvWFFLRzVCekJIc1k4bDhMQVlOTDJFRUJJY0NOMm91M2JEbzdRTVNDd0FWM0VzX3g4SUZ5Q19hZGhtQjFCMmY0djVjbTNPcG5QVVA5bENpVlZCRjhKSmpmS3hJR3pJcy1fOXZIVlg3ZV9PcVg5MTFrQdIBowFBVV95cUxQSEdzMU01ODFna1Qya1RpcG1qNUlXd2Q3MHFIVXEwdlFUMmhEUDZKWGVsUldLTnZULVJPVWJJZGR6S1NtTkdIbmtucWczcVdtNzRPR0RGd2hidDR5bVBHeHE5X3VIb1FfdlhqNWJzZXZUQVBPVlBUdzFFeGlDYi13UmxfRDJnXzNkcGlFa3ZnM0tyaGx4M205WXRIc1BsTFdsSkJz?oc=5",
+        "date": "Sun, 06 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -913,6 +873,18 @@
         "title": "Anthropic Surges 46% While Nvidia Slides in Better AI Stock Debate",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CSW5WTzRJYXUwWDRQMXAwWG10V01Gbk5RRGlINWdzSmtER0Rva21FR19KTWgzRlN2ZDJabUxiSDVzLWIwMGtnMk1mOXVINjhlTFc1V2JvNTIwVzdEOVQ4N2dUeFg0eUNEdXpEcmdRZ3EzUkZWRVBVOHRTaE4wTW8?oc=5",
         "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "India Power Publishes Notice for 106th Annual General Meeting",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQVc5aTZaNFFGVG9PSlMtc3lPY3FDamZCdU11bXk5S2g0ckFBeEk3Tjl1VVg2cWQ3a1I0SmctNmJKUFludW8tMnB0c1hrZnJtZ1BUMzZ0R2dPZlZmeGxndlEwSFRXVFhvelJLRlBhZEt3dTdHZGRGZDFXdldzS2VWNWNyU0lSQVRJQXFFODczZDZVOV9VMkh1Q3FBcS1ScHZDVjYyVE16N2JGWm9SckhQMFBvckszZjZzZGFNWVo5VkhmN1ZOYWd2LVItUWlWM2pVU3VjYS1sbGtDdw?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Interarch allots 58,33,333 shares in qualified institutions placement",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkRBNDBPR3dSUEJvcWZiOW9EU0ZwVTV2T2RKRGRfZldHek5XRnZUVHdvTW5PTjVzbzJYUVRpZ3VhR2hWcEVQUzNEdGdYdHE2WldKRjZEeGtwMS1PZEh6MGFZSXlDeGxaTkg0aWdOT3l6dHdxeTB6Wk1ybVpNLWphSjFOT3VVd0EyX04tN215UUNhN253WEZ5U1l1MjRUTnVRNy1FSU5uN3VfQWpxLW9MZ2ZmUVZ4Uzg5Yk9ZNVZZN0k3cEpqMjEyNzZ6WWJPVWFpdm9MdnhuODlKOC1HNS1wNEtEcmE?oc=5",
+        "date": "Sat, 05 Dec 2026"
       }
     ]
   },
@@ -977,6 +949,12 @@
       "news": [
         {
           "src": "구글·리포트",
+          "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
           "title": "[모닝 리포트] \"LS, BAAJA 시행 수혜 집합체…전력 인프라 밸류체인 가치 상승\"",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrSHppTDFGOThxZ2lpcjkzQmlPeExULWVnSGQ0YWdzamZ0WEljdlBxdm9SSVA5TWI5QjV0RFBhbTQ1ZkZpWktVTy1UdkR4d0JLQ1NFYk05WkFPVmFa?oc=5",
           "date": "Sun, 06 Dec 2026"
@@ -986,12 +964,6 @@
           "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
           "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
-          "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
-          "date": "Mon, 07 Dec 2026"
         }
       ]
     },
@@ -1001,7 +973,7 @@
       "top3Avg": 1.9,
       "totalTv": 87017,
       "upRatio": "7/26",
-      "newsCount": 14,
+      "newsCount": 15,
       "leader": {
         "code": "030530",
         "name": "원익홀딩스",
@@ -2930,7 +2902,7 @@
   "scannedTotal": 292,
   "analyzedDetail": 89,
   "regime": {
-    "score": 57,
+    "score": 58,
     "type": "neutral",
     "badge": "🟡 선물·뉴스 혼조 (네 마녀의 날 D-3 (12/10))",
     "title": "목표가 상향·수주 확실 종목만 50% 비중",
@@ -2957,12 +2929,12 @@
       "pct": -0.67
     },
     "futNasdaq": {
-      "px": 26719.5,
-      "pct": -0.81
+      "px": 26642.25,
+      "pct": -1.1
     },
     "fxKrw": {
-      "px": 1312.78,
-      "pct": -0.4
+      "px": 1312.42,
+      "pct": -0.43
     }
   },
   "swing": [
@@ -2984,7 +2956,7 @@
       "why": [
         "당일 누적 팩트 호재 2건(47/50점): 목표가 상향",
         "실수급 반영(33/50점): 거래대금 807억 · 기관 순매수 · 고점대비 -3.4%",
-        "핵심 기사: [리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권"
+        "핵심 기사: GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보"
       ],
       "score": 80,
       "flowLabel": "기관 순매수",
@@ -2997,15 +2969,15 @@
       "news": [
         {
           "src": "구글·리포트",
-          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
-          "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
           "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
           "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     },
@@ -3027,7 +2999,7 @@
       "why": [
         "당일 누적 팩트 호재 2건(47/50점): 목표가 상향",
         "실수급 반영(29/50점): 거래대금 481억 · 기관 순매수 · 고점대비 -2.8%",
-        "핵심 기사: [리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권"
+        "핵심 기사: GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보"
       ],
       "score": 76,
       "flowLabel": "기관 순매수",
@@ -3040,15 +3012,15 @@
       "news": [
         {
           "src": "구글·리포트",
-          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
-          "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
           "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
           "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     },
@@ -3236,7 +3208,7 @@
       "why": [
         "당일 누적 팩트 호재 2건(47/50점): 목표가 상향",
         "실수급 반영(29/50점): 거래대금 481억 · 기관 순매수 · 고점대비 -2.8%",
-        "핵심 기사: [리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권"
+        "핵심 기사: GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보"
       ],
       "score": 76,
       "flowLabel": "기관 순매수",
@@ -3249,15 +3221,15 @@
       "news": [
         {
           "src": "구글·리포트",
-          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
-          "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
           "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
           "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     },
@@ -3318,7 +3290,7 @@
       "why": [
         "당일 누적 팩트 호재 2건(47/50점): 목표가 상향",
         "실수급 반영(33/50점): 거래대금 807억 · 기관 순매수 · 고점대비 -3.4%",
-        "핵심 기사: [리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권"
+        "핵심 기사: GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보"
       ],
       "score": 80,
       "flowLabel": "기관 순매수",
@@ -3331,15 +3303,15 @@
       "news": [
         {
           "src": "구글·리포트",
-          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
-          "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
           "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
           "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     },
@@ -3398,7 +3370,7 @@
       "why": [
         "당일 누적 팩트 호재 2건(47/50점): 목표가 상향",
         "실수급 반영(29/50점): 거래대금 481억 · 기관 순매수 · 고점대비 -2.8%",
-        "핵심 기사: [리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권"
+        "핵심 기사: GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보"
       ],
       "score": 76,
       "flowLabel": "기관 순매수",
@@ -3411,15 +3383,15 @@
       "news": [
         {
           "src": "구글·리포트",
-          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
-          "date": "Sun, 06 Dec 2026"
-        },
-        {
-          "src": "구글·리포트",
           "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
           "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     },
@@ -3656,7 +3628,7 @@
     },
     {
       "src": "매일경제",
-      "title": "한미 경영권 분쟁 격화…대표 해임 놓고 충돌",
+      "title": "한미약품 경영권 분쟁에 황상연 대표 퇴진",
       "url": "https://www.mk.co.kr/news/stock/12228074",
       "date": "Mon, 07 Dec 2026"
     },
@@ -3764,15 +3736,21 @@
     },
     {
       "src": "구글·리포트",
+      "title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xT083eFlfaHplZ1RxVFBid253NUc2eDBpUHNlb0tLVEhoaUkyeVBsYng0VzRtT3Z2c2s5QXNuR3p6b21rcGpnOG8xbkdiNEFrOXR2YzlJZVVyQQ?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "우울한 연말 증시…주가 전망 80%는 '하향'",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1N3ZMSDRzTS1wNnQtaDZwOU5jYWdnMjdyWmJPME5RYnU5NW5BenBHNG5VWmllNkd1Skl5TVNJdkQ4NjdYMVUtZTIzLW5LMnBQbmRoYnBrck0wdGc4?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xT083eFlfaHplZ1RxVFBid253NUc2eDBpUHNlb0tLVEhoaUkyeVBsYng0VzRtT3Z2c2s5QXNuR3p6b21rcGpnOG8xbkdiNEFrOXR2YzlJZVVyQQ?oc=5",
-      "date": "Sun, 06 Dec 2026"
+      "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
+      "date": "Mon, 07 Dec 2026"
     },
     {
       "src": "구글·리포트",
@@ -3788,26 +3766,14 @@
     },
     {
       "src": "구글·리포트",
+      "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "[모닝 리포트] \"LS, BAAJA 시행 수혜 집합체…전력 인프라 밸류체인 가치 상승\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrSHppTDFGOThxZ2lpcjkzQmlPeExULWVnSGQ0YWdzamZ0WEljdlBxdm9SSVA5TWI5QjV0RFBhbTQ1ZkZpWktVTy1UdkR4d0JLQ1NFYk05WkFPVmFa?oc=5",
-      "date": "Sun, 06 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[모닝 리포트] 메리츠證 \"샘씨엔에스, D램 훈풍에 내년 영업익 67% 뛴다\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wckVOQ3cwYlJwNjFDOXVLa1cyWGNOdk9oT0R2cTlmSTNMYlA0ZkMzdnlwbWNQbFNyMVRSdVlnQzZFV3h6X3hwUXFKM0FOSk80QVBZNkE3aDhvSTBN?oc=5",
-      "date": "Sun, 06 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[모닝 리포트] \"서브컬처 신작 릴레이…첫 대형 업데이트까지 이용자 유지가 관건\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YWdEQ0VETWRpdVJ2NUNGekw1a2FUcy1BeEJPS0s4bjF5a19Od1U3TmlvYk1aMElEakVUTVQ0TF9JSHpHNFJPaFZ6Nk14bm9RM3Z5b2lZeWRoQmZ6?oc=5",
-      "date": "Sun, 06 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티카 주목\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaOVN2d1pHVGNQSG92ZFo4VjBmRExwWFBESXBBajlBWGhPT0UzVHhWTFlCZzd6SFdxMUw4Z0IybTI4eHM1cEZMbFpDMUQtN2ljVzl2RzZlVVZRT1l4?oc=5",
       "date": "Sun, 06 Dec 2026"
     },
     {
@@ -3818,14 +3784,26 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
-      "date": "Mon, 07 Dec 2026"
+      "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+      "date": "Sun, 06 Dec 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]GS건설, 'GS건설을 사는 첫 번째 이유' 목표가 48,000원 - 한화투자증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wSDVxTUZwWjF6dFdyLW01VFFiWDNsZGN4bjlMWjYxSjdIcUphZlhCazVZYzNveDctNXhrNVp6dnZERTlQaXlEZUIzOEhsMkg1WWhVV2NSMWwtZUpF?oc=5",
+      "title": "[모닝 리포트] \"서브컬처 신작 릴레이…첫 대형 업데이트까지 이용자 유지가 관건\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YWdEQ0VETWRpdVJ2NUNGekw1a2FUcy1BeEJPS0s4bjF5a19Od1U3TmlvYk1aMElEakVUTVQ0TF9JSHpHNFJPaFZ6Nk14bm9RM3Z5b2lZeWRoQmZ6?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 메리츠證 \"샘씨엔에스, D램 훈풍에 내년 영업익 67% 뛴다\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wckVOQ3cwYlJwNjFDOXVLa1cyWGNOdk9oT0R2cTlmSTNMYlA0ZkMzdnlwbWNQbFNyMVRSdVlnQzZFV3h6X3hwUXFKM0FOSk80QVBZNkE3aDhvSTBN?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티카 주목\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaOVN2d1pHVGNQSG92ZFo4VjBmRExwWFBESXBBajlBWGhPT0UzVHhWTFlCZzd6SFdxMUw4Z0IybTI4eHM1cEZMbFpDMUQtN2ljVzl2RzZlVVZRT1l4?oc=5",
       "date": "Sun, 06 Dec 2026"
     },
     {
@@ -3836,39 +3814,15 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]티씨케이, '쌓이는 수주, 비어가는 재고' 목표가 310,000원 - 유안타증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mOTBlbFNIeEZzbzAzM1dwSG9ldDZBcEtlYXRIRFBTODVHaHhweTQ4Wk9pelhUN2VfQzRUdUtncEdVWEx5WFNHZ3d6ZWV1a0paUWRvSEwzS0x3d2w3?oc=5",
-      "date": "Sun, 06 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "GS건설 목표가 상향…AIDC로 중장기 성장 동력 확보",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tNTV3MGtiYkJ3VHgxYjhPZVgxN29YZ01NWnExNUk1VFU0ZDF3dXZGanhraUQyTGhyWWNBQUM4MFpNV3Bnd1BaaXhHY0JUYl8zc3ZJ?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "이녹스리튬, 양산 첫해 '700만불 수출의 탑' 수상",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbE9GSXhQLUZkUDlBU2dRTDk4UDdXa0lqcWQ4aWZidFdza0dhQl9MbWI2VElHeW5oOE82ZHppaGtWQVE1RHZxMzNocVZYOEREN0RsdzdkbWdsOFRJ?oc=5",
-      "date": "Sun, 06 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[리포트 브리핑]에이피알, '외형 성장에 더해지는 사업 포트폴리오 확장' 목표가 500,000원 - IBK투자증권",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LbEtzeGZTV1o3cGZISW1LYlJyR3lxNU1ZX09yQWtpbVhxb3VrQXNLMXdtZm92OVRkb294MTdpN3lPbnpIcVdkSFhEZWR0ckk4TF9MUHZibUpXY3dE?oc=5",
       "date": "Sun, 06 Dec 2026"
     },
     {
       "src": "구글·리포트",
-      "title": "[장중수급포착] 에스엘, 외국인/기관 동시 순매수… 주가 +9.66%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUzR3aEpqS3F4ZkZMS3hTaGR3WjNHc3ZLaEZaNnRjcVR4OVJYWFFvbm0zcDIxdXhoQTVacGRnQlF4QVlYdEpSVE9kc2pRUkppblNuYjNWSUpLaWNp?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
-      "title": "[장중수급포착] 에스엘, 외국인 5일 연속 순매수행진... 주가 +5.26%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ya1FyXzFfeUwtbURNOXNqRU8tYVVhUWl3dHFvUXNSd1NXbUgwU3V0c1RpMGh4R2xWUDRMTUdMVGZxSm1zaEFrU1V2UVhhdk90dnFGaXVzd25rQzd6?oc=5",
-      "date": "Mon, 07 Dec 2026"
+      "title": "[리포트 브리핑]티씨케이, '쌓이는 수주, 비어가는 재고' 목표가 310,000원 - 유안타증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mOTBlbFNIeEZzbzAzM1dwSG9ldDZBcEtlYXRIRFBTODVHaHhweTQ4Wk9pelhUN2VfQzRUdUtncEdVWEx5WFNHZ3d6ZWV1a0paUWRvSEwzS0x3d2w3?oc=5",
+      "date": "Sun, 06 Dec 2026"
     },
     {
       "src": "구글·리포트",
@@ -3878,8 +3832,8 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]파라다이스, '중국 VIP 비중도 적은데...' 목표가 16,000원 - 키움증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVi1tOXlXanVjY0ZvS2VCLVBndHpyYWlORzY4QWpWWkF2TEU5c0N3RVdvU2JkR3BBZE1aVFA3U2hJdGwwTVU2RTM5UElLUS1mN0E3TEk5VTNGYkNy?oc=5",
+      "title": "[장중수급포착] 에스엘, 외국인 5일 연속 순매수행진... 주가 +5.26%",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ya1FyXzFfeUwtbURNOXNqRU8tYVVhUWl3dHFvUXNSd1NXbUgwU3V0c1RpMGh4R2xWUDRMTUdMVGZxSm1zaEFrU1V2UVhhdk90dnFGaXVzd25rQzd6?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -3890,20 +3844,44 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[장중수급포착] 포스코인터내셔널, 외국인 5일 연속 순매수행진... 주가 +2.54%",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tM1gtU1dGdTlJdUpKOThtb1FCelo4ZlBaeC01OWRlOTNtS2JlRi1QeVdQSGtxTWF4Mk9HQ3lDaTRzaGRfaWEtWVc4Ulk2WE5ONU9Xd1NqVFlBcmNf?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[오늘의 증권가 콜] AI·반도체 종목 목표주가 줄상향… 소비·뷰티↓",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQ1paQ0xKYm56S1VGeWZ3TVlQcndnemNTYThrYlVBM2FVTXUwQnhnZ1JELTcyQVNOd2h6cmFiSmpIMm8xcUJENnlkZlBGR1ZFQWVpc0xKNTRKZw?oc=5",
       "date": "Sun, 06 Dec 2026"
     },
     {
       "src": "구글·리포트",
+      "title": "[리포트 브리핑]파라다이스, '중국 VIP 비중도 적은데...' 목표가 16,000원 - 키움증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVi1tOXlXanVjY0ZvS2VCLVBndHpyYWlORzY4QWpWWkF2TEU5c0N3RVdvU2JkR3BBZE1aVFA3U2hJdGwwTVU2RTM5UElLUS1mN0E3TEk5VTNGYkNy?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[장중수급포착] 에스엘, 외국인/기관 동시 순매수… 주가 +9.66%",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUzR3aEpqS3F4ZkZMS3hTaGR3WjNHc3ZLaEZaNnRjcVR4OVJYWFFvbm0zcDIxdXhoQTVacGRnQlF4QVlYdEpSVE9kc2pRUkppblNuYjNWSUpLaWNp?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "이녹스리튬, 양산 첫해 '700만불 수출의 탑' 수상",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbE9GSXhQLUZkUDlBU2dRTDk4UDdXa0lqcWQ4aWZidFdza0dhQl9MbWI2VElHeW5oOE82ZHppaGtWQVE1RHZxMzNocVZYOEREN0RsdzdkbWdsOFRJ?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "2026.12.07.(월) 증권사리포트 \"뱅크웨어글로벌 - AX와 디지털자산, 새로운 성장 동력\"",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQS1MbGdHZTVyaGZVdTlUZFFPeEg1QUlKU2ZqNDRpNTZzc093RjdzR0o1WVZwYmFxZ3ZXNEhhUFg3ZjNScVA4ajRETWNwYzlwNkRidDNIVWQ2bGdoQzlZckN3RXJEbXNfNmVRcnBCckEzLWkxbnA2Z1YwdzZaazdxQ0xB?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
       "title": "[리포트 브리핑]롯데관광개발, '11월 실적은 아쉬우나 향후 모멘텀 풍부하다' 목표가 17,000원 - 키움증권",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85OE5qMFZVMjMtOVlCeVZSQ3RnbkxVM2VwWjRCd3ZTaDQxdGRlaDdmZTExcC01d01QUTk0cEF5dDZqeTk4a0NkeW5Oay02TXBhcG5HdzhlOWJTRjl5?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[장중수급포착] 포스코인터내셔널, 외국인 5일 연속 순매수행진... 주가 +2.54%",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tM1gtU1dGdTlJdUpKOThtb1FCelo4ZlBaeC01OWRlOTNtS2JlRi1QeVdQSGtxTWF4Mk9HQ3lDaTRzaGRfaWEtWVc4Ulk2WE5ONU9Xd1NqVFlBcmNf?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -3926,12 +3904,6 @@
     },
     {
       "src": "구글·리포트",
-      "title": "2026.12.07.(월) 증권사리포트 \"뱅크웨어글로벌 - AX와 디지털자산, 새로운 성장 동력\"",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQS1MbGdHZTVyaGZVdTlUZFFPeEg1QUlKU2ZqNDRpNTZzc093RjdzR0o1WVZwYmFxZ3ZXNEhhUFg3ZjNScVA4ajRETWNwYzlwNkRidDNIVWQ2bGdoQzlZckN3RXJEbXNfNmVRcnBCckEzLWkxbnA2Z1YwdzZaazdxQ0xB?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·리포트",
       "title": "“내년 M&A 추진할 것”…삼성SDS 목표가 30만↑ [줍줍리포트]",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTzdOSi1OODhvU2xPLWd0T3NQSG8ycHdTZlNrMWQ4aHhOc00yOTdBZjFPbWpfakt3bjJJb3ljRzR6bW8zUDlPNW5tbExBdWtST0HSAVNBVV95cUxNcEJwSjltRmFidm9pZ283SlJnZ2pqanBTRkdmem1TLThTNVFGUWxFcmFicG9GYVZUS0xyMUpLczY0ZzZpTzZPY1pjUVZXYnFuWUxjZw?oc=5",
       "date": "Sun, 06 Dec 2026"
@@ -3944,8 +3916,8 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ejFDS1Q2aExmU0I2aFNTRHhyaWZkMDIybC15SU55aEp5ZEEtUkx6dUo5d3VUZGlPb1JUcDNqSk1IclRleWtkWlRLWFYyUjJhb3A1bUFSZGo5RWwzaVlpQdIBYEFVX3lxTE96ejFDS1Q2aExmU0I2aFNTRHhyaWZkMDIybC15SU55aEp5ZEEtUkx6dUo5d3VUZGlPb1JUcDNqSk1IclRleWtkWlRLWFYyUjJhb3A1bUFSZGo5RWwzaVlpQQ?oc=5",
+      "title": "코스피 마감, 금요일 −5% 다음 날 −0.34%로 버텼다… 외국인 5,863억 순매도와 삼성전자·하이닉스 종가 (12월 7일)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHYyUEtCc2F3XzlTSnU5QVhRRnJXLXdXOHJac0JtM0thYWJaSVVsbzQ4dmVrdnZ3Z2R3Z0lfRk1CeUlXdklJckxUYWViSnBhbXhPclhZT1NReUJiVFYzM1hTUDZaNFkxYlBlYV9LMUVweGVfM05FRmRPYzVNOGVRdG0tdkJMWGE4NnNVazdwTl9oT2h0?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -3956,26 +3928,32 @@
     },
     {
       "src": "구글·수급",
-      "title": "다시 사라지는 외국인…코스피 2거래일 하락",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSU9WanFxeVZTLWt1RGJZS0N1UjB4NFNBdlc0R1FtTTg1WmdkaVJ4ZVhUSkZNTnZ5em5RUlg1RjJWYjNlNmhTZDRoMUxfUmxGOEw0Y09TVXgzUdIBWEFVX3lxTE9Oc1p6emNOeFJCbjAxU3dGUVdjblVuMU9FTUpNSlBlT2s1VXFmWFpoV2cteGlOSDljNEx1Smx5S1V3dC05anRycjQwbU5XT2FvX2hrelM0VHM?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피 마감, 금요일 −5% 다음 날 −0.34%로 버텼다… 외국인 5,863억 순매도와 삼성전자·하이닉스 종가 (12월 7일)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHYyUEtCc2F3XzlTSnU5QVhRRnJXLXdXOHJac0JtM0thYWJaSVVsbzQ4dmVrdnZ3Z2R3Z0lfRk1CeUlXdklJckxUYWViSnBhbXhPclhZT1NReUJiVFYzM1hTUDZaNFkxYlBlYV9LMUVweGVfM05FRmRPYzVNOGVRdG0tdkJMWGE4NnNVazdwTl9oT2h0?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인 팔자에 이틀째 하락",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yMzBpSnpFOW5DWVVEMnFQUEdtTnMyVTg0Mk9tZGVyUHFqR1VkSWxTWkxhd3I0UElTbkdVeXBJLXBzUkFYYnRmMjE1TjFLUDhTRFBKU2RoRmswUDRrZFJv?oc=5",
+      "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ejFDS1Q2aExmU0I2aFNTRHhyaWZkMDIybC15SU55aEp5ZEEtUkx6dUo5d3VUZGlPb1JUcDNqSk1IclRleWtkWlRLWFYyUjJhb3A1bUFSZGo5RWwzaVlpQdIBYEFVX3lxTE96ejFDS1Q2aExmU0I2aFNTRHhyaWZkMDIybC15SU55aEp5ZEEtUkx6dUo5d3VUZGlPb1JUcDNqSk1IclRleWtkWlRLWFYyUjJhb3A1bUFSZGo5RWwzaVlpQQ?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
       "src": "구글·수급",
       "title": "코스피, 외국인·기관 매도에 5220선 약보합 마감...코스닥도 내려",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SMndZT3FhWjc5ekxYajVZMUhvX3JTR3hDUnVyUTVUaXZuYWZXMXN5WGtib2IxTVIwOEozVWFWS2U2Q0ZodHAtZTNfaWZnOGtOUWdhOUdpQW91Y0kwX0NFaQ?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "다시 사라지는 외국인…코스피 2거래일 하락",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSU9WanFxeVZTLWt1RGJZS0N1UjB4NFNBdlc0R1FtTTg1WmdkaVJ4ZVhUSkZNTnZ5em5RUlg1RjJWYjNlNmhTZDRoMUxfUmxGOEw0Y09TVXgzUdIBWEFVX3lxTE9Oc1p6emNOeFJCbjAxU3dGUVdjblVuMU9FTUpNSlBlT2s1VXFmWFpoV2cteGlOSDljNEx1Smx5S1V3dC05anRycjQwbU5XT2FvX2hrelM0VHM?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 외국인 팔자에 이틀째 하락..보안주 일제히 급등",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yMzBpSnpFOW5DWVVEMnFQUEdtTnMyVTg0Mk9tZGVyUHFqR1VkSWxTWkxhd3I0UElTbkdVeXBJLXBzUkFYYnRmMjE1TjFLUDhTRFBKU2RoRmswUDRrZFJv?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 장 초반 반등분 반납…0.34% 내린 5223.94 마감",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EaWRFZmtpam01SnN5a0o2cnB4QkxuV2FBcWJJT2V6N255REo5UDFGaWhxNjdWdHRlbjRaT3ZXNVVwZ1JLTXpkb0YxeDQ4aFc1ZmNGMWl4cVI4OU0wdV9ZQw?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -3992,32 +3970,8 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피, 장 초반 반등분 반납…0.34% 내린 5223.94 마감",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EaWRFZmtpam01SnN5a0o2cnB4QkxuV2FBcWJJT2V6N255REo5UDFGaWhxNjdWdHRlbjRaT3ZXNVVwZ1JLTXpkb0YxeDQ4aFc1ZmNGMWl4cVI4OU0wdV9ZQw?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
       "title": "코스피 5,223.94 마감…외국인·기관 동반 매도에 약보합",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvYW5MRHhDZ0NjeEduUmg4QUtKMTZQbHlBcFZwaUZjVkZ2dzdGWVJ5cUgyeVJQNHNzc2pPWElva09xUHRxbmxzcEZpdEIyU3hzd3BJeWs0empkTE1mNnktb1ZiWVItT3laZjBQLVh2UW42QQ?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 등락 후 0.3%↓ 5,200대 마감…코스닥도 하락",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTzlneEFmMk1HQk90OG53SmpUcy14a0RiM2dUZFZiR09VSTFlX0locVpTRE1DNXJOVjhscURoazVucVFJenVxT09zTjkwYkhGb25oRXVsVVlVM3Z1RlRFTTQxU1czS3NQWnpQY2lCZWHSAXBBVV95cUxQUE85Z3hBZjJNR0JPdDhud0pqVHMteGtEYjNnVGRWYkdPVUkxZV9JaHFaU0RNQzVyTlY4bHFEaGs1bnFRSXp1cU9Pc045MGJIRm9uaEV1bFVZVTN2dUZURU00MVNXM0tzUFp6UGNpQmVh?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "코스피, 외국인 매도에 5223.94 마감…반도체 약세 속 보안주 급등",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EMUk5WjQ2b2hWNjlQUE5CRllHY1FOYVJzM0J6ZEdoRl9IYXp6cUwwd1Yzdnh2MVg4OGVlTzhmQUJCMUs3SWp1QVU0c19wMUxBTk5CX05BWmU0d3lSdmNELWtUWUdseVcyaXhGVkFfRmFFSHpo?oc=5",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "src": "구글·수급",
-      "title": "[KDF 시황] 코스피, 등락 끝 0.34% 내린 5223.94 마감… 기타법인 순매수가 하방 지지",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWUtyRHMzS0hIYTNzS3BuMm5EZkwwcWRiY1NzbndLMmZXa04xdTA5MTZFb0dIQmpYbUJUYkt4Vmlqc2xhM1NvVm9vekhnOWpWbEE2VUd2X2dkamFvU052X2I4a0otNWMwbHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkclFodVZwMUl0QkpvSXpxTVIzM3VIZWdsc1FVUVVhU2ZsYTBCT2xOQ1ZKOU0tbEl0UDh1SVh5WDRORG5YMWluN1JFUjhxVWtWeEVUcWdVTk1KREh6d3BsUE9VMDBRTGNMVEVpNUVLMlFrYm8?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -4028,8 +3982,26 @@
     },
     {
       "src": "구글·수급",
+      "title": "코스피, 외국인 매도에 5223.94 마감…반도체 약세 속 보안주 급등",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EMUk5WjQ2b2hWNjlQUE5CRllHY1FOYVJzM0J6ZEdoRl9IYXp6cUwwd1Yzdnh2MVg4OGVlTzhmQUJCMUs3SWp1QVU0c19wMUxBTk5CX05BWmU0d3lSdmNELWtUWUdseVcyaXhGVkFfRmFFSHpo?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "코스피, 등락 후 0.3%↓ 5,200대 마감…코스닥도 하락",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTzlneEFmMk1HQk90OG53SmpUcy14a0RiM2dUZFZiR09VSTFlX0locVpTRE1DNXJOVjhscURoazVucVFJenVxT09zTjkwYkhGb25oRXVsVVlVM3Z1RlRFTTQxU1czS3NQWnpQY2lCZWHSAXBBVV95cUxQUE85Z3hBZjJNR0JPdDhud0pqVHMteGtEYjNnVGRWYkdPVUkxZV9JaHFaU0RNQzVyTlY4bHFEaGs1bnFRSXp1cU9Pc045MGJIRm9uaEV1bFVZVTN2dUZURU00MVNXM0tzUFp6UGNpQmVh?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
       "title": "코스피 장중 하락 전환 5,190선…외국인 3천억 순매도",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hTGtfWDhjX0xZdGZPczJpNUdnMHRlc2dMNDRvOUM4VFZTa0RZZGZ3dk5leHZZaHF6RzNlMEllUWpBYlZIZzF5SHpKR1kwTnNJRHktUGJLV2FZd0ZLLUpaZnhHbm1aa2c?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·수급",
+      "title": "[KDF 시황] 코스피, 등락 끝 0.34% 내린 5223.94 마감… 기타법인 순매수가 하방 지지",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWUtyRHMzS0hIYTNzS3BuMm5EZkwwcWRiY1NzbndLMmZXa04xdTA5MTZFb0dIQmpYbUJUYkt4Vmlqc2xhM1NvVm9vekhnOWpWbEE2VUd2X2dkamFvU052X2I4a0otNWMwbHc?oc=5",
       "date": "Mon, 07 Dec 2026"
     },
     {
@@ -4052,8 +4024,8 @@
     },
     {
       "src": "구글·수급",
-      "title": "코스피 지난주 6.63% 상승…외국인 4.5조 샀지만 금요일 다시 매도",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80dDh5VzVIY2tmZUt4Yk0wdFkwV2pydW9sd3Q3RnlhcjBlcVdMTFdVdXhCc2NaSnl1cDRwaFhZRURZdUctYWxJZGRVUk5FbFE?oc=5",
+      "title": "HMM, 외국인 순매수 1위…7일 302억9000만원",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BaEEzVDQ0WENGZW0yNWNPMTd6dm9QT0RxcndQWEJEeVNrRlk0WXlPUGlFNnVwNE5XemlhVkJ4QlJfWG1QSTRiRWo5Sl9LUzdGZGVXRVR3RHRBMjY0aWFzRmtqbUdKQQ?oc=5",
       "date": "Mon, 07 Dec 2026"
     }
   ]
