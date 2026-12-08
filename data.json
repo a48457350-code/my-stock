@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08 20:31 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-08 21:16 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-08 20:31 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-08 21:16 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 44,
       "type": "neutral",
       "badge": "🟡 미장 혼조 · 선별 대응",
       "title": "목표가 상향·덜 오른 실적주만 50% 분할",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 126건(호재 33 · 주의 4), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 109건(호재 29 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -23,8 +23,8 @@
         "pct": -3.96
       },
       "vix": {
-        "px": 22.31,
-        "pct": -4.08
+        "px": 22.2,
+        "pct": -4.56
       }
     },
     "picks": [
@@ -42,28 +42,27 @@
         ],
         "why": [
           "미국 실시간 기사 13건 포착: AI·수주·환원, 실적 서프라이즈",
-          "핵심 기사: HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%",
-          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
+          "핵심 기사: Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
         "score": 99,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
+            "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+            "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-            "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+            "title": "Nvidia Board Members Reportedly Consider Further Delay to Quarterly Filing as Internal Controls Review Continues",
+            "url": "https://investorshub.advfn.com/market-news/article/41397/nvidia-board-members-reportedly-consider-further-delay-to-quarterly-filing-as-internal-controls-review-continues?.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-problem-delayed-filing-110604896.html?.tsrc=rss",
+            "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           }
         ]
@@ -135,46 +134,6 @@
         ]
       },
       {
-        "code": "MU",
-        "name": "마이크론",
-        "sector": "메모리·HBM",
-        "px": 678.12,
-        "dayChg": -6.73,
-        "slPx": 637.43,
-        "tpPx": 759.49,
-        "posTags": [
-          "AI·수주·환원",
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 9건 포착: AI·수주·환원, 월가 목표가 상향",
-          "핵심 기사: One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%",
-          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
-        ],
-        "score": 91,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-            "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html?.tsrc=rss",
-            "date": "Tue, 08 Dec 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
-            "url": "https://www.ibtimes.com/micron-shares-fall-bernstein-ai-memory-boom-3810612?.tsrc=rss",
-            "date": "Tue, 08 Dec 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
-            "date": "Tue, 08 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "MA",
         "name": "마스터카드",
         "sector": "결제",
@@ -187,74 +146,22 @@
         ],
         "why": [
           "미국 실시간 기사 2건 포착: 월가 목표가 상향",
-          "핵심 기사: Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+          "핵심 기사: Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
           "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
         "score": 86,
         "news": [
           {
             "src": "WallSt·PT",
-            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
             "title": "Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
             "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVW1BRnpBbDR6dXVjR0ZTdkVQMHY2dHlpRURVVlVPelFUb3k2UlF0a0tITndncEhZSDdBNTRkakJPYlk2TEpWU0ExenhSenFZY25ENXdmeUk4U3RwMF9oTUJFaTJDMXhocEZZUGo3R2lqd3R5bkh5OE1CVXNwTFc0dUFGMWxyeXowNklldlJJLXhwbVV0VGFyaS1xZUlsd000STBCZkt3b1NnWU5La2puSk9LY1JNUzJ3dGhkZGtzY0I5THNMOWJZWUxraUs2Yk9rUFRURDN3NUY2b3pLdFBEdzJQYzk?oc=5",
             "date": "Tue, 08 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "ASML",
-        "name": "ASML",
-        "sector": "반도체 장비",
-        "px": 1333.57,
-        "dayChg": 0.77,
-        "slPx": 1253.56,
-        "tpPx": 1493.6,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
-          "핵심 기사: [월가 콜] 투자의견·목표가 상향...ASML·로블록스·에드워즈라이프(12/7)",
-          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
-        ],
-        "score": 81,
-        "news": [
+          },
           {
-            "src": "구글·미장",
-            "title": "[월가 콜] 투자의견·목표가 상향...ASML·로블록스·에드워즈라이프(12/7)",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00bUUzRXZCLUxQdmdmLXRaM2JFN2VwSWpvVXZKcldBdnFYZ2MwZjZCRlJLSC04NmIybk5BdDdWUjAydFBuLThhY2c0ajNpc3I4eHZfaXlhMV9ITnNi?oc=5",
+            "src": "WallSt·PT",
+            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
             "date": "Mon, 07 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "FTNT",
-        "name": "포티넷",
-        "sector": "사이버보안",
-        "px": 168.39,
-        "dayChg": -5.53,
-        "slPx": 158.29,
-        "tpPx": 188.6,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
-          "핵심 기사: [월가 콜] 투자의견·목표가 상향...마이크론·포티넷·울타뷰티(12/3~6)",
-          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
-        ],
-        "score": 81,
-        "news": [
-          {
-            "src": "구글·미장",
-            "title": "[월가 콜] 투자의견·목표가 상향...마이크론·포티넷·울타뷰티(12/3~6)",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rdk1zTTYxeVA3OTlvUk1YUkxzYk85cmg3NWttU1FiZHJCNENhcnd5c1l3ZHVfMWdTai1xX1dBYzRHSlV5LUF2RVJiSUhVdmUxRzJaNVN4d2MxN3NE?oc=5",
-            "date": "Sun, 06 Dec 2026"
           }
         ]
       },
@@ -297,21 +204,21 @@
         ],
         "why": [
           "미국 실시간 기사 3건 포착: AI·수주·환원",
-          "핵심 기사: Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
+          "핵심 기사: Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
           "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
         "score": 79,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
-            "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
+            "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+            "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-            "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+            "title": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft",
+            "url": "https://www.tikr.com/blog/openais-shot-clock-is-winding-down-as-its-annualized-revenue-stalls-at-50-billion-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261208-87322wgg&.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
@@ -366,12 +273,18 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: AI·수주·환원",
-          "핵심 기사: Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
+          "핵심 기사: Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
           "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
-        "score": 69,
+        "score": 74,
         "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+            "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
+            "date": "Tue, 08 Dec 2026"
+          },
           {
             "src": "CNBC·US",
             "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
@@ -421,47 +334,21 @@
         ],
         "why": [
           "미국 실시간 기사 2건 포착: 월가 목표가 상향",
-          "핵심 기사: Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+          "핵심 기사: Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
           "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
         "score": 86,
         "news": [
           {
             "src": "WallSt·PT",
-            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
-            "date": "Mon, 07 Dec 2026"
-          },
-          {
-            "src": "WallSt·PT",
             "title": "Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
             "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVW1BRnpBbDR6dXVjR0ZTdkVQMHY2dHlpRURVVlVPelFUb3k2UlF0a0tITndncEhZSDdBNTRkakJPYlk2TEpWU0ExenhSenFZY25ENXdmeUk4U3RwMF9oTUJFaTJDMXhocEZZUGo3R2lqd3R5bkh5OE1CVXNwTFc0dUFGMWxyeXowNklldlJJLXhwbVV0VGFyaS1xZUlsd000STBCZkt3b1NnWU5La2puSk9LY1JNUzJ3dGhkZGtzY0I5THNMOWJZWUxraUs2Yk9rUFRURDN3NUY2b3pLdFBEdzJQYzk?oc=5",
             "date": "Tue, 08 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "ASML",
-        "name": "ASML",
-        "sector": "반도체 장비",
-        "px": 1333.57,
-        "dayChg": 0.77,
-        "slPx": 1253.56,
-        "tpPx": 1493.6,
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
-          "핵심 기사: [월가 콜] 투자의견·목표가 상향...ASML·로블록스·에드워즈라이프(12/7)",
-          "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
-        ],
-        "score": 81,
-        "news": [
+          },
           {
-            "src": "구글·미장",
-            "title": "[월가 콜] 투자의견·목표가 상향...ASML·로블록스·에드워즈라이프(12/7)",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00bUUzRXZCLUxQdmdmLXRaM2JFN2VwSWpvVXZKcldBdnFYZ2MwZjZCRlJLSC04NmIybk5BdDdWUjAydFBuLThhY2c0ajNpc3I4eHZfaXlhMV9ITnNi?oc=5",
+            "src": "WallSt·PT",
+            "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
             "date": "Mon, 07 Dec 2026"
           }
         ]
@@ -479,21 +366,21 @@
         ],
         "why": [
           "미국 실시간 기사 3건 포착: AI·수주·환원",
-          "핵심 기사: Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
+          "핵심 기사: Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
           "미국 지수 반영: S&P500 -1.02% · 나스닥 -1.49% · 필라반도체 -3.96%"
         ],
         "score": 79,
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
-            "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
+            "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+            "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-            "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+            "title": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft",
+            "url": "https://www.tikr.com/blog/openais-shot-clock-is-winding-down-as-its-annualized-revenue-stalls-at-50-billion-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261208-87322wgg&.tsrc=rss",
             "date": "Tue, 08 Dec 2026"
           },
           {
@@ -540,122 +427,122 @@
     "news": [
       {
         "src": "Yahoo·US",
-        "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-        "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html?.tsrc=rss",
+        "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
-        "url": "https://www.ibtimes.com/micron-shares-fall-bernstein-ai-memory-boom-3810612?.tsrc=rss",
+        "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
+        "url": "https://finance.yahoo.com/economy/policy/articles/20-global-corporations-extend-investment-120000161.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
+        "title": "Lilly's New Drug Beat Zepbound. Buy The Stock Now?",
+        "url": "https://www.trefis.com/stock/lly/articles/631973/lilly-s-new-drug-beat-zepbound-buy-the-stock-now/2026-12-08?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
-        "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
+        "title": "Stocks stage modest recovery amid AI angst",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Netflix CEO Has a Bullish Message for Stock Investors",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-ceo-bullish-message-stock-111615167.html?.tsrc=rss",
+        "title": "Micron Down 44%. Its Last Five Busts Went Deeper",
+        "url": "https://www.trefis.com/stock/mu/articles/632011/micron-down-44-its-last-five-busts-went-deeper/2026-12-08?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
-        "url": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss",
+        "title": "Who Gets Paid When You Buy An iPhone?",
+        "url": "https://www.trefis.com/stock/aapl/articles/631691/who-gets-paid-when-you-buy-an-iphone/2026-12-08?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "How Juniper Integration At HPE Has Changed Its Investment Story",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/juniper-integration-hpe-changed-investment-111227832.html?.tsrc=rss",
+        "title": "Nvidia Board Members Reportedly Consider Further Delay to Quarterly Filing as Internal Controls Review Continues",
+        "url": "https://investorshub.advfn.com/market-news/article/41397/nvidia-board-members-reportedly-consider-further-delay-to-quarterly-filing-as-internal-controls-review-continues?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+        "title": "Prediction: This Is How Micron Technology Stock Will Do in 2027",
+        "url": "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-micron-technology-stock-will-do-in-2027/?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-problem-delayed-filing-110604896.html?.tsrc=rss",
+        "title": "Amazon Expands Same-Day Fresh Grocery Delivery to More Than 3,000 US Cities and Towns",
+        "url": "https://investorshub.advfn.com/market-news/article/41393/amazon-expands-same-day-fresh-grocery-delivery-to-more-than-3000-us-cities-and-towns?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "New York City Tops Judicial Hellholes® List as Courts Target AI, Social Media and Groceries",
-        "url": "https://finance.yahoo.com/economy/policy/articles/york-city-tops-judicial-hellholes-110500098.html?.tsrc=rss",
+        "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "How Much Further Could Oracle Stock Fall?",
-        "url": "https://www.trefis.com/stock/orcl/articles/632047/how-much-further-could-oracle-stock-fall/2026-12-08?.tsrc=rss",
+        "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intensify, Financial Times Reports",
+        "url": "https://investorshub.advfn.com/market-news/article/41389/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Is AMD Stock's Slide A Bargain Or A Warning?",
-        "url": "https://www.trefis.com/stock/amd/articles/632050/is-amd-stocks-slide-a-bargain-or-a-warning/2026-12-08?.tsrc=rss",
+        "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+        "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Amazon Same-Day Fresh Grocery Delivery Now Reaches 3,000+ Cities and Towns, Adds New Shopping and Delivery Features",
-        "url": "https://finance.yahoo.com/media-advertising/articles/amazon-same-day-fresh-grocery-110000003.html?.tsrc=rss",
+        "title": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Base",
+        "url": "https://www.tikr.com/blog/starlink-offers-tesla-owners-a-99-mini-through-december-31-spacex-is-already-selling-to-teslas-base?ref=yahoofinance&tlnk=yf-261208-9f2hgh88&.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Epana Launches with $118 Million to Advance Precision Medicines for Autoimmune and Chronic Inflammatory Diseases",
-        "url": "https://finance.yahoo.com/healthcare/articles/epana-launches-118-million-advance-110000233.html?.tsrc=rss",
+        "title": "Where Does Your Claude Question Go?",
+        "url": "https://www.trefis.com/stock/d/articles/631685/where-does-your-claude-question-go/2026-12-08?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/market-chatter-trump-media-transfers-110803345.html?.tsrc=rss",
+        "title": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft",
+        "url": "https://www.tikr.com/blog/openais-shot-clock-is-winding-down-as-its-annualized-revenue-stalls-at-50-billion-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261208-87322wgg&.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Adobe Stock Is Headed for Its First 3-Year Losing Streak Since Its 1986 IPO. History Says What Followed Its 2-Year Slumps.",
-        "url": "https://www.fool.com/investing/2026/12/08/adobe-stock-is-headed-for-its-first-3-year-losing-streak-since-its-1986-ipo-history-says-what-followed-its-2-year-slumps/?.tsrc=rss",
+        "title": "Corilus puts dialog agents on the front line of primary care with PolyAI",
+        "url": "https://finance.yahoo.com/healthcare/articles/corilus-puts-dialog-agents-front-120400534.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Quantum computing defense may be kicking off a multi-year spending boom",
-        "url": "https://finance.yahoo.com/technology/article/quantum-computing-defense-may-be-kicking-off-a-multi-year-spending-boom-110000781.html?.tsrc=rss",
+        "title": "Is OpenAI cooked? Why ruling it out may look silly",
+        "url": "https://finance.yahoo.com/video/openai-cooked-why-ruling-may-120000014.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "NVDA: Nvidia Faces Claim of a Secret Deal With Beijing",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-nvidia-faces-claim-secret-111552677.html?.tsrc=rss",
+        "title": "Your Question Is AI's Product. Who Pays Nvidia's $334B?",
+        "url": "https://www.trefis.com/stock/googl/articles/631730/your-question-is-ai-s-product-who-pays-nvidia-s-334b/2026-12-08?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
-        "url": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?.tsrc=rss",
+        "title": "Latest News In Energy Transition",
+        "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-solar-113704266.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "General-Purpose AI Makes Gains in Skin Analysis, but Specialized AI Retains Its Lead, SkinBench Finds",
-        "url": "https://finance.yahoo.com/technology/ai/articles/general-purpose-ai-makes-gains-111000082.html?.tsrc=rss",
+        "title": "Fed, Tech Outlooks Undergird Wall Street Pre-Bell; Asia, Europe Up",
+        "url": "https://finance.yahoo.com/markets/articles/fed-tech-outlooks-undergird-wall-113302004.html?.tsrc=rss",
         "date": "Tue, 08 Dec 2026"
       },
       {
@@ -666,8 +553,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Utilities Companies: Constellation Energy Corporation (CEG) and Vistra Corp (VST)",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNUNJUDRHMTE3UG05ZENEZlV6VTMyUmg4T0s1NkVYRDlfZWVhVXNkUjg2anBtVFBqMks3d3ZLRnVuOVFqcDNsaW83NnBKTUlva0VzdS12OURrdE42VzRjVjFfcXVIRTdVbzVEV3Q4allrdTFDeVkwd3RsMnYzUVptM3JMbG5fUDd4MS12QmQ3VVg0NWNRQmJqMXczWXJmaDJwTFlvckxsVVFmeF9SLWxpTVphWmJpcVZ1ZGlGT1poSkQ2S2NVdDBLaWZoRUpXbl85TjZWYnVkRDVOb3A0Z3dYVE1iQnZUZ0tueGZDSGxSVTBsQU9Gb3BKMDRPVVhYNWprSWpLSDlPQ3pZR2xXOE41WVl1U09aQQ?oc=5",
+        "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
@@ -690,26 +577,32 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Analysts Offer Insights on Utilities Companies: Constellation Energy Corporation (CEG) and Vistra Corp (VST)",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNUNJUDRHMTE3UG05ZENEZlV6VTMyUmg4T0s1NkVYRDlfZWVhVXNkUjg2anBtVFBqMks3d3ZLRnVuOVFqcDNsaW83NnBKTUlva0VzdS12OURrdE42VzRjVjFfcXVIRTdVbzVEV3Q4allrdTFDeVkwd3RsMnYzUVptM3JMbG5fUDd4MS12QmQ3VVg0NWNRQmJqMXczWXJmaDJwTFlvckxsVVFmeF9SLWxpTVphWmJpcVZ1ZGlGT1poSkQ2S2NVdDBLaWZoRUpXbl85TjZWYnVkRDVOb3A0Z3dYVE1iQnZUZ0tueGZDSGxSVTBsQU9Gb3BKMDRPVVhYNWprSWpLSDlPQ3pZR2xXOE41WVl1U09aQQ?oc=5",
+        "date": "Tue, 08 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Portillo's Inc. Stock 12‑Month Price Target Raised to $7.33, Implies 27% Upside",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdTVpZWxZNUVlZGU4Wnczc2V6X2FBOEEtd1U4Mk9ZV0t4eVFBelVPUXpaNmRqZ21tLWRpS1VBbkVSejBONmJlazlvNG5GRG5rdDM5bWFYN1pZT1p6UE5FU2pITFQxUjVJX3Z6WWtqU3lycTdZN3JOOWJUQWluaHZPcndrTklvRjEwZUlJSkNibnYwbHpOSVFiUEl4N1A5ZlVGM3BFUFNLdEs1UG5VQ0VYQVJkWDNxRFZEaFRqeUNGV1dVd3dZeFVVNU1KZHZmYjZRSFNv?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Rambus To Rally Around 74%? Here Are 10 Top Analyst Forecasts For Monday",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlIzZ2laZC1vYkhQTXppa19rYUdQUFpKQUFJVDBvT1ZPdkdJaEdNOU52blZFcWpjaFE0OERJbW1UUFBBOWExRzU5enoxSDk5SFkxUGN5S285WG8zT1NNSWFtQld2dlByU1ZPWGt2TWNnVVoyc0tqX3VOTXc1SmVFRmxYN0RXQWowN3gxTDhvWGVGdGU5aUlmajllUnh5LXM0SkJyNHVNdWJiNU9vV3NNdXlPZDYwcV9GZ2lmRmZyQVJlc0hKaURSS3NNeVlJY2tENm1scHlHQ25VUk03TlE?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Technology Companies: SailPoint, Inc. (SAIL) and Salesforce (CRM)",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVDdJMEVvSnFJTjVIWmFwRjBTaVBUbWZTcEVvUzVrdEk2Z0JlUmpLSzFJR0FVUlUzcVRzRWpuSU5jb2c4RmNiMmtyQ2syQS10QVNLek1heHVsQWEyRXRmUjBkRU5NVDBKNWZBRlZZOHdUSHg2ZEh3ODk2UW1tNGRXZl94RGZBWGN2blQ1Wjk1SVZpSWVaYUUxUXRPMmRMbnhGaEJ6WUpYNnJ4eENrYmgycEdzVXZkcXR6VUVYaFNja3hZYXpiQ1FYbk9RX2N5VGYweU56MUw0eEFJQmpNRHZHbzZGUGp1Y3FuSTVHa2JMNEZZQ1drOUNJVExGeTdWdw?oc=5",
+        "title": "Analysts Are Bullish on These Technology Stocks: International Business Machines (IBM), Marvell (MRVL)",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOXJlU0R4dWpmbEpobjJtRHFEY3Z2bGs1OTJsV0FJZ09xaVVJeEdlZlNORTBYa3pLTkx3NVFMeGh5NE43TVZNZk5SZkl6SjNmLUdNOEVvaUlNZHdsYV8zMlVQR29RQllqbUN2YUxtZGNONVpBVjYwUjJzVVpzVldaaktzT0tCUTRFYXdmd2tXcVFWQTlyX3QzdGZfQ2Z1V1VSS0VKbDlCNFNKZGN3ZXNISmVSQ3BNa2hyUGtOSTNBZ3BReWdzajZHYWJtLThlU2k5YUxrU3U5RlhWVHRfa1p1T3F4aDZvU2tRR0hxc1B6SnQ5OW4yeFJzTm1sZno0Yk5Ea0xFcXBEWW9Bd0tkelVF?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 on a Post-Quantum Encryption Push. Can the Stock Get There by 2027?",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVjR0Tll2bE5ETUtUUUpBQml2NTVNVmxERnJtQUV5VTFUcDNGd3VxOFBqc3YtVW9XQmxXTF9yNTk5S0xjQjgzQUh3d2ZxV3phVmRPNzlXOTh1Y2xHWHp5dERnN2FTeUVUOFdiSEtTai1qelNoRjI1QlRROEpWSzIxRHc5cXRxdkJwbWtoYVlBMGRHWW4xUWlaVFo1UmR2VHdiZnRoWU9xcHRFMVRNZ2xub0o3enpwSU5hSTlFWTVwVE9YUzdMTFFtdVoySmxkYmhFSkVxM3RyRUdCYUFXX2N2RVNaUkFTWm1PRjZpcEo4c2VKVkZSUjRqaWlpbmNvZ2I3QlIyekRQM2VLcnNmbS00NURVWGtIbEl4N1E?oc=5",
+        "title": "Edwards Lifesciences stock price target raised to $126 by Truist on growth outlook",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmhnclpETWI3b0tjMk9lSTBXTnhsVXBTV2swRFhseXYwa3ZiWGdwcTNNY3VETlRiN0NmLUQyaEdqRFRNNzlwdmhCN2Qwc2sxcVFLVWZEYl9JdnJRQmF3RklyZEtrV1VqdnV6clVGb3NxYzd4VUpPSnRHLW1VdWZKWF9sanVvTDVSdjhHcUNIRUNhcG9Ec3daZS1qakxsWmhTQlVhdFltRW5IWWd6dUI3bnNSdnYyVnRoeWc1cjQyNUtlamQtd1BaYzZXM2dOcU1UdldaZmtMYk4?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Broadridge Financial Solutions, Inc. Stock 12‑Month Price Target Raised to $213.33, Implies 18% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamduQ1dGUmJYbHB0clFFQjlVc2RKN1UyUjVyRnNxRlRFVWlxT2F0cHFNMVBfb2k1UVNGWW9jaGtjd3JON0o3RTBWS1Z2SVcwREtGQ3NTMWZsVjU1WGZlYUFzbWlFQXM2dUdYbjFvNGZfazdYVWo0Vy14Nkl3MVFiY19rU1NVX0JnOUZDREdOcHE3NFBqVlRFTVdPai1oeEpFdm9feU8za1VycmFtUWhCOHdSVEJIRV9YRm9FY2hfakoxS0lqcWtZVGZaVE4xTVY1NEVJMXM0dG9tVWZKZkxWYko5V2E2VzlIYmxrMkpCcGs?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
@@ -720,26 +613,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Energy Companies: Alliance Resource (ARLP), Cenovus Energy (CVE) and Halliburton (HAL)",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcmtwYTNjMG1tNGlObE5Kb08weEVfXzBDbDRLT2ZfQlVEMmhLMm5ScUFlMnZlMTdKS0UxWXNpTS1CSzU3MmdIUEJ0aERXd2pFMzhuUDRCRUczckRkdGk3UGlBUEFzeEtKU3ZLMUNUNURtaExmdHptYTZ1bkFieUdZWV9TZ1BkS2FyckxPRTRFbGlFLWdzVWZQR0lnOTNvTGJXYlludFRNQ3o4azBzdjg0SVU3SE1HY3RRUGdYN0lrZjRlR0EtQ253SnNvVkFiUVB0ZHNyTHBoNkFUYk9Fc0dGVW9yZmZQa0NNTERhRnlTcU12OTdZamNaeXhkRmN3TjdHenVheXgwNVhPcV9wMmFDNS01bG1MaURY?oc=5",
-        "date": "Tue, 08 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Broadridge Financial Solutions, Inc. Stock 12‑Month Price Target Raised to $213.33, Implies 18% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamduQ1dGUmJYbHB0clFFQjlVc2RKN1UyUjVyRnNxRlRFVWlxT2F0cHFNMVBfb2k1UVNGWW9jaGtjd3JON0o3RTBWS1Z2SVcwREtGQ3NTMWZsVjU1WGZlYUFzbWlFQXM2dUdYbjFvNGZfazdYVWo0Vy14Nkl3MVFiY19rU1NVX0JnOUZDREdOcHE3NFBqVlRFTVdPai1oeEpFdm9feU8za1VycmFtUWhCOHdSVEJIRV9YRm9FY2hfakoxS0lqcWtZVGZaVE4xTVY1NEVJMXM0dG9tVWZKZkxWYko5V2E2VzlIYmxrMkpCcGs?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVW1BRnpBbDR6dXVjR0ZTdkVQMHY2dHlpRURVVlVPelFUb3k2UlF0a0tITndncEhZSDdBNTRkakJPYlk2TEpWU0ExenhSenFZY25ENXdmeUk4U3RwMF9oTUJFaTJDMXhocEZZUGo3R2lqd3R5bkh5OE1CVXNwTFc0dUFGMWxyeXowNklldlJJLXhwbVV0VGFyaS1xZUlsd000STBCZkt3b1NnWU5La2puSk9LY1JNUzJ3dGhkZGtzY0I5THNMOWJZWUxraUs2Yk9rUFRURDN3NUY2b3pLdFBEdzJQYzk?oc=5",
+        "title": "Analysts Offer Insights on Technology Companies: SailPoint, Inc. (SAIL) and Salesforce (CRM)",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVDdJMEVvSnFJTjVIWmFwRjBTaVBUbWZTcEVvUzVrdEk2Z0JlUmpLSzFJR0FVUlUzcVRzRWpuSU5jb2c4RmNiMmtyQ2syQS10QVNLek1heHVsQWEyRXRmUjBkRU5NVDBKNWZBRlZZOHdUSHg2ZEh3ODk2UW1tNGRXZl94RGZBWGN2blQ1Wjk1SVZpSWVaYUUxUXRPMmRMbnhGaEJ6WUpYNnJ4eENrYmgycEdzVXZkcXR6VUVYaFNja3hZYXpiQ1FYbk9RX2N5VGYweU56MUw0eEFJQmpNRHZHbzZGUGp1Y3FuSTVHa2JMNEZZQ1drOUNJVExGeTdWdw?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
@@ -750,15 +625,27 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Edwards Lifesciences stock price target raised to $135 by TD Cowen on 2027 outlook",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWxGSlZvN0tHNHk2OU81Ums2dFg2WHZhR2RrM0tvR1BzV244X1FoM1dHYUJPeUVLMG1CRjhjTDVTTWdaZl95TnpCSklZcGZJdGxsSkdJNzI4NndqSU8xc0JoY3B1Q2MtWExlLV9HUFdrTzdKandzbFRHUWd6N05hMWYzdDBCRDF0OXhUNWd2ZWNvemh4Y294NE40ZEZSQTZrc3Ntdi1BUEg1dEU5Q19PZ25zUVpkS0pzZVkyeXJDTUh5b2VuNHJRVVJ1OFpvLXNjMTZDQm0zREw?oc=5",
-        "date": "Mon, 07 Dec 2026"
+        "title": "Analysts Offer Insights on Energy Companies: Alliance Resource (ARLP), Cenovus Energy (CVE) and Halliburton (HAL)",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcmtwYTNjMG1tNGlObE5Kb08weEVfXzBDbDRLT2ZfQlVEMmhLMm5ScUFlMnZlMTdKS0UxWXNpTS1CSzU3MmdIUEJ0aERXd2pFMzhuUDRCRUczckRkdGk3UGlBUEFzeEtKU3ZLMUNUNURtaExmdHptYTZ1bkFieUdZWV9TZ1BkS2FyckxPRTRFbGlFLWdzVWZQR0lnOTNvTGJXYlludFRNQ3o4azBzdjg0SVU3SE1HY3RRUGdYN0lrZjRlR0EtQ253SnNvVkFiUVB0ZHNyTHBoNkFUYk9Fc0dGVW9yZmZQa0NNTERhRnlTcU12OTdZamNaeXhkRmN3TjdHenVheXgwNVhPcV9wMmFDNS01bG1MaURY?oc=5",
+        "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
         "title": "Roblox Corporation Stock 12‑Month Price Target Raised to $53.16, Implies 11% Downside",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdHB2N0ZNbnhzTlVwYkZrRlBZVUpHb09Ha05tb21lSks1a1Q2Q0FTMWRyd1NJSW51T0k5SDJTNmpfQ1ZrcTBFRnRBRUpXU0RWS2RGc0UwRnYtTDN0OFROLXYxaXNtdmwtcGgyQVVfeUxCekdYUGxlLXhlUnFFNUNqYVlDWnUwVGJsSmZvVXlmTkZrbEJ6X3hNQ19xQTEwcVNSejFkTTBfa1VBTGkxbjV2Z3VzbFd1Y3FiSmE0cTVIOUV1azlkZXdxMkU4QWZRd0F0ejJ2SnRncVR0STN3?oc=5",
         "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Analysts Offer Insights on Consumer Goods Companies: The Hershey Company (HSY), Bj’s Wholesale Club Holdings (BJ) and Procter & Gamble (PG)",
+        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVzVGVDZTRWFHVmhzVHhQcmFfMkFXaFc2RkVoTXk1VHV3d0tRVDhwd2poZGM3NEZaMktGUGJxRjdLOWlLVHJ0eWNlLU56TVRhaFR1bUJnS29hdVR5Z3NtUl9mdHh5VmtDSFJqbkhHQ0tzMUhzcFpkNHRsZk9KbnJpeG9FWk9hXy1xVGZUakVDUjdQaUcwNmhQQTZGeXFkd096eVhlcEpTbVd4THE1bTFhbFdvX2RVN1lwZDFxSFhSTVc0cHNCMEZrTnhXV2pZZFJxcTM0S2JzRmxadXBYRFk5VmM3aEV4VTQyQ0FZWVlhUkM5aFczSGlYMzg1SWVBbzFiRHEzY0FkTXd6aF9yUzMzZHlpbUZ3TFdFWWxCMlM0OUE2VzdkazVZMEN0dXRGOU5uX0VlYlU0ano?oc=5",
+        "date": "Tue, 08 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Analysts’ Top Financial Picks: Mastercard (MA), Main Street Capital (MAIN)",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVW1BRnpBbDR6dXVjR0ZTdkVQMHY2dHlpRURVVlVPelFUb3k2UlF0a0tITndncEhZSDdBNTRkakJPYlk2TEpWU0ExenhSenFZY25ENXdmeUk4U3RwMF9oTUJFaTJDMXhocEZZUGo3R2lqd3R5bkh5OE1CVXNwTFc0dUFGMWxyeXowNklldlJJLXhwbVV0VGFyaS1xZUlsd000STBCZkt3b1NnWU5La2puSk9LY1JNUzJ3dGhkZGtzY0I5THNMOWJZWUxraUs2Yk9rUFRURDN3NUY2b3pLdFBEdzJQYzk?oc=5",
+        "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -774,6 +661,12 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Rambus To Rally Around 74%? Here Are 10 Top Analyst Forecasts For Monday",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlIzZ2laZC1vYkhQTXppa19rYUdQUFpKQUFJVDBvT1ZPdkdJaEdNOU52blZFcWpjaFE0OERJbW1UUFBBOWExRzU5enoxSDk5SFkxUGN5S285WG8zT1NNSWFtQld2dlByU1ZPWGt2TWNnVVoyc0tqX3VOTXc1SmVFRmxYN0RXQWowN3gxTDhvWGVGdGU5aUlmajllUnh5LXM0SkJyNHVNdWJiNU9vV3NNdXlPZDYwcV9GZ2lmRmZyQVJlc0hKaURSS3NNeVlJY2tENm1scHlHQ25VUk03TlE?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "American Healthcare REIT, Inc. Stock 12‑Month Price Target Raised to $68.25, Implies 10% Upside",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNjlHZVRIcFBGWGNiV3Q1WTRkSXB6enM3U3FWMS1tOGNUUlZsZnJkd2pKa3h6dUc5d0RfZG5BQW1xc3Q2bjhPeUZjcmtnQXFnbnNMMkRQUVQwTlRHN1VsTWtiejlCVFRILW5YQmpNWXY3ekFVMm5pa1BpX29qR2wzb21BMUkzZjdyNnN2eUpXMW1pX3UzcUlLenJtcHJsMnFGbmNXOGc2QjFvcjBtemh2bnBSVFYyMXpxVUdZdTM4ZjhSN0FJR19mNU9KNmx2bWE2czYxNDRvS194d0xER1pQUzE3Z094bkU?oc=5",
         "date": "Mon, 07 Dec 2026"
@@ -786,20 +679,26 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Mastercard stock price target raised to $781 by TD Cowen on 2027 growth outlook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHUxWTFSRjhtcmpQdjRJOXhlZnhnamlxZmdyQVZDWWo1azR1bFptWkhYSlhzR2FGYkhDTVBmZzVzRXBSR3lWVDg0LW12eTFXOWxsdURZUTlJbkZJMjI2YXdFQU1aUE1mQnFBNl9OUGppSk14LVdnOE85NGZscUxuOXhDSWxUd1VqNi1lb1NGeUtPb3VISEhlbjYwdXo1cC0ycTJVcHF6Y0phRUpKNG5RZ1VCZXVUM3RxSG9MZFA0R2o1OUFSdmp6cWFITDZWdU83VmI4bw?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 on a Post-Quantum Encryption Push. Can the Stock Get There by 2027?",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVjR0Tll2bE5ETUtUUUpBQml2NTVNVmxERnJtQUV5VTFUcDNGd3VxOFBqc3YtVW9XQmxXTF9yNTk5S0xjQjgzQUh3d2ZxV3phVmRPNzlXOTh1Y2xHWHp5dERnN2FTeUVUOFdiSEtTai1qelNoRjI1QlRROEpWSzIxRHc5cXRxdkJwbWtoYVlBMGRHWW4xUWlaVFo1UmR2VHdiZnRoWU9xcHRFMVRNZ2xub0o3enpwSU5hSTlFWTVwVE9YUzdMTFFtdVoySmxkYmhFSkVxM3RyRUdCYUFXX2N2RVNaUkFTWm1PRjZpcEo4c2VKVkZSUjRqaWlpbmNvZ2I3QlIyekRQM2VLcnNmbS00NURVWGtIbEl4N1E?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Janus Living, Inc. Stock 12‑Month Price Target Raised to $36.12, Implies 3% Upside",
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMGhUdEtSY1h2VV92cGsybUtVbEI3SllzbjBrVkFpLXV2cExNWldpV0VCcUc0UjBxdzhLS1ZPQk9TVGtkNXFXM3hWN0dZZWt6NXVnb2dLZ3liMW01YUNuUFE2bVd1NWlDOXdndWY2aGVyR0EtM1BMWTdQdFpWM3RyOFJ0OXkyY3NHWHRQQUNGaUx6X2lHZ1I3TGxhR2R0UTNjS3A5V3RydlVFendiNmVtcG02NmRuSFZyVUJzOFVfaEI0OVpXLVZHbVZuY2tFUk8yeGJQOVFudGk4WUtJejJ0QVgtQU9IQVk5eFhkbjVVUQ?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTlVMlczZGRnSHp3ajdpY2tzWDVwMEEzd29fVFBGb3liS21LWDJWUmJLV0daX1BVQkg0QVRBb3pxQ0lQRmZ4YjlWOW1vY2NhbUZGNHE0VTdiY1JWN1A4T3hqOEN4bFJGSmVqQzR5aWRaLXIzM3RXczZlanNDaVVidXJ2MkZCSjktOFY2Rm9CVjRYeGZkU3A0NnA2RTVfQWV1YzRjNWJVTG04cV9sTXlBQjJCNEhKRGVHMExHczFvZnBkTmNyOFJ1UkhKSmNrdnpVdGRLc3d1ZFZzN19WdlVLTG5tc3NtUQ?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Bank of America Securities Reaffirms Their Buy Rating on Royal Bank Of Canada (RY)",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGpyaEw5VEdrWmZPOFpQT0VYc1lncEYxVm1aSFNLUkZ2VWRkcllqUHk0TDktOUljRVBoTmpvMGxrZjdYYU9OT0wwZXVzTk9TeHMzaFB6ZHlLb0hfNDhVWGMwcW9BN2NOQWYydTJ2aGVzLUVZeWptcExaaFVPWUEyRkR1eFV6NVFCcmJERlpFODIyMXhKZEJuTzFHbWktbFA0YVRKS3ZHTEhaMmRNM3QzQ2JXZ3pOb0I3aFh2WTFiS2xGZEVXUk5OUGp1OUdRN0J3NEhUS2RuUjM0UlpvWWRkREFRNzhGVjdJdklIYU9KSGZlRTNEMjlLQw?oc=5",
+        "title": "Edwards Lifesciences stock price target raised to $135 by TD Cowen on 2027 outlook",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWxGSlZvN0tHNHk2OU81Ums2dFg2WHZhR2RrM0tvR1BzV244X1FoM1dHYUJPeUVLMG1CRjhjTDVTTWdaZl95TnpCSklZcGZJdGxsSkdJNzI4NndqSU8xc0JoY3B1Q2MtWExlLV9HUFdrTzdKandzbFRHUWd6N05hMWYzdDBCRDF0OXhUNWd2ZWNvemh4Y294NE40ZEZSQTZrc3Ntdi1BUEg1dEU5Q19PZ25zUVpkS0pzZVkyeXJDTUh5b2VuNHJRVVJ1OFpvLXNjMTZDQm0zREw?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
@@ -810,26 +709,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "BofA Doubles Down on Roblox With Buy Rating, $80 Target and a 67% Hike",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hREtuLUhQWHgxQjREQUQ0LTl1aXBheVlkeXB2YU5fME1QeE5HUjFfdFZHZXVrRnF0aFJ4NUZsejNVSlpXdEc3VTVfR0RSNzgwX3pHOHZZUzA3OWFod2lYMXI2RDVpRmdrNU84MDRXRVVUMkJseFE?oc=5",
+        "title": "Bank of America Securities Reaffirms Their Buy Rating on Royal Bank Of Canada (RY)",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGpyaEw5VEdrWmZPOFpQT0VYc1lncEYxVm1aSFNLUkZ2VWRkcllqUHk0TDktOUljRVBoTmpvMGxrZjdYYU9OT0wwZXVzTk9TeHMzaFB6ZHlLb0hfNDhVWGMwcW9BN2NOQWYydTJ2aGVzLUVZeWptcExaaFVPWUEyRkR1eFV6NVFCcmJERlpFODIyMXhKZEJuTzFHbWktbFA0YVRKS3ZHTEhaMmRNM3QzQ2JXZ3pOb0I3aFh2WTFiS2xGZEVXUk5OUGp1OUdRN0J3NEhUS2RuUjM0UlpvWWRkREFRNzhGVjdJdklIYU9KSGZlRTNEMjlLQw?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Caci International (CACI) Receives a Buy from Wells Fargo",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORHF0U1pZNll1VzdpMm16aURYZmg0VWctQ2YyeHI0OHI4VlFYbG1oQlVmNG42UHJVdVllU2VuY29xZzVGeXZzVzVRbTBodlctM0w2ZFhYSFNiWlducFVoV1ZIemMwSEZjOUxVNDdNQlFfU2ZMRThPZ2J6N1dZRUxJczNKd1ViUGxJcmMtaVVHUVJBbXJvR3NpdUFYMExHUVBXcHRGVVg2Z29qdnlDQkJad3NlTXNUZlBILTd6UEwyNDN3aEVoYnZoWTN5bE1jU3ZFYkE?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Roblox Stock (RBLX) Surges On BofA Upgrade & $80 Target",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13bVJFTGczNERRWFM5Rko1d2xzTlFtRVlzZ3NhN21KclVXWFdWSTZ2N2VacVd5MWJ4aXB3bEE1TmV1bGU1Z0xpMVdqb19nLXRTanp2a2xFZHRUSjd6eUZMVjNhNjRXcVBGREpLal9FU2ZJUHFTLWtiU3czNA?oc=5",
-        "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Lam Research upgraded by New Street with a new price target",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtRdnlQa2RYSHlfTnBQWGdRdWMtN1ZMVXRIYm1TZUdZX3FYS1ctT0JpNEtiTmtuVkRkc2VQc0x2a0hIZl9qSGlnMGxpWVFZSkhMT1JWQ1E4RERuRHVSMm5KaEM2bmlwTEhYellLczh0R0N5TXZJdDZzT1k4VG9pU1YybUYwMTRvalpKUW9WbVRBcmhnQlJwMVZvMA?oc=5",
+        "title": "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTlVMlczZGRnSHp3ajdpY2tzWDVwMEEzd29fVFBGb3liS21LWDJWUmJLV0daX1BVQkg0QVRBb3pxQ0lQRmZ4YjlWOW1vY2NhbUZGNHE0VTdiY1JWN1A4T3hqOEN4bFJGSmVqQzR5aWRaLXIzM3RXczZlanNDaVVidXJ2MkZCSjktOFY2Rm9CVjRYeGZkU3A0NnA2RTVfQWV1YzRjNWJVTG04cV9sTXlBQjJCNEhKRGVHMExHczFvZnBkTmNyOFJ1UkhKSmNrdnpVdGRLc3d1ZFZzN19WdlVLTG5tc3NtUQ?oc=5",
         "date": "Mon, 07 Dec 2026"
       },
       {
@@ -888,14 +775,14 @@
       },
       {
         "src": "US·Movers",
-        "title": "Rimini Street surges 63% after InvestingPro Fair Value signal By Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmNkaXl4VUpLSS03QW14eEMySUp5Y3dCSHFKMjVnV054aEc4UFVlR2xwQ0VUaTVvTVBXVml5ZktRd2hRd1R5dTNnWDA0TkhPY3BUMk9XRkZrbkVpZ1lXaGtFOXFJR3FuUmh1aVdTQzEyTElOUUpYbVlnYmJZZUpTUnY5UWxNYU5lS0dkOFdIRDh1dmhLVUNzTG50UzZ0V2gtWTRmUnVaYzkwbWJyekExd2tFWkdzTFJrTzlaWTd3?oc=5",
-        "date": "Sun, 06 Dec 2026"
+        "title": "Akamai Technologies (NASDAQ:AKAM) Rallies as Security Software Bucks the Chip Stock Slide",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjJLLVdqWUR2SHhKVjYxR1VSRkNaNDNzTGdkTDFHNUpxQ0pSMXZkazVNNFVYNEgteEM1cURjaUFGQXdKRGF6eTlYV20wVEF6bWdlbHdxM2ZfcEhhdGJfME8yZktWVnFvakJ5OHBTdGVpdk44UG1zcUlMeG9nOTgtRU1YQkZTUGdWV2lRMnY0MUdUY052aUo4bER5RnlOUjhvUUtLUmo2RDhEUEhpam9zZWFUTURCOFVwaWxwbmVEdw?oc=5",
+        "date": "Mon, 07 Dec 2026"
       },
       {
         "src": "US·Movers",
-        "title": "Akamai Technologies (NASDAQ:AKAM) Rallies as Security Software Bucks the Chip Stock Slide",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjJLLVdqWUR2SHhKVjYxR1VSRkNaNDNzTGdkTDFHNUpxQ0pSMXZkazVNNFVYNEgteEM1cURjaUFGQXdKRGF6eTlYV20wVEF6bWdlbHdxM2ZfcEhhdGJfME8yZktWVnFvakJ5OHBTdGVpdk44UG1zcUlMeG9nOTgtRU1YQkZTUGdWV2lRMnY0MUdUY052aUo4bER5RnlOUjhvUUtLUmo2RDhEUEhpam9zZWFUTURCOFVwaWxwbmVEdw?oc=5",
+        "title": "Wells Fargo downgrades Capri and Carter's; names Victoria's Secret as a top pick for 2027 (CPRI:NYSE)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa19mU0pMXzNBeVdEM1JjcnFPTTh5bHZsNzlOLXpXeG1tb1lPSnhxemRDNHNXcDhmNnpJRjhsTVh3NzM0aDZ6Z29fekxWUElWUzhYcm4tcU8yWF82STVoR3RKLTZiV0RPODFfTElRLVZFcnNjN1hLX0NCQk1WYmFYMHFCZ0lEYjRhcHdWQ2M5WTZJMU9nXzlmVjVfRnZIeUFYYWJOem9qRTRmWEFfQlhKOExZV3pKbzdFaEU3VUJGX0U4dw?oc=5",
         "date": "Mon, 07 Dec 2026"
       }
     ]
@@ -908,7 +795,7 @@
       "top3Avg": 13.79,
       "totalTv": 3979,
       "upRatio": "12/12",
-      "newsCount": 8,
+      "newsCount": 12,
       "leader": {
         "code": "304100",
         "name": "솔트룩스",
@@ -969,11 +856,11 @@
     },
     {
       "sector": "2차전지·ESS",
-      "heatScore": 96.1,
+      "heatScore": 101.1,
       "top3Avg": 10.07,
       "totalTv": 8358,
       "upRatio": "14/14",
-      "newsCount": 1,
+      "newsCount": 3,
       "leader": {
         "code": "247540",
         "name": "에코프로비엠",
@@ -1005,81 +892,28 @@
           "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
           "url": "https://www.mk.co.kr/news/stock/12228957",
           "date": "Tue, 08 Dec 2026"
-        }
-      ]
-    },
-    {
-      "sector": "바이오·제약·비만치료",
-      "heatScore": 87.7,
-      "top3Avg": 8.73,
-      "totalTv": 6912,
-      "upRatio": "15/20",
-      "newsCount": 1,
-      "leader": {
-        "code": "310210",
-        "name": "보로노이",
-        "market": "코스닥",
-        "px": 176400.0,
-        "dayChg": 12.07,
-        "tv": 332,
-        "wickPct": 0.4,
-        "flowLabel": "기관 순매수",
-        "holdingHigh": true
-      },
-      "followers": [
-        {
-          "code": "347850",
-          "name": "디앤디파마텍",
-          "market": "코스닥",
-          "px": 39400.0,
-          "dayChg": 2.47,
-          "tv": 400,
-          "wickPct": 1.99,
-          "flowLabel": "외국인 순매수",
-          "slPx": 38218,
-          "tpPx": 42158
         },
         {
-          "code": "207940",
-          "name": "삼성바이오로직스",
-          "market": "코스피",
-          "px": 1357000.0,
-          "dayChg": 1.42,
-          "tv": 841,
-          "wickPct": 0.7,
-          "flowLabel": "외인·기관 쌍끌이",
-          "slPx": 1316290,
-          "tpPx": 1451990
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"한중엔시에스, ESS 넘어 UPS 사업 확대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01a3pNdjJIaksyS1JQblh1dmVQVVYzN1VaQmEzV09qaG16OGVDd21LU2hjcEpscnlDSjFON0V5bjg0eC1WMHMtU3oxOXpWRHlYNW5RZ1YtRkhYX1lQ?oc=5",
+          "date": "Mon, 07 Dec 2026"
         },
         {
-          "code": "196170",
-          "name": "알테오젠",
-          "market": "코스닥",
-          "px": 182700.0,
-          "dayChg": 1.16,
-          "tv": 640,
-          "wickPct": 0.44,
-          "flowLabel": "외인·기관 쌍끌이",
-          "slPx": 177219,
-          "tpPx": 195489
-        }
-      ],
-      "news": [
-        {
-          "src": "매일경제",
-          "title": "티슈진 임상 또 실패 … 사모펀드도 울었다",
-          "url": "https://www.mk.co.kr/news/stock/12229123",
-          "date": "Tue, 08 Dec 2026"
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"LG에너지솔루션, 가동 중단 최악에도 4분기 영업익 3206억원 흑자\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6QmJqaGNBRFk3MG81ZGxvRlRMTGRTYk84ZzAxRUM5TkVzV2FWMjJoMjlMeUlRY243VVR0ZmJlcTU5UHBXOXlQc3R3YlVMY2VRMkpBeDIyTUo5MUlJ?oc=5",
+          "date": "Mon, 07 Dec 2026"
         }
       ]
     },
     {
       "sector": "반도체·HBM·소부장",
-      "heatScore": 85.7,
+      "heatScore": 90.7,
       "top3Avg": 6.05,
       "totalTv": 78860,
       "upRatio": "26/27",
-      "newsCount": 4,
+      "newsCount": 6,
       "leader": {
         "code": "030530",
         "name": "원익홀딩스",
@@ -1147,6 +981,77 @@
           "title": "엔비디아 반토막날 동안 44% 올랐다…‘AI찐수혜주’라는 초통령게임",
           "url": "https://www.mk.co.kr/news/it/12228656",
           "date": "Tue, 08 Dec 2026"
+        }
+      ]
+    },
+    {
+      "sector": "바이오·제약·비만치료",
+      "heatScore": 90.2,
+      "top3Avg": 8.73,
+      "totalTv": 6912,
+      "upRatio": "15/20",
+      "newsCount": 2,
+      "leader": {
+        "code": "310210",
+        "name": "보로노이",
+        "market": "코스닥",
+        "px": 176400.0,
+        "dayChg": 12.07,
+        "tv": 332,
+        "wickPct": 0.4,
+        "flowLabel": "기관 순매수",
+        "holdingHigh": true
+      },
+      "followers": [
+        {
+          "code": "347850",
+          "name": "디앤디파마텍",
+          "market": "코스닥",
+          "px": 39400.0,
+          "dayChg": 2.47,
+          "tv": 400,
+          "wickPct": 1.99,
+          "flowLabel": "외국인 순매수",
+          "slPx": 38218,
+          "tpPx": 42158
+        },
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "market": "코스피",
+          "px": 1357000.0,
+          "dayChg": 1.42,
+          "tv": 841,
+          "wickPct": 0.7,
+          "flowLabel": "외인·기관 쌍끌이",
+          "slPx": 1316290,
+          "tpPx": 1451990
+        },
+        {
+          "code": "196170",
+          "name": "알테오젠",
+          "market": "코스닥",
+          "px": 182700.0,
+          "dayChg": 1.16,
+          "tv": 640,
+          "wickPct": 0.44,
+          "flowLabel": "외인·기관 쌍끌이",
+          "slPx": 177219,
+          "tpPx": 195489
+        }
+      ],
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "티슈진 임상 또 실패 … 사모펀드도 울었다",
+          "url": "https://www.mk.co.kr/news/stock/12229123",
+          "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"파마리서치, 의료기기 신제품이 실적 성장 촉매…목표가 45만원\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQXdjdVJrNFZBdFVfRWZJNG1yNEhuT1F2TTNoTEhBS3lzWFBzRUhJMzJ2Znp3YUtoRmQ1MGdhbmZ1QWN4VXk0ajg4WFh0T3hDckFpbEpSSXQ2eHE5?oc=5",
+          "date": "Sun, 06 Dec 2026"
         }
       ]
     }
@@ -4994,9 +4899,9 @@
     }
   },
   "scannedTotal": 640,
-  "analyzedDetail": 35,
+  "analyzedDetail": 61,
   "regime": {
-    "score": 51,
+    "score": 52,
     "type": "neutral",
     "badge": "🟡 선물·뉴스 혼조 (네 마녀의 날 D-2 (12/10))",
     "title": "목표가 상향·수주 확실 종목만 50% 비중",
@@ -5023,11 +4928,11 @@
       "pct": 1.87
     },
     "futNasdaq": {
-      "px": 26639.25,
-      "pct": 0.56
+      "px": 26655.25,
+      "pct": 0.62
     },
     "fxKrw": {
-      "px": 1320.23,
+      "px": 1320.18,
       "pct": 0.59
     }
   },
@@ -5041,19 +4946,20 @@
       "dayChg": 2.75,
       "slPx": 568100,
       "tpPx": 657800,
-      "ev": 3.5,
-      "winRate": 85,
+      "ev": 4.2,
+      "winRate": 92,
       "rs60": 2.8,
       "tradingVal": 1733,
       "posTags": [
+        "증권사 매수",
         "수주·계약"
       ],
       "why": [
-        "당일 누적 호재 2건(43/50점): 수주·계약",
+        "당일 누적 호재 3건(50/50점): 증권사 매수, 수주·계약",
         "실수급 반영(42/50점): 거래대금 1,733억 · 기관 순매수 · 고점대비 -2.0%",
         "핵심 근거: [인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션"
       ],
-      "score": 85,
+      "score": 92,
       "flowLabel": "기관 순매수",
       "chase": {
         "level": "ok",
@@ -5067,6 +4973,145 @@
           "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
           "url": "https://www.mk.co.kr/news/stock/12228957",
           "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
+          "date": "Tue, 08 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 43600.0,
+      "dayChg": 6.08,
+      "slPx": 41420,
+      "tpPx": 47960,
+      "ev": 3.8,
+      "winRate": 88,
+      "rs60": 6.1,
+      "tradingVal": 272,
+      "posTags": [
+        "실적 성장"
+      ],
+      "why": [
+        "당일 누적 호재 2건(50/50점): 실적 성장",
+        "실수급 반영(38/50점): 거래대금 272억 · 외국인 순매수 · 고점대비 -1.1%",
+        "핵심 근거: [모닝 리포트] \"티엘비, 고부가 메모리 모듈에 최대 실적 기대\""
+      ],
+      "score": 88,
+      "flowLabel": "외국인 순매수",
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "거래대금 부족(272억)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"티엘비, 고부가 메모리 모듈에 최대 실적 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZHREVENNY0tKUS1jWU5GY1ZHRG1kZzlnZDRVMC0xSWJsbWlQcHRNSHNROHBQYnBza0lKRU54aVkxX0JORHdaQnB0dTN0eFBjY19QbktvQmMyQ0xU?oc=5",
+          "date": "Sun, 06 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"심텍·티엘비, 기판 공급 부족에 수익성 개선 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waTZyUUFEQnZONzR4bzVrcmZBZF90dUJQdzVQckkzWlQ3Z3NOVVhWOU11ejZEZ0RIZnI5aG1IM0VlN0FFZU5iNVlYU3lFZWJIOW9SbzBMaE1LZm5O?oc=5",
+          "date": "Sun, 06 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 72300.0,
+      "dayChg": 0.28,
+      "slPx": 68685,
+      "tpPx": 79530,
+      "ev": 3.2,
+      "winRate": 82,
+      "rs60": 0.3,
+      "tradingVal": 524,
+      "posTags": [
+        "증권사 매수"
+      ],
+      "why": [
+        "당일 누적 호재 1건(36/50점): 증권사 매수",
+        "실수급 반영(46/50점): 거래대금 524억 · 외인·기관 쌍끌이 · 고점대비 -0.6%",
+        "핵심 근거: [모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\""
+      ],
+      "score": 82,
+      "flowLabel": "외인·기관 쌍끌이",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.3%) · 거래대금 524억 · 외인·기관 쌍끌이",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 186200.0,
+      "dayChg": 0.38,
+      "slPx": 176890,
+      "tpPx": 204820,
+      "ev": 1.5,
+      "winRate": 65,
+      "rs60": 0.4,
+      "tradingVal": 21165,
+      "posTags": [
+        "주주환원",
+        "수주·계약"
+      ],
+      "why": [
+        "당일 누적 호재 3건(50/50점): 주주환원, 수주·계약",
+        "실수급 반영(15/50점): 거래대금 21,165억 · 외인·기관 동반매도 · 고점대비 -0.7%",
+        "핵심 근거: 목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]"
+      ],
+      "score": 65,
+      "flowLabel": "외인·기관 동반매도",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.4%) · 거래대금 21165억 · 외인·기관 동반매도",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]",
+          "url": "https://www.mk.co.kr/news/stock/12228895",
+          "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
+          "date": "Mon, 07 Dec 2026"
         },
         {
           "src": "구글·수급",
@@ -5087,19 +5132,20 @@
       "dayChg": 2.75,
       "slPx": 568100,
       "tpPx": 657800,
-      "ev": 3.5,
-      "winRate": 85,
+      "ev": 4.2,
+      "winRate": 92,
       "rs60": 2.8,
       "tradingVal": 1733,
       "posTags": [
+        "증권사 매수",
         "수주·계약"
       ],
       "why": [
-        "당일 누적 호재 2건(43/50점): 수주·계약",
+        "당일 누적 호재 3건(50/50점): 증권사 매수, 수주·계약",
         "실수급 반영(42/50점): 거래대금 1,733억 · 기관 순매수 · 고점대비 -2.0%",
         "핵심 근거: [인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션"
       ],
-      "score": 85,
+      "score": 92,
       "flowLabel": "기관 순매수",
       "chase": {
         "level": "ok",
@@ -5113,6 +5159,12 @@
           "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
           "url": "https://www.mk.co.kr/news/stock/12228957",
           "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
         },
         {
           "src": "구글·수급",
@@ -5152,6 +5204,95 @@
         "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
       },
       "news": []
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 72300.0,
+      "dayChg": 0.28,
+      "slPx": 68685,
+      "tpPx": 79530,
+      "ev": 3.2,
+      "winRate": 82,
+      "rs60": 0.3,
+      "tradingVal": 524,
+      "posTags": [
+        "증권사 매수"
+      ],
+      "why": [
+        "당일 누적 호재 1건(36/50점): 증권사 매수",
+        "실수급 반영(46/50점): 거래대금 524억 · 외인·기관 쌍끌이 · 고점대비 -0.6%",
+        "핵심 근거: [모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\""
+      ],
+      "score": 82,
+      "flowLabel": "외인·기관 쌍끌이",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.3%) · 거래대금 524억 · 외인·기관 쌍끌이",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 186200.0,
+      "dayChg": 0.38,
+      "slPx": 176890,
+      "tpPx": 204820,
+      "ev": 1.5,
+      "winRate": 65,
+      "rs60": 0.4,
+      "tradingVal": 21165,
+      "posTags": [
+        "주주환원",
+        "수주·계약"
+      ],
+      "why": [
+        "당일 누적 호재 3건(50/50점): 주주환원, 수주·계약",
+        "실수급 반영(15/50점): 거래대금 21,165억 · 외인·기관 동반매도 · 고점대비 -0.7%",
+        "핵심 근거: 목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]"
+      ],
+      "score": 65,
+      "flowLabel": "외인·기관 동반매도",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.4%) · 거래대금 21165억 · 외인·기관 동반매도",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "매일경제",
+          "title": "목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]",
+          "url": "https://www.mk.co.kr/news/stock/12228895",
+          "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "src": "구글·수급",
+          "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
+          "date": "Tue, 08 Dec 2026"
+        }
+      ]
     },
     {
       "code": "347850",
@@ -5195,19 +5336,20 @@
       "dayChg": 2.75,
       "slPx": 568100,
       "tpPx": 657800,
-      "ev": 3.5,
-      "winRate": 85,
+      "ev": 4.2,
+      "winRate": 92,
       "rs60": 2.8,
       "tradingVal": 1733,
       "posTags": [
+        "증권사 매수",
         "수주·계약"
       ],
       "why": [
-        "당일 누적 호재 2건(43/50점): 수주·계약",
+        "당일 누적 호재 3건(50/50점): 증권사 매수, 수주·계약",
         "실수급 반영(42/50점): 거래대금 1,733억 · 기관 순매수 · 고점대비 -2.0%",
         "핵심 근거: [인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션"
       ],
-      "score": 85,
+      "score": 92,
       "flowLabel": "기관 순매수",
       "chase": {
         "level": "ok",
@@ -5221,6 +5363,12 @@
           "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
           "url": "https://www.mk.co.kr/news/stock/12228957",
           "date": "Tue, 08 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
         },
         {
           "src": "구글·수급",
@@ -5334,19 +5482,20 @@
       "dayChg": 2.75,
       "slPx": 568100,
       "tpPx": 657800,
-      "ev": 3.5,
-      "winRate": 85,
+      "ev": 4.2,
+      "winRate": 92,
       "rs60": 2.8,
       "tradingVal": 1733,
       "posTags": [
+        "증권사 매수",
         "수주·계약"
       ],
       "why": [
-        "당일 누적 호재 2건(43/50점): 수주·계약",
+        "당일 누적 호재 3건(50/50점): 증권사 매수, 수주·계약",
         "실수급 반영(42/50점): 거래대금 1,733억 · 기관 순매수 · 고점대비 -2.0%",
         "핵심 근거: [인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션"
       ],
-      "score": 85,
+      "score": 92,
       "flowLabel": "기관 순매수",
       "chase": {
         "level": "ok",
@@ -5362,10 +5511,54 @@
           "date": "Tue, 08 Dec 2026"
         },
         {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
           "src": "구글·수급",
           "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
           "date": "Tue, 08 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 72300.0,
+      "dayChg": 0.28,
+      "slPx": 68685,
+      "tpPx": 79530,
+      "ev": 3.2,
+      "winRate": 82,
+      "rs60": 0.3,
+      "tradingVal": 524,
+      "posTags": [
+        "증권사 매수"
+      ],
+      "why": [
+        "당일 누적 호재 1건(36/50점): 증권사 매수",
+        "실수급 반영(46/50점): 거래대금 524억 · 외인·기관 쌍끌이 · 고점대비 -0.6%",
+        "핵심 근거: [모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\""
+      ],
+      "score": 82,
+      "flowLabel": "외인·기관 쌍끌이",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.3%) · 거래대금 524억 · 외인·기관 쌍끌이",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
         }
       ]
     },
@@ -5504,19 +5697,20 @@
       "dayChg": 2.75,
       "slPx": 568100,
       "tpPx": 657800,
-      "ev": 3.5,
-      "winRate": 85,
+      "ev": 4.2,
+      "winRate": 92,
       "rs60": 2.8,
       "tradingVal": 1733,
       "posTags": [
+        "증권사 매수",
         "수주·계약"
       ],
       "why": [
-        "당일 누적 호재 2건(43/50점): 수주·계약",
+        "당일 누적 호재 3건(50/50점): 증권사 매수, 수주·계약",
         "실수급 반영(42/50점): 거래대금 1,733억 · 기관 순매수 · 고점대비 -2.0%",
         "핵심 근거: [인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션"
       ],
-      "score": 85,
+      "score": 92,
       "flowLabel": "기관 순매수",
       "chase": {
         "level": "ok",
@@ -5532,10 +5726,54 @@
           "date": "Tue, 08 Dec 2026"
         },
         {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
           "src": "구글·수급",
           "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
           "date": "Tue, 08 Dec 2026"
+        }
+      ]
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 72300.0,
+      "dayChg": 0.28,
+      "slPx": 68685,
+      "tpPx": 79530,
+      "ev": 3.2,
+      "winRate": 82,
+      "rs60": 0.3,
+      "tradingVal": 524,
+      "posTags": [
+        "증권사 매수"
+      ],
+      "why": [
+        "당일 누적 호재 1건(36/50점): 증권사 매수",
+        "실수급 반영(46/50점): 거래대금 524억 · 외인·기관 쌍끌이 · 고점대비 -0.6%",
+        "핵심 근거: [모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\""
+      ],
+      "score": 82,
+      "flowLabel": "외인·기관 쌍끌이",
+      "chase": {
+        "level": "normal",
+        "badge": "💎 추격 전 눌림 구간",
+        "reason": "아직 급등 전(+0.3%) · 거래대금 524억 · 외인·기관 쌍끌이",
+        "orderbookTip": "호가창 매수잔량이 받쳐줄 때 지정가 2회 분할 진입"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+          "date": "Mon, 07 Dec 2026"
         }
       ]
     },
@@ -5669,40 +5907,53 @@
         "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
       },
       "news": []
-    },
-    {
-      "code": "347850",
-      "name": "디앤디파마텍",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 39400.0,
-      "dayChg": 2.47,
-      "slPx": 37430,
-      "tpPx": 43340,
-      "ev": 2.4,
-      "winRate": 74,
-      "rs60": 2.5,
-      "tradingVal": 400,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(42/50점): 거래대금 400억 · 외국인 순매수 · 고점대비 -2.0%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 400억 · +2.47%)"
-      ],
-      "score": 74,
-      "flowLabel": "외국인 순매수",
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +2.5% · 거래대금 400억 · 고점대비 -2.0% · 외국인 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": []
     }
   ],
   "smallMid": [
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 43600.0,
+      "dayChg": 6.08,
+      "slPx": 41420,
+      "tpPx": 47960,
+      "ev": 3.8,
+      "winRate": 88,
+      "rs60": 6.1,
+      "tradingVal": 272,
+      "posTags": [
+        "실적 성장"
+      ],
+      "why": [
+        "당일 누적 호재 2건(50/50점): 실적 성장",
+        "실수급 반영(38/50점): 거래대금 272억 · 외국인 순매수 · 고점대비 -1.1%",
+        "핵심 근거: [모닝 리포트] \"티엘비, 고부가 메모리 모듈에 최대 실적 기대\""
+      ],
+      "score": 88,
+      "flowLabel": "외국인 순매수",
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "거래대금 부족(272억)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"티엘비, 고부가 메모리 모듈에 최대 실적 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZHREVENNY0tKUS1jWU5GY1ZHRG1kZzlnZDRVMC0xSWJsbWlQcHRNSHNROHBQYnBza0lKRU54aVkxX0JORHdaQnB0dTN0eFBjY19QbktvQmMyQ0xU?oc=5",
+          "date": "Sun, 06 Dec 2026"
+        },
+        {
+          "src": "구글·리포트",
+          "title": "[모닝 리포트] \"심텍·티엘비, 기판 공급 부족에 수익성 개선 기대\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waTZyUUFEQnZONzR4bzVrcmZBZF90dUJQdzVQckkzWlQ3Z3NOVVhWOU11ejZEZ0RIZnI5aG1IM0VlN0FFZU5iNVlYU3lFZWJIOW9SbzBMaE1LZm5O?oc=5",
+          "date": "Sun, 06 Dec 2026"
+        }
+      ]
+    },
     {
       "code": "004020",
       "name": "현대제철",
@@ -5959,37 +6210,6 @@
       "news": []
     },
     {
-      "code": "001820",
-      "name": "삼화콘덴서",
-      "market": "코스피",
-      "capType": "중소형주",
-      "px": 92200.0,
-      "dayChg": 8.47,
-      "slPx": 87590,
-      "tpPx": 101420,
-      "ev": 1.9,
-      "winRate": 69,
-      "rs60": 8.5,
-      "tradingVal": 370,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(37/50점): 거래대금 370억 · 기관 순매수 · 고점대비 -2.9%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 370억 · +8.47%)"
-      ],
-      "score": 69,
-      "flowLabel": "기관 순매수",
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +8.5% · 거래대금 370억 · 고점대비 -3.0% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": []
-    },
-    {
       "code": "271160",
       "name": "하나에어로",
       "market": "코스닥",
@@ -6028,8 +6248,26 @@
       "market": "코스피",
       "px": 598000.0,
       "dayChg": 2.75,
-      "rs60": 85,
-      "ev": 3.5
+      "rs60": 92,
+      "ev": 4.2
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "px": 43600.0,
+      "dayChg": 6.08,
+      "rs60": 88,
+      "ev": 3.8
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "px": 72300.0,
+      "dayChg": 0.28,
+      "rs60": 82,
+      "ev": 3.2
     },
     {
       "code": "004020",
@@ -6104,13 +6342,13 @@
       "ev": 1.9
     },
     {
-      "code": "001820",
-      "name": "삼화콘덴서",
+      "code": "005930",
+      "name": "삼성전자",
       "market": "코스피",
-      "px": 92200.0,
-      "dayChg": 8.47,
-      "rs60": 69,
-      "ev": 1.9
+      "px": 186200.0,
+      "dayChg": 0.38,
+      "rs60": 65,
+      "ev": 1.5
     },
     {
       "code": "271160",
@@ -6141,6 +6379,12 @@
     }
   ],
   "news": [
+    {
+      "src": "매일경제",
+      "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
+      "url": "https://www.mk.co.kr/news/stock/12229275",
+      "date": "Tue, 08 Dec 2026"
+    },
     {
       "src": "매일경제",
       "title": "“머스크 형만 믿고 있었는데”…스페이스X 합병 결렬에 테슬라 ‘뚝’",
@@ -6293,14 +6537,14 @@
     },
     {
       "src": "매일경제",
-      "title": "“코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망",
-      "url": "https://www.mk.co.kr/news/stock/12228758",
+      "title": "KB증권, 서민금융진흥원 자금 2000억 추가 운용 눈앞…총 4000억 규모",
+      "url": "https://www.mk.co.kr/news/stock/12228759",
       "date": "Tue, 08 Dec 2026"
     },
     {
       "src": "매일경제",
-      "title": "KB증권, 서민금융진흥원 자금 2000억 추가 운용 눈앞…총 4000억 규모",
-      "url": "https://www.mk.co.kr/news/stock/12228759",
+      "title": "“코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망",
+      "url": "https://www.mk.co.kr/news/stock/12228758",
       "date": "Tue, 08 Dec 2026"
     },
     {
@@ -6316,10 +6560,160 @@
       "date": "Tue, 08 Dec 2026"
     },
     {
-      "src": "매일경제",
-      "title": "[MK시그널] CF 뱅크셰어스 매도신호 포착, 수익률 19.7% 달성",
-      "url": "https://www.mk.co.kr/news/stock/12228589",
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 키움증권 \"NHN, AI 데이터센터 손익 반영해 목표가 7만4000원\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mYUVBUFZSVjdGTFZMSnphSXZtOXF3YkJZRWNwejdKWURSMnZvSXVja1VVX2hlYUxLX2dGNV84djlaMWFQOTVvYmI4Q3ppS3BVQm9CSy0wRE94Y2Ro?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"에스엔시스, 증설 부담은 단기적…2028년 실적 도약 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3RWJrUXMzNTdtYTN1WTRZUU94STItTlNCRHo2c3JZWG9yd1BNWW1wMGgzSC1rcFNrZnVwUFNGVFo3QzExa3QtMjZXcWpjckJVOXNNd050RnhXYy1i?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xT083eFlfaHplZ1RxVFBid253NUc2eDBpUHNlb0tLVEhoaUkyeVBsYng0VzRtT3Z2c2s5QXNuR3p6b21rcGpnOG8xbkdiNEFrOXR2YzlJZVVyQQ?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 키움證 \"신세계, 증시 급락에 명품 소비 위축…목표가 19%↓\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzUk1MQXBzaWYwYXk3bVpQNkFQYnlEaVJ6T2JzSEZKbnl5WGhJRHpWR3B5bGZ1T0xWb3o5eEhEdjVnTjBvQTJuZ21DejlrQmZGaVA3bmt6emN1VEZz?oc=5",
       "date": "Tue, 08 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"SK텔레콤, 통신 본업 회복 기대에 최선호주\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMDk4SzQ4d0l2d0NPNktIdUlDaHJ3WlBNeGJaUnM2LVp6eXVQTWVsVkV5NGZSU3YxWjQxRmFsbUxQZklWTHpXNzdiVUMyNE9UTFZwaW90NjYyWThI?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 유안타證 \"포스코인터내셔널, 인니 팜 사업 '효자'…상승여력 111%\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMVowaVJGdm83eE5YX1A4Q3k3cUJ3OFVJTi1OX0lTZ1ItWk93TWJkN3p5Umo5c1Jkb1hhTTRtWVVvNWhVcUVRX2NVNTZyeV9CbEdRMktjUFFBX1Vp?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"현대위아, 방산 넘어 로봇·열관리로…기업가치 재평가 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kX3J6bnhyN2hMb3hJMWdJUUNhanZxMnIyVlFUaHE3ZW0yUGVHV1h4SDJhUGR0My04eVNhWm5ZbElBQXhYcTE0bllZa2dGX3RYdkk0OW5BRk00dFZS?oc=5",
+      "date": "Tue, 08 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]NHN, 'AI 브레이크다운' 목표가 74,000원 - 키움증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84WWlBdTZrclpKY2ZvWWZyZ3hZV09jUTZSSTZneEVvT3U1VXBmdTd3Tzl5WHZvLW9fNU1hdzQzRWp6R0VTcEhFc05rSFJvVXRUNDFNRGdPQ0ZySW9H?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"한중엔시에스, ESS 넘어 UPS 사업 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01a3pNdjJIaksyS1JQblh1dmVQVVYzN1VaQmEzV09qaG16OGVDd21LU2hjcEpscnlDSjFON0V5bjg0eC1WMHMtU3oxOXpWRHlYNW5RZ1YtRkhYX1lQ?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"삼성에스디에스·LG씨엔에스, 양자내성암호 전환 수혜 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2d1BYX01yX2hEMFptOU9CTXJUN3F3YmZhVWFCdFVCUjFCN1hsX1c1ZDgzendkZWcyN2FJLUNnYVd1eTZfd09ncWh0MEllTEZhODlFc29ILUJVRHV5?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"E1, 중동산 LPG 거래 종료에 실적 안정화 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GZ0VFbVdDZXRiNExmNFhpdENIS1pTNUVnTlhVMFFPTlgyWGV3YWIwMC1JSzRmbUpQSXpIRGdVTnJKcUUtemVEZ3JzMmpodWJaUTJRT3JObFRSRnkw?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"LG에너지솔루션, 가동 중단 최악에도 4분기 영업익 3206억원 흑자\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6QmJqaGNBRFk3MG81ZGxvRlRMTGRTYk84ZzAxRUM5TkVzV2FWMjJoMjlMeUlRY243VVR0ZmJlcTU5UHBXOXlQc3R3YlVMY2VRMkpBeDIyTUo5MUlJ?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"티엘비, 고부가 메모리 모듈에 최대 실적 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZHREVENNY0tKUS1jWU5GY1ZHRG1kZzlnZDRVMC0xSWJsbWlQcHRNSHNROHBQYnBza0lKRU54aVkxX0JORHdaQnB0dTN0eFBjY19QbktvQmMyQ0xU?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 에프에스티, EUV 공급처 확대에 실적 도약 기대…'매수' 유지",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04ZFFMTFdvc2NyRHVCQ0hXXzBfeF94N0FIbnV5YzZlOWJZV2VWX1lTUHd4MU5DNVlPRjRHREhuZU95bWdLSllQS3lPVjRUbXB5ZS1Mc3I2RzVWT2d0?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"LS, BAAJA 시행 수혜 집합체…전력 인프라 밸류체인 가치 상승\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrSHppTDFGOThxZ2lpcjkzQmlPeExULWVnSGQ0YWdzamZ0WEljdlBxdm9SSVA5TWI5QjV0RFBhbTQ1ZkZpWktVTy1UdkR4d0JLQ1NFYk05WkFPVmFa?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"파마리서치, 의료기기 신제품이 실적 성장 촉매…목표가 45만원\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQXdjdVJrNFZBdFVfRWZJNG1yNEhuT1F2TTNoTEhBS3lzWFBzRUhJMzJ2Znp3YUtoRmQ1MGdhbmZ1QWN4VXk0ajg4WFh0T3hDckFpbEpSSXQ2eHE5?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"서브컬처 신작 릴레이…첫 대형 업데이트까지 이용자 유지가 관건\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YWdEQ0VETWRpdVJ2NUNGekw1a2FUcy1BeEJPS0s4bjF5a19Od1U3TmlvYk1aMElEakVUTVQ0TF9JSHpHNFJPaFZ6Nk14bm9RM3Z5b2lZeWRoQmZ6?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티카 주목\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaOVN2d1pHVGNQSG92ZFo4VjBmRExwWFBESXBBajlBWGhPT0UzVHhWTFlCZzd6SFdxMUw4Z0IybTI4eHM1cEZMbFpDMUQtN2ljVzl2RzZlVVZRT1l4?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] 메리츠證 \"샘씨엔에스, D램 훈풍에 내년 영업익 67% 뛴다\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wckVOQ3cwYlJwNjFDOXVLa1cyWGNOdk9oT0R2cTlmSTNMYlA0ZkMzdnlwbWNQbFNyMVRSdVlnQzZFV3h6X3hwUXFKM0FOSk80QVBZNkE3aDhvSTBN?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[리포트 브리핑]LS ELECTRIC, '실적 추정치 상향은 이제 시작' 목표가 300,000원 - 유안타증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKMmVTd1FpTXhxX0RWdDNCMW1sWUhxSGp4X0JySk90ekRuMmY3cWpIOENpR2lCQTBkRzh4UnR2cEVxZFBudVcxYThlck5sYTRuN1JpQTRPX2dYSFB4?oc=5",
+      "date": "Tue, 08 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"심텍·티엘비, 기판 공급 부족에 수익성 개선 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waTZyUUFEQnZONzR4bzVrcmZBZF90dUJQdzVQckkzWlQ3Z3NOVVhWOU11ejZEZ0RIZnI5aG1IM0VlN0FFZU5iNVlYU3lFZWJIOW9SbzBMaE1LZm5O?oc=5",
+      "date": "Sun, 06 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"항공운송, 아웃바운드는 일본으로·환승은 인천으로…업종 중립\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zYTNfTVVJR2dVVG1tNWliMk1KdmlFbzNITjVwMUp4bkUtQnAya2loM3FhYXNKcFBvcTJaeERmczhVTkxpZEdJSjJpejZXWjBaTWNiUnJucmE2Mm1s?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "AI 데이터센터 품은 GS건설, 목표價 4.8만원 껑충",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZGtiV2JieVBVbXB0NEd3LUphdF9rVmM4QndnSF9CUURtOWNOUGFtTzlHZTJUTmQ2cG9YUEN3WHl3VUV6X3VCLWxTOUlPTUhSaXlabnIwcWg?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "씨티 MiniMax 리서치 리포트: M4 플래그십 출시, 기술적 진입 장벽 입증하며 목표가 홍콩달러 240으로 상향 조정",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONm1pQ19SOEdkNnNyUG1HVlpPQU93V2hEdzJhejNUYzhtUnlkU0FWdi1Sb2oteWVvakthZnhpc08zX0VPaUF4NFZvZzVXcFRwb0RQUmtMbE9obkVVRWRfSzNsWnE2dnd5RGJoNlF0SFRlbWVNUnYtaE5Bdk9TckJIWnI4R0FnY0dobkFwTFFiejIwR1l5TGJ0bEtCYkRyX2pYSFpB?oc=5",
+      "date": "Mon, 07 Dec 2026"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "주가 급락에 목표가 출하향…전력기기·방산주 14종목, 목표가는 낮아지고 주가는 반등 : 금융",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ramV2NzMxbThyMEVncXlXdGNjZ3FhU2RjOU9BLW1BZENXLWVldHN6NlotN2F0OU5haVdnMTdtWXNEaGFXNENtcWhRRQ?oc=5",
+      "date": "Mon, 07 Dec 2026"
     },
     {
       "src": "구글·수급",
