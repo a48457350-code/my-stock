@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09 21:25 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-09 21:39 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-09 21:25 KST (미국 지수·월가 뉴스 100%)",
+    "updatedAt": "2026-12-09 21:39 KST (미국 지수·월가 뉴스 100%)",
     "regime": {
       "score": 68,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 주요 120종목과 실시간 월가 기사 130건(호재 39 · 주의 3), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 주요 120종목과 실시간 월가 기사 130건(호재 40 · 주의 3), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -42,7 +42,7 @@
         ],
         "why": [
           "미국 실시간 기사 10건 포착: AI·수주·환원, 실적 서프라이즈",
-          "핵심 기사: Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+          "핵심 기사: Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
           "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
           "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
         ],
@@ -50,14 +50,14 @@
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
-            "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
+            "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+            "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
             "date": "Wed, 09 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
-            "url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
+            "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+            "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
             "date": "Wed, 09 Dec 2026"
           },
           {
@@ -141,6 +141,45 @@
             "src": "구글·미장",
             "title": "[월가 콜] 투자의견·목표가 상향...컴캐스트·파커하니핀·일라이릴리(12/8)",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Md0lqVGRCLUlZbHctQlFIMTlEVHJfRnBkRnB5V29PS2lLWkJVR0VJZWdCTkx1UnNEN1NwcjFMWHc2ZGZERkhXWkc5anZpUjJKdVlUel9adXl3Um9f?oc=5",
+            "date": "Wed, 09 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "sector": "메모리·HBM",
+        "px": 665.15,
+        "dayChg": -1.91,
+        "slPx": 625.24,
+        "tpPx": 744.97,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 9건 포착: AI·수주·환원",
+          "핵심 기사: Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+          "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
+          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
+        ],
+        "score": 84,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+            "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
+            "date": "Wed, 09 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
+            "date": "Tue, 08 Dec 2026"
+          },
+          {
+            "src": "구글·미장",
+            "title": "[월가 영수증] 마이크론 주가 648달러, PER 4배인데 팔린 이유",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGUFZKUlNPYUJBcFdnZlhSTzJNWHZVNGMyYVNmU25pUzBwVFpIUUxFbUZIRFhDdUw1N0lrLVh6U0RmNjlibVVUQ1pn?oc=5",
             "date": "Wed, 09 Dec 2026"
           }
         ]
@@ -262,45 +301,6 @@
         ]
       },
       {
-        "code": "MU",
-        "name": "마이크론",
-        "sector": "메모리·HBM",
-        "px": 665.15,
-        "dayChg": -1.91,
-        "slPx": 625.24,
-        "tpPx": 744.97,
-        "posTags": [
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 8건 포착: AI·수주·환원",
-          "핵심 기사: Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
-          "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
-          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
-        ],
-        "score": 79,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
-            "date": "Tue, 08 Dec 2026"
-          },
-          {
-            "src": "구글·미장",
-            "title": "[월가 영수증] 마이크론 주가 648달러, PER 4배인데 팔린 이유",
-            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGUFZKUlNPYUJBcFdnZlhSTzJNWHZVNGMyYVNmU25pUzBwVFpIUUxFbUZIRFhDdUw1N0lrLVh6U0RmNjlibVVUQ1pn?oc=5",
-            "date": "Wed, 09 Dec 2026"
-          },
-          {
-            "src": "구글·미장",
-            "title": "[서학개미 레이더] 마이크론 주가, 54% 깎인 목표가도…월가 갈렸다",
-            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LMkhneUpXcGN6S1ptOHdDWV9RLTdINF9fakU1ZEFYYktNWnJWNTBiSUE2SVliODNGdHpSUHJIa081SFc0ZVoyb0NR?oc=5",
-            "date": "Wed, 09 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "HD",
         "name": "홈디포",
         "sector": "유통·리테일",
@@ -361,6 +361,38 @@
             "title": "Cerebras pops after beating on quarterly revenue and announcing Microsoft deal",
             "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
             "date": "Fri, 13 Nov 2026"
+          }
+        ]
+      },
+      {
+        "code": "AMD",
+        "name": "AMD",
+        "sector": "AI·반도체",
+        "px": 418.96,
+        "dayChg": -2.27,
+        "slPx": 393.82,
+        "tpPx": 469.24,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
+          "핵심 기사: Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
+          "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%"
+        ],
+        "score": 74,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html?.tsrc=rss",
+            "date": "Wed, 09 Dec 2026"
+          },
+          {
+            "src": "Yahoo·US",
+            "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
+            "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-advanced-micro-devices-across-3-ark-funds?ref=yahoofinance&tlnk=yf-261209-462fpvjm&.tsrc=rss",
+            "date": "Wed, 09 Dec 2026"
           }
         ]
       },
@@ -432,7 +464,7 @@
         ],
         "why": [
           "미국 실시간 기사 10건 포착: AI·수주·환원, 실적 서프라이즈",
-          "핵심 기사: Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+          "핵심 기사: Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
           "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
           "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
         ],
@@ -440,14 +472,14 @@
         "news": [
           {
             "src": "Yahoo·US",
-            "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
-            "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
+            "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+            "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
             "date": "Wed, 09 Dec 2026"
           },
           {
             "src": "Yahoo·US",
-            "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
-            "url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
+            "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+            "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
             "date": "Wed, 09 Dec 2026"
           },
           {
@@ -492,6 +524,45 @@
             "src": "구글·미장",
             "title": "[월가 콜] 투자의견·목표가 상향...컴캐스트·파커하니핀·일라이릴리(12/8)",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Md0lqVGRCLUlZbHctQlFIMTlEVHJfRnBkRnB5V29PS2lLWkJVR0VJZWdCTkx1UnNEN1NwcjFMWHc2ZGZERkhXWkc5anZpUjJKdVlUel9adXl3Um9f?oc=5",
+            "date": "Wed, 09 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "sector": "메모리·HBM",
+        "px": 665.15,
+        "dayChg": -1.91,
+        "slPx": 625.24,
+        "tpPx": 744.97,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 9건 포착: AI·수주·환원",
+          "핵심 기사: Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+          "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
+          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
+        ],
+        "score": 84,
+        "news": [
+          {
+            "src": "Yahoo·US",
+            "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+            "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
+            "date": "Wed, 09 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
+            "date": "Tue, 08 Dec 2026"
+          },
+          {
+            "src": "구글·미장",
+            "title": "[월가 영수증] 마이크론 주가 648달러, PER 4배인데 팔린 이유",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGUFZKUlNPYUJBcFdnZlhSTzJNWHZVNGMyYVNmU25pUzBwVFpIUUxFbUZIRFhDdUw1N0lrLVh6U0RmNjlibVVUQ1pn?oc=5",
             "date": "Wed, 09 Dec 2026"
           }
         ]
@@ -587,45 +658,6 @@
         ]
       },
       {
-        "code": "MU",
-        "name": "마이크론",
-        "sector": "메모리·HBM",
-        "px": 665.15,
-        "dayChg": -1.91,
-        "slPx": 625.24,
-        "tpPx": 744.97,
-        "posTags": [
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 8건 포착: AI·수주·환원",
-          "핵심 기사: Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
-          "미국 지수 반영: S&P500 +0.48% · 나스닥 +0.84% · 필라반도체 -0.65%",
-          "⚠️ 주의 키워드 동반(월가 하향 주의) — 눌림 분할 필수"
-        ],
-        "score": 79,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
-            "date": "Tue, 08 Dec 2026"
-          },
-          {
-            "src": "구글·미장",
-            "title": "[월가 영수증] 마이크론 주가 648달러, PER 4배인데 팔린 이유",
-            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGUFZKUlNPYUJBcFdnZlhSTzJNWHZVNGMyYVNmU25pUzBwVFpIUUxFbUZIRFhDdUw1N0lrLVh6U0RmNjlibVVUQ1pn?oc=5",
-            "date": "Wed, 09 Dec 2026"
-          },
-          {
-            "src": "구글·미장",
-            "title": "[서학개미 레이더] 마이크론 주가, 54% 깎인 목표가도…월가 갈렸다",
-            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LMkhneUpXcGN6S1ptOHdDWV9RLTdINF9fakU1ZEFYYktNWnJWNTBiSUE2SVliODNGdHpSUHJIa081SFc0ZVoyb0NR?oc=5",
-            "date": "Wed, 09 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "HD",
         "name": "홈디포",
         "sector": "유통·리테일",
@@ -661,8 +693,38 @@
     "news": [
       {
         "src": "Yahoo·US",
+        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "JPMorgan lists best European building materials stocks for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-lists-best-european-building-123114859.html?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Will the AI Bubble Burst in 2027? Prediction Markets Say the Odds Are Higher Than You Probably Think.",
+        "url": "https://www.fool.com/investing/2026/12/09/will-ai-bubble-burst-in-2027-prediction-markets-say-odds-higher-than-you-probably-think/?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Apple opens first European developer centre in Berlin",
+        "url": "https://www.investmentmonitor.ai/news/apple-first-european-developer-centre-berlin/?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html?.tsrc=rss",
         "date": "Wed, 09 Dec 2026"
       },
       {
@@ -673,8 +735,20 @@
       },
       {
         "src": "Yahoo·US",
+        "title": "What's Going To Happen With Palantir Stock Soon?",
+        "url": "https://www.trefis.com/stock/pltr/articles/632413/what-s-going-to-happen-with-palantir-stock-soon/2026-12-09?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
         "title": "Is Lilly Stock Paying You Enough For The Swings?",
         "url": "https://www.trefis.com/stock/lly/articles/632410/is-lilly-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+        "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
         "date": "Wed, 09 Dec 2026"
       },
       {
@@ -697,44 +771,8 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-2018-predicted-amazon-120000126.html?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem",
-        "url": "https://finance.yahoo.com/technology/ai/articles/railtown-ai-announces-agent-continuity-120000895.html?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer",
-        "url": "https://finance.yahoo.com/energy/articles/constellation-appoints-daniel-l-eggers-120000574.html?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Should You Be Worried About Walmart Stock?",
-        "url": "https://www.trefis.com/stock/wmt/articles/632382/should-you-be-worried-about-walmart-stock/2026-12-09?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-        "url": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
-        "url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Apple's Next Big AI Device Could Have a Robotic Arm by 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apples-next-big-ai-device-114759610.html?.tsrc=rss",
+        "title": "The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
+        "url": "https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss",
         "date": "Wed, 09 Dec 2026"
       },
       {
@@ -745,14 +783,8 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "Should You Sell Super Micro Computer Stock Now?",
-        "url": "https://www.trefis.com/stock/smci/articles/632390/should-you-sell-super-micro-computer-stock-now/2026-12-09?.tsrc=rss",
-        "date": "Wed, 09 Dec 2026"
-      },
-      {
-        "src": "Yahoo·US",
-        "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
-        "url": "https://www.fool.com/investing/2026/12/09/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-sp-500-index-fund-is-berkshire-hathaway-stock-still-worth-owning/?.tsrc=rss",
+        "title": "The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-behind-avis-windfall-karthik-122256649.html?.tsrc=rss",
         "date": "Wed, 09 Dec 2026"
       },
       {
@@ -769,8 +801,8 @@
       },
       {
         "src": "Yahoo·US",
-        "title": "AI found one answer to eight of math's hardest problems",
-        "url": "https://finance.yahoo.com/video/ai-found-one-answer-eight-120000324.html?.tsrc=rss",
+        "title": "Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",
+        "url": "https://finance.yahoo.com/m/d1506fa0-dc9e-312f-ab53-de1c55ace46c/sell-spacex-stock%2C-says.html?.tsrc=rss",
         "date": "Wed, 09 Dec 2026"
       },
       {
@@ -895,14 +927,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "AEVEX Corp. Stock 12‑Month Price Target Raised to $23.1, Implies 52% Upside",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU0VfM3I0WUdIY2tkMEkzMmN0Q2Zlb2xjQU1LQUlCUmZsbDR4LTM0aXZxZGRaTnJqZnV6dUlTcU83NzhvTUhvdmMxb0c0V1lTdlliY19rOUQzSzRNVmJYUzJJV2s4S3g0MzQ0OXpfWmR6QXU1bTFWLXNabC1KTDdIMWVDWDUtaXRvSll4aHQtbUZhN3RGbk5qRnpvMkR2MlhrUlJwVUZsbmN3TFo3akF0QU5HS1Z0eUxfa3VaQjhUU2hGODZaWm10OWZxQk54Zw?oc=5",
+        "title": "Graphic Packaging Holding Company Stock 12‑Month Price Target Raised to $12.49, Implies 9% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaC15N1F6cHFsanFrdTNwWGdBMGd4MVNqWVppbmdNbVkxcmxCUzV5UjNIeWJiNkk0cWVXUEJseDFBN3AyRGphVEt3LUZHYjNVM0R1bTlSRXhGX0xzbnUxYmFUTkFNdURjaGIxanZGdmdKdTdsZHYyOWRZdHFXTFFDQXhocVVCNlFYVDJUdVFPWjVtWEdVQXlsbTVBMzV6azBrMW51TnhBaHRmcUNFSGl0WHVVcGlHaUdVdG5zLTZvOTBJa0dhRFVZQmN3WjVHMnlYSEFKX3hldU5TcEcwYWdudk0ydVZkTzJua3p1cg?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Graphic Packaging Holding Company Stock 12‑Month Price Target Raised to $12.49, Implies 9% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaC15N1F6cHFsanFrdTNwWGdBMGd4MVNqWVppbmdNbVkxcmxCUzV5UjNIeWJiNkk0cWVXUEJseDFBN3AyRGphVEt3LUZHYjNVM0R1bTlSRXhGX0xzbnUxYmFUTkFNdURjaGIxanZGdmdKdTdsZHYyOWRZdHFXTFFDQXhocVVCNlFYVDJUdVFPWjVtWEdVQXlsbTVBMzV6azBrMW51TnhBaHRmcUNFSGl0WHVVcGlHaUdVdG5zLTZvOTBJa0dhRFVZQmN3WjVHMnlYSEFKX3hldU5TcEcwYWdudk0ydVZkTzJua3p1cg?oc=5",
+        "title": "AEVEX Corp. Stock 12‑Month Price Target Raised to $23.1, Implies 52% Upside",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU0VfM3I0WUdIY2tkMEkzMmN0Q2Zlb2xjQU1LQUlCUmZsbDR4LTM0aXZxZGRaTnJqZnV6dUlTcU83NzhvTUhvdmMxb0c0V1lTdlliY19rOUQzSzRNVmJYUzJJV2s4S3g0MzQ0OXpfWmR6QXU1bTFWLXNabC1KTDdIMWVDWDUtaXRvSll4aHQtbUZhN3RGbk5qRnpvMkR2MlhrUlJwVUZsbmN3TFo3akF0QU5HS1Z0eUxfa3VaQjhUU2hGODZaWm10OWZxQk54Zw?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
@@ -925,14 +957,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Eli Lilly stock price target raised to $1,700 by TD Cowen after Innovation Day",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVlTRlNsalI4SW9OU3lyenFabXY0Sko5TzJxZTdpU0xMWlBSWUF3WXpDMy1hbzBwR1U2TXg1Z2U1MklvNlcxdnZLQWpPR2Zvb3lPclE2U3ItUG5XZ2FZU1JiMTE5RFlGbEt2RHlzXzZXSnFGR1BORTNKMGZfNFBVeUpwX0VOczlQUDZFbldPUU8xaXYydl9yUm1BcWNidzNXeldoQ05aaXlrV0t3ekxheTZ4WWo1WFNxbW1KcEJJb055ZVpvc3JjMmJ0M2FJaGY0SVE?oc=5",
+        "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Are Bullish on Top Technology Stocks: Box (BOX), Micron (MU)",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHRTVFpRQWl6WFU1Y3pvVmplTl9obmlsUzdsRXB0VG1fdWlGTVJ0TTFtdmJJaEdhUUFQRVQ0dnVtTXJWYm03c1M4MkpQTkliY3hBc0pTSE1XNDlDNG1NVlpfUTdnNHVSYkYxVklDb3R3TGd3MG05ZlRBeEhVY3JOdG11TzJVMkg4SWJVZmQzQmliV2s5bTJRYVNxMGxLX29SdFB0RzNXenhqUnp1bS1XLVJRM3VSSGhSNVltdDFnckc5OVRrSjRtNmltMHJ4em9FcENITFMxa1pZTWpEY1EteG9B?oc=5",
+        "title": "Eli Lilly stock price target raised to $1,700 by TD Cowen after Innovation Day",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVlTRlNsalI4SW9OU3lyenFabXY0Sko5TzJxZTdpU0xMWlBSWUF3WXpDMy1hbzBwR1U2TXg1Z2U1MklvNlcxdnZLQWpPR2Zvb3lPclE2U3ItUG5XZ2FZU1JiMTE5RFlGbEt2RHlzXzZXSnFGR1BORTNKMGZfNFBVeUpwX0VOczlQUDZFbldPUU8xaXYydl9yUm1BcWNidzNXeldoQ05aaXlrV0t3ekxheTZ4WWo1WFNxbW1KcEJJb055ZVpvc3JjMmJ0M2FJaGY0SVE?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
@@ -955,15 +987,21 @@
       },
       {
         "src": "US·Movers",
+        "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
+        "date": "Tue, 08 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
         "title": "U.S. Productivity Surges as Small Business Optimism Slips",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTNVam1TU0IwME05WldGUlFRN2F6UWlBSVZYVjNBeXhpTUlPY0pmQmUyMnZhRlRQaU44ZU02Mmw0eHVCSjRkcUJkM3RKbmxOanF5dkNRM094WWE2ZFMtM0ZSR2tNMTRoSWVoVlNGbWU2Vk5WZXlZZXlIUlpnQXNlOXRYb2QtWERWZFN1UQ?oc=5",
         "date": "Tue, 08 Dec 2026"
       },
       {
         "src": "US·Movers",
-        "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
-        "date": "Tue, 08 Dec 2026"
+        "title": "Netflix (NASDAQ: NFLX) Revenue Surges 13% Even As Viewing Hours Barely Budge, Co-CEO Signals More Growth Ahead",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzJ2N3BiWTdlRFVtRTlVaS01X0lvWmk1VmtzUm01TWJoMXNlbkxTd1Z5UktOT0EyYjM0UHBSYzIxX21CV2t5RkVtZlB5WVpUS3B0SUdreGJPcVlZSHdmUDdRX3dlVHZLWF9ONkFXeTE2WEZHcXdCWDV1OU1GNl9zUnVsRk5FS3VWTlN2MmlDZ3RQSVR5eDRwR3ZXQ2o5UklxR1lLMWhVWGlHel96a0oxUUdCNjZMQUdhbGFrNzhaU1QyZlNTdjA2MFAycEFzMF9DTVNKbFF2YTM0MnFUeDhCbEJLR2JXUDFkUGc?oc=5",
+        "date": "Wed, 09 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -1012,12 +1050,6 @@
         "title": "Alphabet (NASDAQ:GOOGL) Stock: Google Cloud Surges 103% as USD 0.22 Payout Nears Its December 7 Ex-Date",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSlYxNWZaWUxmWUxzVEd3MTdDaDM1bU1WVTVOVjZNbGhwRm5EY0gxb19sRXN0dEkzdERmY1hCbjZ0TThlV29iX3pwNV9jSWI5OGlSdVJELWNnUEZWUDhvRnhkNlhWVmlfUENFQ2tFN0M2WGNXc2NudGdOR2MyVXZxQXgzYjNHWlZURnNieGtHNV9qcmhLVldNVVF6OU9sMG1uclFsWmNnVDVoUktONm45bGlkVlczSnJoTWp4eXRrWU5ob2RiaVdNdExiLUZWWERES2Nj?oc=5",
         "date": "Mon, 07 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Dow Rebounds 300 Points, Cybersecurity Stocks Lead Gains, SpaceX Surges Over 5%",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVZETWdDREZ3NGJPdzUxYWhybWdWVHh1N2VwbkEwNGZuYmhlR3psS1NNcEpyMWJBS0RGNktBd3JpRm0tRkI4N1JxcnRHd3p4Zld0ZlFvTzBtOGhZT3JoT0VZbk1uUHdPMTBqVklYalo4UkUwVUFBVWxEc0RValluTlVYOUFFQlIxVHROWlRISXVVaWNqck9yajJWYVE5LVRWampNWjd1RzROTHFPMkpFTk5EVGdCdkl1TDBxeA?oc=5",
-        "date": "Tue, 08 Dec 2026"
       }
     ]
   },
@@ -5210,12 +5242,12 @@
       "pct": -1.65
     },
     "futNasdaq": {
-      "px": 26457.5,
-      "pct": -0.96
+      "px": 26444.25,
+      "pct": -1.01
     },
     "fxKrw": {
-      "px": 1320.91,
-      "pct": 0.21
+      "px": 1319.98,
+      "pct": 0.14
     }
   },
   "swing": [
