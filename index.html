@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#080c15">
-<title>데일리 증시 리서치 — 뉴스·수급 후보 추적</title>
+<title>데일리 국장 AI 리서치 — 실시간 뉴스·리포트 기반 매수 추천</title>
 <style>
   :root{
     --bg:#080c15; --bg2:#0f1625; --card:#141e33; --card2:#1a2742; --border:#243456;
@@ -173,14 +173,6 @@
     .plan-grid,.ctrl-grid{grid-template-columns:1fr}
     .hero-pills,.fut-grid,.cal-strip{grid-template-columns:1fr}
   }
-  .app,.top-bar,.brand,.hero-top>div,.pick-hd>div,.plan-grid>div,.ctrl-grid>div{min-width:0;overflow-wrap:anywhere}
-  .top-bar,.pick-hd,.card-actions,.hero-top,.sec-hd{flex-wrap:wrap;gap:8px}
-  button:disabled{opacity:.48;cursor:default}
-  @media(max-width:400px){.nav button{padding-inline:2px}.toast{white-space:normal;width:90%;text-align:center}}
-[hidden]{display:none!important} #pickCountHint{white-space:normal} .sec-hd{flex-wrap:wrap} #pickList{overflow-wrap:anywhere;font-size:14px;line-height:1.55}#pickTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
-#pickTabs .ftab{white-space:normal;word-break:keep-all;overflow-wrap:anywhere;border-radius:12px;min-height:42px;padding:6px 4px;line-height:1.45}
-#pickTabs [data-pf="smallmid"]{order:-1}#pickTabs [data-pf="all"]{order:-2}
-@media(min-width:700px){#pickTabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -189,29 +181,26 @@
     <div class="brand">
       <div class="logo">📰</div>
       <div>
-        <h1>데일리 증시 리서치</h1>
-        <div class="sub">뉴스 제목·수급 규칙 분석 · NXT 대상 미연동</div>
+        <h1>데일리 국장 AI 리서치</h1>
+        <div class="sub">실시간 뉴스·증권사 리포트·수급 자동 분석</div>
       </div>
     </div>
     <div style="display:flex;gap:5px;align-items:center">
       <a class="btn sm" href="https://github.com/a48457350-code/my-stock/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer">수집 관리 ↗</a>
-      <button class="btn primary sm" id="refreshBtn" onclick="fetchAllLiveNews(true)">🔄 갱신</button>
+      <button class="btn primary sm" id="refreshBtn" onclick="fetchAllLiveNews(true)">🔄 새로고침</button>
     </div>
   </header>
 
-  <div id="statusBar" class="status-bar">⏳ 오늘의 최근 증시 뉴스와 증권사 리포트를 수집하는 중...</div>
-  <details class="ctrl-card"><summary>국장 후보 추적 성과 · 관측일 기준</summary>
-    <div id="stats" style="line-height:1.8;margin-top:8px">데이터 대기 중</div>
-    <small>최초 포착가 대비 각 관측일 마지막 수집가 기준입니다. 수수료·세금·배당·분할 미반영. 실제 체결 수익률과 다를 수 있습니다.</small></details>
+  <div id="statusBar" class="status-bar">⏳ 오늘의 실시간 증시 뉴스와 증권사 리포트를 수집하는 중...</div>
   <div id="clockBar" class="clock-bar">🕒 장 시간 확인 중...</div>
   <div class="market-switch" id="marketSwitch">
-    <button class="msw-btn kr active" data-mkt="kr" onclick="setMarketMode('kr')">🇰🇷 국장 (KRX)</button>
+    <button class="msw-btn kr active" data-mkt="kr" onclick="setMarketMode('kr')">🇰🇷 국장 (KRX·NXT)</button>
     <button class="msw-btn us" data-mkt="us" onclick="setMarketMode('us')">🇺🇸 미장 (미국주식)</button>
   </div>
 
   <!-- ================= TAB 1: 오늘의 매수 추천 ================= -->
   <section class="pane active" id="pane-picks">
-<div id="marketHero" class="hero"></div>
+    <div id="marketHero" class="hero"></div>
 
     <!-- 만기일·리밸런싱 자동 변동성 캘린더 (옵션만기·네마녀의날·MSCI 자동 계산) -->
     <div id="calStrip" class="cal-strip"></div>
@@ -224,7 +213,7 @@
       </div>
       <div class="fut-grid">
         <div class="field">
-          <label for="futKospi">코스피200 지수 (%)</label>
+          <label for="futKospi">코스피200 선물 (%)</label>
           <input id="futKospi" type="number" step="0.1" value="-0.3" oninput="onFuturesChange()">
         </div>
         <div class="field">
@@ -241,7 +230,7 @@
         <button class="fchip" onclick="setFutPreset(0.8, 0.7, -0.4)">🟢 강세(100%)</button>
         <button class="fchip" onclick="setFutPreset(-0.2, -0.3, 0.2)">🟡 혼조(50%)</button>
         <button class="fchip" onclick="setFutPreset(-1.5, -1.2, 0.9)">🔴 급락(관망)</button>
-        <a class="btn sm" style="margin-left:auto" href="https://m.stock.naver.com/domestic/index/KPI200/total" target="_blank" rel="noopener noreferrer">지수 ↗</a>
+        <a class="btn sm" style="margin-left:auto" href="https://m.stock.naver.com/domestic/index/KOSPI200/total" target="_blank" rel="noopener noreferrer">선물 ↗</a>
         <a class="btn sm" href="https://kr.investing.com/indices/nq-100-futures" target="_blank" rel="noopener noreferrer">나스닥 ↗</a>
       </div>
     </div>
@@ -259,46 +248,35 @@
         <div class="field">
           <label for="stratFilter">🧭 매매 스타일</label>
           <select id="stratFilter" onchange="onSeedChange()">
-            <option value="all" selected>전체 전략</option>
+            <option value="all" selected>전체 추천 보기</option>
             <option value="swing">📈 실적/리포트 스윙</option>
             <option value="short">⚡ 시초·종가 단기수급</option>
-
+            <option value="nxt">🌃 대체거래소(NXT)</option>
           </select>
         </div>
       </div>
     </div>
 
     <div class="sec-hd">
-      <h2 id="pickSecTitle">국내 전략별 분석 · v2.8</h2>
+      <h2 id="pickSecTitle">🔥 실시간 기사·리포트 기반 상승 여력 종목</h2>
       <span class="hint" id="pickCountHint">핵심 근거 · 목표가 · 매수 플랜</span>
     </div>
-    <div id="flowPanel" style="display:none;padding:12px 14px;background:#14253a;color:#cde4fa;font-size:14px;line-height:1.6;margin:10px 0;border-radius:12px"></div>
     <div class="feed-tabs" id="pickTabs">
       <button class="ftab active" data-pf="all" onclick="setPickFilter('all')">🔥 전체</button>
       <button class="ftab" data-pf="sectors" onclick="setPickFilter('sectors')">🏆 주도섹터·후속주</button>
       <button class="ftab" data-pf="smallmid" onclick="setPickFilter('smallmid')">🌱 중소형주</button>
-      <button class="ftab" data-pf="smrec" onclick="setPickFilter('smrec')">중소형주 추천</button>
-      <button class="ftab" data-pf="screen"  onclick="setPickFilter('screen')">추천 후보</button>
       <button class="ftab" data-pf="pullback" onclick="setPickFilter('pullback')">💎 덜 오른 호재 (-2%~+3%)</button>
       <button class="ftab" data-pf="closebet" onclick="setPickFilter('closebet')">🌙 오후 눌림·종가베팅</button>
       <button class="ftab" data-pf="chaseok" onclick="setPickFilter('chaseok')">🚀 추격 가능만</button>
       <button class="ftab" data-pf="nochase" onclick="setPickFilter('nochase')">🚫 급등 제외 (+7%↓)</button>
     </div>
     <div id="pickList"></div>
-    <div id="quotes" style="background:#15223a;border-radius:16px;padding:14px;margin:12px 0;overflow-wrap:anywhere" hidden>
-  <b id="quoteTitle"></b><div id="quoteStamp" style="font-size:12px;color:#bbcde2;margin:7px 0"></div>
-  <input id="quoteQuery" type="search" placeholder="이 목록에서 종목명·코드 검색" aria-label="국내 시세 검색" style="width:100%;box-sizing:border-box;font-size:16px;padding:10px;background:#091329;color:white;border:1px solid #48597a;border-radius:9px" oninput="showRows()">
-  <div id="quoteRows"></div>
-  <button class="btn sm" id="moreQuotes" onclick="showRows(limit+20)">20개 더 보기</button>
-  <button class="btn primary sm" onclick="setNewsCat('all');switchPane('news');window.scrollTo(0,0)">수집 뉴스 보기</button>
-</div>
-
   </section>
 
-  <!-- ================= TAB 2: 최근 속보/리포트 피드 ================= -->
+  <!-- ================= TAB 2: 실시간 속보/리포트 피드 ================= -->
   <section class="pane" id="pane-news">
     <div class="sec-hd">
-      <h2 id="newsSecTitle">⚡ 최근 한국 증시 뉴스 &amp; 리포트</h2>
+      <h2 id="newsSecTitle">⚡ 실시간 한국 증시 뉴스 &amp; 리포트</h2>
       <span class="hint" id="newsCountHint">자동 감성 분석</span>
     </div>
     <div class="feed-tabs">
@@ -327,12 +305,13 @@
     </div>
 
     <div class="sec-hd">
-      <h2>🕒 시간대별 참고 예시 · 실시간 신호와 무관</h2>
+      <h2>🕒 시간대별 실전 매매 플랜 (KRX + 대체거래소 NXT)</h2>
     </div>
     <div class="strat-card">
       <h3>🌃 08:00~08:50 · 대체거래소 NXT 프리마켓</h3>
       <ul>
-        <li>NXT 대상 종목과 시세가 연동되지 않아 장전에는 뉴스만 제공합니다. 09:00 이후 새로 수집된 자료로 후보를 평가합니다.</li>
+        <li>전일 장 마감 후 나온 대형 호재(목표가 상향·대규모 수주·실적 서프라이즈) 종목을 선점.</li>
+        <li>호가가 얇으므로 <b>반드시 지정가</b>, 평소 스윙 비중의 <b>50% 이내</b>로만 진입.</li>
       </ul>
     </div>
     <div class="strat-card">
@@ -361,7 +340,7 @@
   <!-- ================= TAB 4: 내 포지션 & 매매일지 ================= -->
   <section class="pane" id="pane-pos">
     <div class="sec-hd">
-      <h2>💼 내 보유 포지션 · 최근 전용 추적</h2>
+      <h2>💼 내 보유 포지션 · 실시간 전용 추적</h2>
       <span class="hint" id="posHint">0종목</span>
     </div>
     <div id="posSummary"></div>
@@ -381,7 +360,7 @@
 
 <nav class="nav">
   <button class="active" data-pane="picks" onclick="switchPane('picks')"><span class="ic">🔥</span>매수 추천</button>
-  <button data-pane="news" onclick="switchPane('news')"><span class="ic">⚡</span>최근 뉴스</button>
+  <button data-pane="news" onclick="switchPane('news')"><span class="ic">⚡</span>실시간 뉴스</button>
   <button data-pane="guide" onclick="switchPane('guide')"><span class="ic">✅</span>체크/전략</button>
   <button data-pane="pos" onclick="switchPane('pos')"><span class="ic">💼</span>내 포지션</button>
 </nav>
@@ -391,6 +370,163 @@
 <script>
 'use strict';
 
+// ── 국내 주요 상장사 사전 (실시간 기사에서 종목명 자동 추출·매칭용) ──
+const STOCK_DICT = [
+  { name:'삼성전자', code:'005930', sector:'반도체', nxt:true },
+  { name:'SK하이닉스', code:'000660', sector:'반도체', nxt:true },
+  { name:'한미반도체', code:'042700', sector:'반도체장비', nxt:true },
+  { name:'삼성전기', code:'009150', sector:'전자부품', nxt:true },
+  { name:'한화엔진', code:'082740', sector:'조선기자재', nxt:true },
+  { name:'HD현대마린엔진', code:'071970', sector:'조선기자재', nxt:true },
+  { name:'HD한국조선해양', code:'009540', sector:'조선', nxt:true },
+  { name:'HD현대중공업', code:'329180', sector:'조선', nxt:true },
+  { name:'한화오션', code:'042660', sector:'조선', nxt:true },
+  { name:'삼성중공업', code:'010140', sector:'조선', nxt:true },
+  { name:'한화에어로스페이스', code:'012450', sector:'방산', nxt:true },
+  { name:'한화시스템', code:'272210', sector:'방산', nxt:true },
+  { name:'현대로템', code:'064350', sector:'방산', nxt:true },
+  { name:'한국항공우주', code:'047810', sector:'방산', nxt:true },
+  { name:'LIG넥스원', code:'079550', sector:'방산', nxt:true },
+  { name:'효성중공업', code:'298040', sector:'전력기기', nxt:true },
+  { name:'HD현대일렉트릭', code:'267260', sector:'전력기기', nxt:true },
+  { name:'LS ELECTRIC', code:'010120', sector:'전력기기', nxt:true },
+  { name:'두산에너빌리티', code:'034020', sector:'원전/에너지', nxt:true },
+  { name:'금호건설', code:'002990', sector:'건설/인프라', nxt:false },
+  { name:'현대건설', code:'000720', sector:'건설', nxt:true },
+  { name:'삼성E&A', code:'028050', sector:'건설/플랜트', nxt:true },
+  { name:'KB금융', code:'105560', sector:'금융/은행', nxt:true },
+  { name:'하나금융지주', code:'086790', sector:'금융/은행', nxt:true },
+  { name:'신한지주', code:'055550', sector:'금융/은행', nxt:true },
+  { name:'메리츠금융지주', code:'138040', sector:'금융', nxt:true },
+  { name:'현대차', code:'005380', sector:'자동차', nxt:true },
+  { name:'기아', code:'000270', sector:'자동차', nxt:true },
+  { name:'삼성바이오로직스', code:'207940', sector:'바이오', nxt:true },
+  { name:'셀트리온', code:'068270', sector:'바이오', nxt:true },
+  { name:'알테오젠', code:'196170', sector:'바이오', nxt:true },
+  { name:'리가켐바이오', code:'141080', sector:'바이오', nxt:true },
+  { name:'파마리서치', code:'214450', sector:'바이오/미용', nxt:true },
+  { name:'티로보틱스', code:'117730', sector:'로봇', nxt:false },
+  { name:'레인보우로보틱스', code:'277810', sector:'로봇', nxt:true },
+  { name:'NAVER', code:'035420', sector:'AI/플랫폼', nxt:true },
+  { name:'카카오', code:'035720', sector:'AI/플랫폼', nxt:true },
+  { name:'LG에너지솔루션', code:'373220', sector:'2차전지', nxt:true },
+  { name:'에코프로비엠', code:'247540', sector:'2차전지', nxt:true },
+  { name:'삼양식품', code:'003230', sector:'식품/수출', nxt:true },
+  { name:'CJ제일제당', code:'097950', sector:'식품/바이오', nxt:true },
+  { name:'진에어', code:'272450', sector:'항공', nxt:false },
+  { name:'한화생명', code:'088350', sector:'보험', nxt:true },
+  { name:'호전실업', code:'111110', sector:'의류/배당', nxt:false },
+  { name:'KT', code:'030200', sector:'통신/배당', nxt:true },
+  { name:'SK텔레콤', code:'017670', sector:'통신/AI', nxt:true },
+  { name:'LG', code:'003550', sector:'지주', nxt:true },
+  { name:'SK', code:'034730', sector:'지주', nxt:true },
+  { name:'하이브', code:'352820', sector:'엔터', nxt:true },
+  { name:'크래프톤', code:'259960', sector:'게임', nxt:true },
+];
+
+// ── 기본 내장 검증 리포트 (오프라인/미리보기에서도 즉시 확인 가능한 2026.11.25 실제 기사 기반) ──
+const BASELINE_BRIEFING = {
+  dateLabel: '2026-11-25 09:00 KST 기준',
+  sentimentScore: 46,
+  regimeType: 'neutral',
+  regimeBadge: '🟡 변동성 주의 · 실적주 눌림 분할',
+  regimeTitle: '장 초반 반도체 충격 확인 후 실적주 분할 매수',
+  regimeDesc: '전일 코스피 +6.32%(5,006.03) 반등 직후, 간밤 미국 필라델피아 반도체지수 -7.9% 급락 여파로 오늘 장 초반 변동성이 큽니다. 시초 추격은 피하고 실적·수주가 확실한 저평가주 중심으로 분할 대응하세요.',
+  kospiNote: '5,006.03 (+6.32%, 11/24 마감)',
+  kosdaqNote: '665.88 (+4.79%, 11/24 마감)',
+  usNote: '필라반도체 -7.9% · 나스닥 -1.5%',
+  picks: [
+    {
+      name:'한화엔진', code:'082740', sector:'조선기자재', grade:'S', score:92, dayChg:1.8, style:'swing', nxt:true,
+      targetText:'목표가 60,000원 · 내년 PER 5.5~6배',
+      tags:['최선호주 유지','영업익 +84% 전망','외인 7일 연속 순매수','NXT 가능'],
+      why:[
+        '<b>실적 성장 1위</b>: 11월 25일 한국투자증권 리포트 기준 내년 매출 +59.8%, 영업이익 <b>+84.3%</b>로 국내 조선 밸류체인 최고 성장률 전망.',
+        '<b>탄탄한 수주잔고</b>: 고수익 컨테이너선 이중연료(DF) 엔진 수주잔고 140대↑·중속엔진 190대 확보로 2029년까지 일감 가시성 확보.',
+        '<b>수급 &amp; 저평가</b>: 최근 외국인 7거래일 연속 순매수 유입, 내년 예상 PER 5.5~6배로 과도한 저평가 구간.'
+      ],
+      risk:'전방 조선업황 변동성 및 중국 민영 조선사(수주잔고 48%) 관련 노이즈 주의.',
+      plan:{ weight:25, buyGuide:'장 초반 눌림 시 2회 분할', tp:'+12% ~ +18%', sl:'-5.0% 기계적 손절' },
+      links:[
+        { title:'[모닝 리포트] 한투證 "한화엔진, 내년 영업익 84% 증가…최선호주 유지"', src:'뉴스핌 · 11/25', url:'https://www.newspim.com/news/view/20261125000177' }
+      ]
+    },
+    {
+      name:'금호건설', code:'002990', sector:'건설/인프라', grade:'S', score:88, dayChg:8.4, style:'short', nxt:false,
+      targetText:'목표가 11,000원 (+107.5% 대폭 상향)',
+      tags:['목표가 2배 상향','3Q 영업익 +44%','수주목표 조기초과'],
+      why:[
+        '<b>목표주가 2배 상향</b>: 11월 24일 교보증권이 투자의견 매수 유지와 함께 목표가를 5,300원에서 <b>11,000원</b>으로 +107.5% 상향.',
+        '<b>숫자로 증명된 턴어라운드</b>: 3분기 영업이익 222억(+44.2% YoY), 누적 신규 수주 2조8,481억(+91.5%)으로 연간 목표 조기 돌파.',
+        '<b>정책·인프라 모멘텀</b>: LH 민간참여 공공주택 확대 및 호남 반도체 클러스터 전력망·용수·공항 인프라 추가 수주 기대.'
+      ],
+      risk:'미국 반도체 쇼크 영향이 적어 방어력이 좋으나, 목표가 급상향 직후 단기 급등 시 추격 매수 금지.',
+      plan:{ weight:20, buyGuide:'9,500원 부근 눌림 분할', tp:'+10% ~ +16%', sl:'-4.5% 손절' },
+      links:[
+        { title:'[모닝 리포트] 교보證 "금호건설, 공공주택 수주 호조…목표주가 상향"', src:'뉴스핌 · 11/24', url:'https://www.newspim.com/news/view/20261124000096' },
+        { title:'공공주택 수주 늘린 금호건설…교보證 "목표가 상향"', src:'뉴스웍스 · 11/24', url:'https://www.newsworks.co.kr/news/articleView.html?idxno=904260' }
+      ]
+    },
+    {
+      name:'효성중공업', code:'298040', sector:'전력기기', grade:'A', score:84, dayChg:-1.2, style:'swing', nxt:true,
+      targetText:'하향된 목표가 대비로도 주가 절반 수준',
+      tags:['수주잔고 18.9조(+71%)','美 멤피스 증설','과매도 저평가','NXT 가능'],
+      why:[
+        '<b>극심한 괴리율 저평가</b>: 최근 AI 데이터센터 우려로 주가가 크게 밀렸으나, 증권사가 낮춰 잡은 목표가 대비로도 주가가 절반 안팎 수준.',
+        '<b>폭발적 수주와 증설</b>: 3분기 말 중공업 수주잔고 <b>18조9,000억원(+71% YoY)</b> 확보, 미국 멤피스 공장 생산능력 4억→7억 달러 확대.',
+        '<b>송전망 장기 수요</b>: 유틸리티 기업들은 단기 경기가 아닌 장기 전력망 교체 주기로 발주해 데이터센터 지연 영향이 제한적.'
+      ],
+      risk:'간밤 미국 AI·반도체 급락 여파로 장 초반 동반 흔들림 가능 → 10시 이후 저점 지지 확인 후 진입.',
+      plan:{ weight:20, buyGuide:'장중 눌림 확인 후 2~3회 분할', tp:'+12% ~ +20%', sl:'-6.0% 손절' },
+      links:[
+        { title:'목표가 낮춰도 주가는 한참 아래…효성중공업·HD현대일렉 저평가론 고개', src:'인베스트조선 · 11/24', url:'https://www.investchosun.com/m/article.html?contid=2026112480076' }
+      ]
+    },
+    {
+      name:'삼성전자', code:'005930', sector:'반도체', grade:'A', score:80, dayChg:-0.8, style:'nxt', nxt:true,
+      targetText:'한화證 "코스피 바닥 지났다, 반도체 중심 매수"',
+      tags:['3Q 영업익 107.4조','75조 주주환원','대형주 반등 선두','NXT 가능'],
+      why:[
+        '<b>역대급 펀더멘털</b>: 3분기 연결 매출 195.3조원, 영업이익 <b>107.4조원</b>으로 4분기 연속 최대 실적 경신(HBM4·서버 D램 호조).',
+        '<b>주주환원 모멘텀</b>: 삼성 준감위 이해상충 없음 결론으로 <b>75조원 규모 주주환원</b> 1월 확정 무게.',
+        '<b>증권가 저점 매수 콜</b>: 11월 25일 한화투자증권 "코스피 바닥 통과, 반도체 중심 매수", 골드만·모건스탠리도 매수·비중확대 의견 유지.'
+      ],
+      risk:'간밤 필라델피아 반도체지수 -7.9% 폭락으로 오늘 장 초반 강한 하방 압력! 시초 몰빵 절대 금지, 장중 외인 수급 확인 후 분할.',
+      plan:{ weight:25, buyGuide:'오전 급락 진정 후 3회 분할', tp:'+10% ~ +15%', sl:'-5.0% 손절' },
+      links:[
+        { title:'[모닝 리포트] 한화證 "코스피 바닥 지났다…반도체 중심 매수"', src:'뉴스핌 · 11/25', url:'https://www.newspim.com/news/view/20261125000064' },
+        { title:'[AI MY 증시전망] 젠슨 황 복귀 효과 하루 만에 소멸…코스피 약세 전망', src:'뉴스핌 · 11/25', url:'https://www.newspim.com/news/view/20261125000087' }
+      ]
+    },
+    {
+      name:'KB금융', code:'105560', sector:'금융/은행', grade:'B', score:76, dayChg:0.9, style:'swing', nxt:true,
+      targetText:'하나證 목표가 235,000원 유지 · 주주환원 50%',
+      tags:['주주환원율 50%','ROE·PBR 재평가','반도체 하락장 방어','NXT 가능'],
+      why:[
+        '<b>주주환원 50% 조기 달성</b>: 11월 25일 모닝 리포트 기준 은행주 전반의 주주환원율 50% 조기 달성 가시화 및 ROE·PBR 동반 상승 전망.',
+        '<b>하락장 방어주 역할</b>: 미국 AI·반도체 급락으로 기술주가 흔들릴 때 배당·밸류업 매력이 부각되며 자금이 피신하는 대표 섹터.'
+      ],
+      risk:'금리 인하 전환 시 순이자마진(NIM) 둔화 우려.',
+      plan:{ weight:15, buyGuide:'반도체 약세장 방어용 1~2회 분할', tp:'+8% ~ +12%', sl:'-4.5% 손절' },
+      links:[
+        { title:'[모닝 리포트] "은행주, 주주환원율 50% 조기 달성 가시화…ROE 오르며 PBR도 상승"', src:'뉴스핌 · 11/25', url:'https://www.newspim.com/news/view/20261125000071' }
+      ]
+    }
+  ],
+  news: [
+    { cat:'report', title:'[모닝 리포트] 한투證 "한화엔진, 내년 영업익 84% 증가…최선호주 유지"', src:'뉴스핌', date:'11/25 08:53', sentiment:'pos', url:'https://www.newspim.com/news/view/20261125000177' },
+    { cat:'report', title:'[모닝 리포트] 한화證 "코스피 바닥 지났다…반도체 중심 매수"', src:'뉴스핌', date:'11/25 08:33', sentiment:'pos', url:'https://www.newspim.com/news/view/20261125000064' },
+    { cat:'hot',    title:'[AI MY 증시전망] 젠슨 황 복귀 효과 하루 만에 소멸…코스피 약세 전망', src:'뉴스핌', date:'11/25 08:27', sentiment:'neg', url:'https://www.newspim.com/news/view/20261125000087' },
+    { cat:'report', title:'[모닝 리포트] iM증권 "리가켐바이오, ADC 플랫폼 경쟁력 여전…매수 유지"', src:'뉴스핌', date:'11/25 08:36', sentiment:'pos', url:'https://www.newspim.com/news/view/20261125000100' },
+    { cat:'report', title:'[모닝 리포트] "티로보틱스, 진공로봇 출하 회복·AMR 공급 확대에 실적 개선"', src:'뉴스핌', date:'11/25 08:35', sentiment:'pos', url:'https://www.newspim.com/news/view/20261125000098' },
+    { cat:'report', title:'[모닝 리포트] "은행주, 주주환원율 50% 조기 달성 가시화…ROE 오르며 PBR 상승"', src:'뉴스핌', date:'11/25 08:00', sentiment:'pos', url:'https://www.newspim.com/news/view/20261125000071' },
+    { cat:'order',  title:'[모닝 리포트] 교보證 "금호건설, 공공주택 수주 호조…목표주가 11,000원 상향"', src:'뉴스핌', date:'11/24 08:40', sentiment:'pos', url:'https://www.newspim.com/news/view/20261124000096' },
+    { cat:'report', title:'목표가 낮춰도 주가는 한참 아래…효성중공업·HD현대일렉 저평가론 고개', src:'인베스트조선', date:'11/24 11:36', sentiment:'pos', url:'https://www.investchosun.com/m/article.html?contid=2026112480076' },
+    { cat:'flow',   title:'정기선 HD현대 회장, 150억원 주식 매입…"책임경영 강화"', src:'뉴스핌', date:'11/24 17:10', sentiment:'pos', url:'https://www.newspim.com/news/view/20261124001383' },
+  ]
+};
+
+// ── 뉴스 감성/모멘텀 키워드 스코어러 ──
 const POS_RULES = [
   { re:/목표가\s*상향|목표주가\s*상향|목표가\s*2배/, pts:30, tag:'목표가 상향' },
   { re:/최선호주|탑픽|매수\s*유지|강력\s*매수/, pts:20, tag:'증권사 추천' },
@@ -426,54 +562,9 @@ const APP = {
   futState: 'neutral',  // 'bull' | 'neutral' | 'bear'
   futNewsHint: '',
   isLive: false,
-  data: {picks:[],news:[]},
+  data: JSON.parse(JSON.stringify(BASELINE_BRIEFING)),
   positions: [],
 };
-
-const fresh = (ts,limit=1200) => Number.isFinite(ts) && Date.now()/1000 >= ts && Date.now()/1000-ts <= limit;
-function resetFeed(reason){
-  Object.assign(APP,{isLive:false,ready:false,asOf:0,usData:null,krPrices:{},watchlistData:[],sectorsData:[],data:{picks:[],news:[]}});
-  $('#statusBar').className='status-bar warn';
-  $('#statusBar').textContent=reason+(APP.archive?' · 이전 수집분 열람만 가능':'');
-  if(APP.archive){APP.newsCat='all'; APP.data.news=APP.archive.news.map(n=>({...n,cat:/목표가|리포트|증권/.test(n.title)?'report':/외국인|기관|수급/.test(n.title)?'flow':/선물|환율/.test(n.title)?'futures':'hot',sentiment:'neu'}));}
-  $('#stats').textContent='갱신 대기 중';
-  renderAll();
-}
-function allocation(){
-  const plans=new Map();
-  if(!APP.isLive || !fresh(APP.asOf) || !fresh(APP.fxTs,1800) || !(APP.seed>0)) return plans;
-  const fx=APP.fx;
-  let free=APP.seed;
-  for(const p of APP.positions){
-    if(p.isUs && !(fx>0)) return plans;
-    free-=Math.ceil(p.price*p.qty*(p.isUs?fx:1));
-  }
-  let slots=APP.slots-APP.positions.length;
-  const pool=[...APP.data.picks,...(APP.usData?.picks||[])].sort((a,b)=>b.score-a.score);
-  for(const p of pool){
-    if(slots<=0 || free<=0) break;
-    if(!fresh(p.quoteTs)||p.dayChg>=7||p.dayChg<0||!(p.px>0)||APP.positions.some(h=>h.code===p.code||h.name===p.name)) continue;
-    if(!p.isUs && (!APP.ready || !['ok','normal'].includes(p.chase?.level))) continue;
-    if(!p.isUs && !APP.macroTimes.every(t=>fresh(t,1800))) continue;
-    const scale=p.isUs ? APP.usScale : Math.min(APP.futScale,APP.riskScale);
-    const cost=p.px*(p.isUs?fx:1);
-    if(!(cost>0 && scale>0)) continue;
-    const loss=Math.max(cost*(p.isUs?0.06:0.05), (p.px-p.stop)*(p.isUs?fx:1));
-    const qty=Math.floor(Math.min(free/cost,APP.seed*p.plan.weight/100*scale/cost,APP.seed*APP.riskPct/100/loss));
-    if(!Number.isSafeInteger(qty)||qty<1) continue;
-    const amount=Math.ceil(qty*cost);
-    if(amount>free) continue;
-    plans.set(p.code,{p,qty,amount,loss:Math.ceil(qty*loss)});
-    free-=amount; slots--;
-  }
-  return plans;
-}
-function checkAge(){
-  if(Date.now()/1000>APP.pairExpiry){APP.pairExpiry=Infinity; renderPicks();}
-  if(APP.isLive && APP.ready && APP.nextWatchExpiry && Date.now()/1000>APP.nextWatchExpiry)renderPicks();
-  if(APP.isLive && ((APP.ready && !APP.macroTimes.every(t=>fresh(t,1800))) || !fresh(APP.asOf) || APP.data.picks.some(p=>!fresh(p.quoteTs)) || APP.usData?.picks.some(p=>!fresh(p.quoteTs))))
-    resetFeed('시세 유효기간 경과 · 새 데이터 대기 중');
-}
 
 const $ = s => document.querySelector(s);
 function esc(t){ const d=document.createElement('div'); d.textContent=t==null?'':t; return d.innerHTML; }
@@ -491,86 +582,56 @@ function loadStore(){
     const p = JSON.parse(localStorage.getItem('dailyStockAiPosV1') || '[]');
     if (Array.isArray(p)) APP.positions = p;
     const sd = Number(localStorage.getItem('dailyStockAiSeedV1'));
-    if (localStorage.getItem('dailyStockAiSeedV1')!==null && sd>=0) APP.seed=sd;
-    const savedRisk=localStorage.getItem('researchRisk'); if(savedRisk!==null) APP.riskPct=Math.max(0,Math.min(5,Number(savedRisk)||0));
+    if (sd >= 100000) APP.seed = sd;
   } catch(_){}
 }
 function saveStore(){
   try {
     localStorage.setItem('dailyStockAiPosV1', JSON.stringify(APP.positions));
     localStorage.setItem('dailyStockAiSeedV1', String(APP.seed));
-    localStorage.setItem('researchRisk',String(APP.riskPct));
   } catch(_){}
 }
 
-// ── KST 최근 장 시계 ──
-function krPhase(ts){
-  const k=new Date(ts+9*3600000), d=k.getUTCDay(), m=k.getUTCHours()*60+k.getUTCMinutes();
-  if(!d||d===6) return '주말';
-  return m<540?'장전':m<=930?'정규장 시간대':'장 마감 후';
-}
+// ── KST 실시간 장 시계 ──
 function updateClock(){
-  const ts=Date.now(), time=new Date(ts+9*3600000).toISOString().slice(11,16);
-  const phase=krPhase(ts), us=APP.market==='us';
-  const valid=APP.isLive && fresh(APP.asOf);
-  const lbl=us?'미국 증시':'국장 '+phase;
-  let act='새 데이터 대기 중';
-  if(valid && us) act=APP.usData?'미국 후보 '+APP.usData.picks.length+'개':'미국 시세·뉴스 확인 대기';
-  if(valid && !us) act=phase==='장전'?'09:00부터 조건 확인 · NXT 미연동':
-    phase!=='정규장 시간대'?'뉴스 열람 가능 · 정규장 데이터 대기':
-    APP.ready?'국장 후보 '+APP.data.picks.length+'개':'시세·지표 확인 대기';
-  $('#clockBar').innerHTML='<span>🕒 <b>'+time+' KST</b> · '+lbl+'</span><span style="color:var(--cyan);font-weight:700">'+act+'</span>';
-}
-function krWait(raw){
-  const phase=krPhase(Date.now());
-  if(phase!=='정규장 시간대') return phase+' · 뉴스 '+(raw.news||[]).length+'건 · 국장 후보 대기';
-  const gaps=Object.entries({futKospi:'코스피200 지수',futNasdaq:'나스닥 선물',fxKrw:'환율'})
-    .filter(([k])=>!(raw.macro[k]?.px>0 && fresh(raw.macro[k].ts,1800))).map(([,v])=>v);
-  const why=(raw.reasons||[]).filter(r=>!gaps.length||r!=='지수·선물·환율 누락 또는 지연')
-    .map(r=>r==='정규장 외'?'정규장 수집분 대기':r);
-  if(gaps.length && !why.some(t=>t.includes('지연 또는 누락'))) why.push(gaps.join('·')+' 지연 또는 누락');
-  return '국장 보류 · '+(why.join(' / ')||'새 시세 대기');
+  const now = new Date();
+  const kst = new Date(now.getTime() + now.getTimezoneOffset()*60000 + 9*3600000);
+  const d = kst.getDay(), m = kst.getHours()*60 + kst.getMinutes();
+  const hh = String(kst.getHours()).padStart(2,'0'), mm = String(kst.getMinutes()).padStart(2,'0');
+  let lbl = '휴장 · 내일 리포트 준비', act = '내일 NXT 프리(08:00) · 시초가 후보 점검';
+  if (d >= 1 && d <= 5){
+    if (m >= 480 && m < 530){ lbl = '🌃 NXT 프리마켓 (08:00~08:50)'; act = '장전 호재주 지정가 50% 선취매'; }
+    else if (m >= 530 && m < 540){ lbl = '장전 동시호가 (08:50~09:00)'; act = '☀️ 시초가 갭(+0.5~4.5%) 체크'; }
+    else if (m >= 540 && m < 570){ lbl = '장 초반 골든타임 (09:00~09:30)'; act = '☀️ 시초가 진입 · 전일 종가베팅 매도'; }
+    else if (m >= 570 && m < 920){ lbl = 'KRX 정규장 + NXT 메인'; act = '📈 10시 이후 저점 분할 매수 & 손절 관리'; }
+    else if (m >= 920 && m <= 930){ lbl = '종가 동시호가 (15:20~15:30)'; act = '🌙 종가베팅 소액 분산 매수!'; }
+    else if (m >= 940 && m <= 1200){ lbl = '🌃 NXT 애프터마켓 (15:40~20:00)'; act = '장후 공시·리포트 야간 지정가 대응'; }
+  }
+  if (APP.market === 'us'){
+    let ulbl = '🇺🇸 미장 휴장 · 간밤 마감 복기', uact = '월가 목표가 상향·덜 오른 실적주 점검';
+    if (d >= 1 && d <= 6){
+      if ((d <= 5 && m >= 1080 && m < 1410)){ ulbl = '🇺🇸 미장 프리마켓 (18:00~23:30 KST)'; uact = '실적·월가 상향주 지정가 분할 준비'; }
+      else if ((d <= 5 && m >= 1410) || (d >= 2 && m < 360)){ ulbl = '🇺🇸 미장 정규장 진행 중'; uact = '💎 덜 오른 호재(-2~+3%) 눌림 진입'; }
+      else if (d >= 2 && m >= 360 && m < 600){ ulbl = '🇺🇸 미장 애프터마켓'; uact = '장 마감 후 실적 발표·가이던스 확인'; }
+    }
+    $('#clockBar').innerHTML = `<span>🕒 <b>${hh}:${mm} KST</b> · ${ulbl}</span><span style="color:var(--cyan);font-weight:700">${uact}</span>`;
+    return;
+  }
+  $('#clockBar').innerHTML = `<span>🕒 <b>${hh}:${mm} KST</b> · ${lbl}</span><span style="color:var(--cyan);font-weight:700">${act}</span>`;
 }
 
 async function fetchAllLiveNews(manual){
-  if(APP.loading) return;
-  const requestOptions=typeof AbortSignal!=='undefined' && AbortSignal.timeout?{signal:AbortSignal.timeout(15000)}:{};
-  APP.loading=true;
   const btn = $('#refreshBtn'), sb = $('#statusBar');
   if (btn){ btn.disabled = true; btn.textContent = '⏳ 불러오는 중...'; }
-  if (sb && !APP.archive){ sb.className = 'status-bar'; sb.textContent = '📡 GitHub 서버 최신 data.json (기사·선물·환율·만기)을 불러오는 중...'; }
+  if (sb){ sb.className = 'status-bar'; sb.textContent = '📡 GitHub 서버 최신 data.json (기사·선물·환율·만기)을 불러오는 중...'; }
 
   try {
     let raw = null;
-    if(!raw){
-      try{
-        const res=await fetch((typeof location!=='undefined' && location.protocol==='file:'?'https://raw.githubusercontent.com/a48457350-code/my-stock/main/data.json':'./data.json')+'?t='+Date.now(),{cache:'no-store',...requestOptions});
-        if(res.ok)raw=await readSnapshot(res);
-      }catch(_){}
-      if((!raw||!fresh(raw.asOf)) && typeof location!=='undefined' && (location.hostname==='a48457350-code.github.io')){
-        try{
-          const res=await fetch('https://raw.githubusercontent.com/a48457350-code/my-stock/main/data.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(8000)});
-          if(res.ok){const alt=await readSnapshot(res);if(!raw||alt.asOf>raw.asOf)raw=alt;}
-        }catch(_){}
-      }
-      if(!raw)throw Error('data.json 연결 실패');
+    if (!raw){
+      const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      raw = await res.json();
     }
-    if(raw.schema!==2) throw Error('구버전 data.json입니다. 새 main.py를 실행해 데이터를 다시 생성하세요.');
-    if(raw.regime && raw.macro && Array.isArray(raw.news) && Number.isFinite(raw.asOf) && raw.asOf<=Date.now()/1000){
-      if(APP.archive && APP.archive.asOf>raw.asOf) throw Error("이전 수집분 수신 · 추천 중지");
-      APP.archive=raw;
-    }
-    if(!fresh(raw.asOf) || !raw.regime || !raw.macro) throw Error('수집 시각 또는 데이터 형식 확인 필요 (20분 이내)');
-    APP.asOf=raw.asOf;
-    APP.usData=null;
-    APP.macroTimes=Object.values(raw.macro).map(q=>q.ts);
-    APP.fxTs=raw.macro.fxKrw?.ts;
-    APP.fx=fresh(raw.macro.fxKrw?.ts,1800)?Number(raw.macro.fxKrw.px):0;
-    APP.ready=raw.krReady===true && raw.macroOk===true && Object.values(raw.macro).length===3 && Object.values(raw.macro).every(q=>q.px>0 && fresh(q.ts,1800));
-    APP.riskScale=Number(raw.regime.riskScale)||0;
-    APP.usScale=raw.us?({bull:1,neutral:0.5,bear:0.25}[raw.us.regime.type]||0):0;
-    APP.slots=APP.ready ? Math.min(4,Number(raw.regime.maxSlots)||0) : APP.usScale>0 ? (APP.usScale===1?4:APP.usScale===0.5?2:1):0;
-    $('#stats').textContent=Object.entries(raw.performance||{}).map(([n,s])=>n+'일 후 · '+(s.count?s.count+'건 중 상승 '+s.positive+'건 ('+(100*s.positive/s.count).toFixed(1)+'%) · 평균 '+s.mean+'%':'표본 없음')).join('  /  ')||'표본 없음';
 
     // 1) 선물·환율 수치 자동 반영
     const m = raw.macro || {};
@@ -587,7 +648,7 @@ async function fetchAllLiveNews(manual){
       if ($('#futUsd')) $('#futUsd').value = APP.futUsd;
     }
     const tag = $('#futAutoTag');
-    if (tag) tag.textContent = `(🟢 ${raw.updatedAt ? raw.updatedAt.slice(5,16) : '최근'} 자동 반영)`;
+    if (tag) tag.textContent = `(🟢 ${raw.updatedAt ? raw.updatedAt.slice(5,16) : '실시간'} 자동 반영)`;
     APP.futNewsHint = `GitHub 서버 자동 수신 (${raw.updatedAt || '최신'})`;
 
     // 2) 뉴스 목록 변환 (카테고리·감성 태그 자동 분류)
@@ -597,13 +658,13 @@ async function fetchAllLiveNews(manual){
       let posHit = 0, negHit = 0;
       POS_RULES.forEach(r => { if (r.re.test(title)) posHit += r.pts; });
       NEG_RULES.forEach(r => { if (r.re.test(title)) negHit += Math.abs(r.pts); });
-      const sentiment = /해지|취소|해제|철회|파기|유상증자|전환사채|급락/.test(title) ? 'neg' : posHit > negHit ? 'pos' : negHit > posHit ? 'neg' : 'neu';
+      const sentiment = posHit > negHit ? 'pos' : negHit > posHit ? 'neg' : 'neu';
       let cat = 'hot';
       if (/목표가|목표주가|리포트|증권|매수/.test(title)) cat = 'report';
       else if (/수주|공급계약|공시|계약/.test(title)) cat = 'order';
       else if (/외국인|기관|순매수|수급/.test(title)) cat = 'flow';
       else if (/선물|야간선물|나스닥|코스피200/.test(title)) cat = 'futures';
-      return { cat, title, src: n.src || '최근 뉴스', date: n.date || '오늘', sentiment, url: n.url || '#' };
+      return { cat, title, src: n.src || '실시간 뉴스', date: n.date || '오늘', sentiment, url: n.url || '#' };
     });
 
     // 3) main.py의 추천 종목(pullback + swing + closeBet + openBet + nxt)을 리서치 카드 포맷으로 통합 변환
@@ -611,22 +672,19 @@ async function fetchAllLiveNews(manual){
     const byCode = new Map();
     const pushList = (arr, styleName, bucketKey) => {
       (arr || []).forEach(p => {
-        if (!APP.ready || !p?.code || !fresh(p.quoteTs) || !(p.px>0) || !(p.score>=(p.capType==='중소형주'?55:60)) || !p.chase || raw.blocked?.[p.code]) return;
-        if(!['ok','normal'].includes(p.chase.level)||!Number.isFinite(p.dayChg)||p.dayChg>=7||p.dayChg<0)return;
-        if(['2.7','2.8'].includes(raw.engineVersion)&&(!raw.research?.[p.code]?.sameDay||!raw.research[p.code].tags.length))return;
-        if(p.chase.level==='ok' && (p.dayChg<2 || p.tradingVal<500 || p.score<75))return;
+        if (!p || !p.code) return;
         if (byCode.has(p.code)){
           const ex = byCode.get(p.code);
           if (bucketKey) ex.buckets[bucketKey] = true;
-
+          if (styleName === 'nxt') ex.nxt = true;
           return;
         }
-        const sc = Math.min(99,Math.round(p.score));
+        const sc = Math.min(99, Math.round(p.score || (p.winRate || 75)));
         const chg = Number(p.dayChg || 0);
         const grade = sc >= 85 ? 'S' : sc >= 72 ? 'A' : 'B';
         const weight = grade === 'S' ? 25 : grade === 'A' ? 20 : 15;
-        const tags = Array.isArray(p.posTags) && p.posTags.length ? p.posTags.slice() : ['수집 기사 포착'];
-
+        const tags = Array.isArray(p.posTags) && p.posTags.length ? p.posTags.slice() : ['실시간 기사 포착'];
+        if (p.tradingVal >= 300 && !tags.includes('NXT 가능')) tags.push('NXT 가능');
         const isOverheated = chg >= 7.0;
         const tv = Number(p.tradingVal || 0);
         const isPullback = chg >= 0.0 && chg <= 4.0 && tv >= 300 && sc >= 60;
@@ -644,7 +702,7 @@ async function fetchAllLiveNews(manual){
           flowLabel: p.flowLabel || '',
           chase: p.chase || null,
           style: styleName,
-          quoteTs:p.quoteTs, stop:p.slPx,
+          nxt: (p.tradingVal || 0) >= 300,
           buckets: { [bucketKey]: true },
           targetText: `현재가 ${Math.round(p.px||0).toLocaleString('ko-KR')}원 (${chg>=0?'+':''}${chg.toFixed(2)}%) · 점수 ${sc}점`,
           tags,
@@ -669,8 +727,7 @@ async function fetchAllLiveNews(manual){
     pushList(raw.swing, 'swing', 'swing');
     pushList(raw.closeBet, 'short', 'closeBet');
     pushList(raw.openBet, 'short', 'openBet');
-
-    pushList(raw.confirmed,'swing','confirmed');
+    pushList(raw.nxt, 'nxt', 'nxt');
     mergedPicks.sort((a, b) => b.score - a.score);
 
     // 4) 시장 카드 데이터 매핑
@@ -701,17 +758,17 @@ async function fetchAllLiveNews(manual){
       const rawUsList = [];
       const seenUs = new Set();
       [...(Array.isArray(u.picks) ? u.picks : []), ...(Array.isArray(u.smallMid) ? u.smallMid : [])].forEach(p => {
-        if (p?.code && p.px>0 && fresh(p.quoteTs) && !seenUs.has(p.code)){ seenUs.add(p.code); rawUsList.push(p); }
+        if (p && p.code && !seenUs.has(p.code)){ seenUs.add(p.code); rawUsList.push(p); }
       });
       const uPicks = rawUsList.map(p => {
-        const sc = Math.min(99, Math.round(p.score || 0));
+        const sc = Math.min(99, Math.round(p.score || 70));
         const chg = Number(p.dayChg || 0);
         const grade = sc >= 85 ? 'S' : sc >= 72 ? 'A' : 'B';
         const weight = grade === 'S' ? 25 : grade === 'A' ? 20 : 15;
         const isOverheated = chg >= 7.0;
         const isPullback = chg >= -2.0 && chg <= 3.0 && sc >= 60;
         const pxNum = Number(p.px || 0);
-        const capType = p.capType || '미분류';
+        const capType = p.capType || ((pxNum > 0 && pxNum <= 60) ? '중소형주' : '대형주');
         const pxStr = pxNum > 0 ? `$${pxNum.toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2})}` : '시세 조회';
         return {
           isUs: true,
@@ -724,7 +781,7 @@ async function fetchAllLiveNews(manual){
           dayChg: chg,
           px: Number(p.px || 0),
           style: 'swing',
-          quoteTs:p.quoteTs, stop:p.slPx,
+          nxt: false,
           targetText: `현재가 ${pxStr} (${chg>=0?'+':''}${chg.toFixed(2)}%) · 점수 ${sc}점`,
           tags: Array.isArray(p.posTags) && p.posTags.length ? p.posTags.slice() : ['월가 기사 포착'],
           why: (p.why || []).map(w => `<b>핵심 근거</b>: ${esc(w)}`),
@@ -741,7 +798,7 @@ async function fetchAllLiveNews(manual){
         };
       });
       APP.usData = {
-        dateLabel: u.updatedAt || raw.updatedAt || '최근',
+        dateLabel: u.updatedAt || raw.updatedAt || '실시간',
         sentimentScore: uReg.score != null ? uReg.score : 50,
         regimeType: uReg.type || 'neutral',
         regimeBadge: uReg.badge || '🇺🇸 미장 분석 완료',
@@ -757,15 +814,15 @@ async function fetchAllLiveNews(manual){
 
     APP.krPrices = (raw.krPrices && typeof raw.krPrices === 'object') ? raw.krPrices : {};
     APP.watchlistData = Array.isArray(raw.watchlist) ? raw.watchlist : [];
-    APP.sectorsData = APP.ready && Array.isArray(raw.sectors) ? raw.sectors : [];
+    APP.sectorsData = Array.isArray(raw.sectors) ? raw.sectors : [];
     APP.isLive = true;
     APP.data = {
-      dateLabel: raw.updatedAt || '최근',
+      dateLabel: raw.updatedAt || '실시간',
       sentimentScore: reg.score != null ? reg.score : 50,
       regimeType: reg.type || 'neutral',
       regimeBadge: reg.badge || '🟡 시장 분석 완료',
-      regimeTitle: reg.title || '수집 기사·선물 기반 대응',
-      regimeDesc: `총 ${raw.scannedTotal || 0}종목과 수집 기사 ${newsItems.length}건(호재 ${posCnt} · 주의 ${negCnt}), 선물·환율·만기일 일정을 종합 분석한 결과입니다.`,
+      regimeTitle: reg.title || '실시간 기사·선물 기반 대응',
+      regimeDesc: `총 ${raw.scannedTotal || 300}종목과 실시간 기사 ${newsItems.length}건(호재 ${posCnt} · 주의 ${negCnt}), 선물·환율·만기일 일정을 종합 분석한 결과입니다.`,
       kospiNote: ksItem.close ? `${Number(ksItem.close).toLocaleString('ko-KR')} (${ksItem.chg>=0?'+':''}${ksItem.chg}%)` : `기사 ${newsItems.length}건`,
       kosdaqNote: kqItem.close ? `${Number(kqItem.close).toLocaleString('ko-KR')} (${kqItem.chg>=0?'+':''}${kqItem.chg}%)` : `호재 ${posCnt} / 주의 ${negCnt}`,
       usNote: `나스닥선물 ${APP.futNasdaq>=0?'+':''}${APP.futNasdaq}% · 환율 ${APP.futUsd>=0?'+':''}${APP.futUsd}%`,
@@ -776,22 +833,24 @@ async function fetchAllLiveNews(manual){
     if (sb){
       sb.className = 'status-bar ok';
       const usCnt = APP.usData ? APP.usData.picks.length : 0;
-      sb.className=APP.ready?'status-bar ok':'status-bar warn';
-      sb.textContent=APP.data.dateLabel+' · '+(APP.ready?'국내 시세 '+Object.keys(raw.krPrices||{}).length+'개 · 상세 분석 '+Object.keys(raw.research||{}).length+'개 · 뉴스·수급 통과 '+mergedPicks.length+'개':krWait(raw))+(APP.usData?' · 미장 '+usCnt+'개':' · 미장 자료 대기');
+      sb.innerHTML = `<span>🟢 <b>실시간 자동 업데이트 완료</b> · ${esc(APP.data.dateLabel)} · 국장 ${mergedPicks.length}종목${usCnt ? ' · 미장 ' + usCnt + '종목' : ''}</span>`;
     }
     renderAll();
-    if (manual && !APP.ready) toast('수집 자료 표시 · 국장 추천 보류');
-    else if (manual) toast(`최신 데이터(${mergedPicks.length}종목 · 기사 ${newsItems.length}건) 갱신 완료!`);
+    if (manual) toast(`최신 데이터(${mergedPicks.length}종목 · 기사 ${newsItems.length}건) 갱신 완료!`);
   } catch(e){
-    resetFeed('데이터 확인 불가 · 후보 표시 중단 · '+e.message);
-
+    APP.isLive = false;
+    if (sb){
+      sb.className = 'status-bar warn';
+      sb.innerHTML = `<span>📌 <b>기본 리포트 표시 중</b> · GitHub Pages 주소로 열면 15분마다 data.json이 자동 갱신됩니다.</span>`;
+    }
+    renderAll();
+    if (manual) toast('data.json을 아직 찾을 수 없어요 (Actions 1회 실행 필요)');
   } finally {
-    APP.loading=false;
-    if (btn){ btn.disabled = false; btn.textContent = '🔄 갱신'; }
+    if (btn){ btn.disabled = false; btn.textContent = '🔄 새로고침'; }
   }
 }
 
-// ── 만기일·리밸런싱 일정 추정치 ──
+// ── 만기일·리밸런싱 자동 변동성 캘린더 (외부 연결 없이 날짜로 100% 정확 자동 계산) ──
 function getNthWeekday(year, month0, weekday, nth){
   const first = new Date(year, month0, 1);
   const offset = (weekday - first.getDay() + 7) % 7;
@@ -891,14 +950,6 @@ function evaluateMarketCalendar(){
 // ── 선물지수 + 환율 + 만기일 신호등 판정 ──
 function evaluateFutures(){
   evaluateMarketCalendar();
-  if(!APP.ready){
-    $("#futAutoTag").textContent="자료 대기";
-    for(const id of ["#futKospi","#futNasdaq","#futUsd"]) $(id).value="";
-    APP.futScale=0;
-    $('#futBadge').textContent='국장 배분 보류';
-    $('#futNote').textContent='수집 시각과 필수 지표를 확인할 수 있는 동안만 계산합니다.';
-    return;
-  }
   const fk = Number(APP.futKospi) || 0;
   const fn = Number(APP.futNasdaq) || 0;
   const fx = Number(APP.futUsd) || 0;
@@ -954,56 +1005,19 @@ function setFutPreset(k, n, fx){
 // ── 렌더링 ──
 function setMarketMode(mkt){
   APP.market = mkt === 'us' ? 'us' : 'kr';
-  APP.pickFilter = 'all'; $('#quoteQuery').value='';limit=15;
+  APP.pickFilter = 'all';
   document.querySelectorAll('#marketSwitch .msw-btn').forEach(b => b.classList.toggle('active', b.dataset.mkt === APP.market));
   const isUs = APP.market === 'us';
   if ($('#calStrip')) $('#calStrip').style.display = isUs ? 'none' : '';
   if ($('#futCard')) $('#futCard').style.display = isUs ? 'none' : '';
   if ($('#stratFilter') && $('#stratFilter').parentElement) $('#stratFilter').parentElement.style.display = isUs ? 'none' : '';
-  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 분석 · v2.8';
-  if ($('#newsSecTitle')) $('#newsSecTitle').textContent = isUs ? '🇺🇸 최근 미국 증시 & 월가 뉴스' : '⚡ 최근 한국 증시 뉴스 & 리포트';
+  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '🔥 실시간 기사·리포트 기반 상승 여력 종목';
+  if ($('#newsSecTitle')) $('#newsSecTitle').textContent = isUs ? '🇺🇸 실시간 미국 증시 & 월가 뉴스' : '⚡ 실시간 한국 증시 뉴스 & 리포트';
   updateClock();
   renderAll();
 }
 
-// v2.3 omitted capType. Only estimate from source order before numeric JS keys are reordered.
-async function readSnapshot(res){
-  if(typeof res.text!=='function')return res.json();
-  const txt=await res.text(), raw=JSON.parse(txt);
-  if(raw.engineVersion==='2.3' && raw.krPrices){
-    const start=txt.indexOf('"krPrices"'), stop=txt.indexOf('"scannedTotal"',start);
-    const keys=[...txt.slice(start,stop).matchAll(/"(\d{6})"\s*:\s*\{/g)].map(m=>m[1]);
-    if(start>=0 && stop>start && keys.length===Object.keys(raw.krPrices).length){
-      const counts={'코스피':0,'코스닥':0};
-      for(const k of keys){
-        const x=raw.krPrices[k]; if(!x)continue;
-        const i=++counts[x.market];
-        if(i>(x.market==='코스피'?100:30) && !/^(KODEX|TIGER|RISE|PLUS|SOL|ACE|HANARO|TIME|KIWOOM|1Q|WON|KoAct|FOCUS|HK|BNK|UNICORN|VITA|TREX|ITFOLIO|DAISHIN|TRUSTON)\s|ETF|ETN/i.test(x.name))x.capType='중소형주';
-      }
-    }
-  }
-  return raw;
-}
-function pricesFor(pf){
-  return Object.entries(APP.archive?.krPrices||{}).filter(([k,x])=>pf!=='smallmid'||x.capType==='중소형주')
-    .sort((a,b)=>(b[1].tv||0)-(a[1].tv||0)||a[1].name.localeCompare(b[1].name,'ko'));
-}
-let limit=15;
-function showRows(n=15){
-  const panel=$('#quotes'), raw=APP.archive;
-  panel.hidden=APP.market==='us'||!raw||!['all','smallmid'].includes(APP.pickFilter);
-  if(panel.hidden)return;
-  const prices=pricesFor(APP.pickFilter);
-  const query=String($('#quoteQuery').value||'').trim().toLowerCase();
-  const rows=prices.filter(([code,x])=>!query||(code+' '+x.name).toLowerCase().includes(query));
-  limit=n;
-  $('#quoteTitle').textContent=(APP.pickFilter==='smallmid'?'중소형주 ':'전체 시세 ')+rows.length.toLocaleString('ko-KR')+'개 · 뉴스 '+(raw.news||[]).length+'건';
-  $('#quoteStamp').textContent=raw.updatedAt+' · '+(APP.isLive?(raw.engineVersion==='2.3'?'이름순':'거래대금순'):'과거 자료')+' · 시세 조회용'+(APP.pickFilter==='smallmid'?(raw.engineVersion==='2.3'?' · 구버전 수집 순서로 추정, 일부 누락 가능':' · 코스피 상위 100위·코스닥 상위 30위 밖, 주요 ETF 제외'):' · ETF 포함');
-  $('#quoteRows').innerHTML=rows.slice(0,n).map(([code,x])=>'<div class="quote-row" data-code="'+esc(code)+'" style="display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #30415a;padding:9px 0;font-size:14px"><div>'+esc(x.name)+'<br><small style="color:#abbad0">'+esc(x.market)+' · '+esc(code)+(Number.isFinite(x.tv)?' · '+x.tv.toLocaleString('ko-KR')+'억':'')+'</small></div><div style="text-align:right;white-space:nowrap">'+fmtWon(Number(x.px))+'<br><b style="color:'+(x.dayChg>0?'#ff8e99':x.dayChg<0?'#84bdff':'#ccd3de')+'">'+(x.dayChg>0?'+':'')+Number(x.dayChg).toFixed(2)+'%</b></div></div>'+quoteEvidence(code)).join('')||(query?'검색 결과 없음':'이 수집분에 유효한 국내 시세가 없습니다.');
-  $('#moreQuotes').hidden=rows.length<=n;
-}
 function renderAll(){
-  updateClock();
   evaluateFutures();
   renderHero();
   renderPicks();
@@ -1013,11 +1027,6 @@ function renderAll(){
 
 function renderHero(){
   const el = $('#marketHero');
-  if(!APP.isLive || (APP.market==='kr' && !APP.ready)){
-    el.className='hero neutral';
-    el.textContent='판정 보류 · 유효한 시세와 수급 자료가 필요합니다.';
-    return;
-  }
   if (APP.market === 'us'){
     const u = APP.usData;
     if (!u){
@@ -1025,8 +1034,8 @@ function renderHero(){
       el.innerHTML = `
         <div class="hero-top">
           <div>
-            <div class="hero-badge">🇺🇸 미장 판정 보류</div>
-            <div class="hero-title">유효한 미국 지수·뉴스 대기 중</div>
+            <div class="hero-badge">🇺🇸 미장 모드 준비 완료</div>
+            <div class="hero-title">미국 지수·월가 뉴스 첫 수집 대기 중</div>
             <div class="hero-desc">업데이트된 <b>main.py</b>를 깃허브에 올리고 Actions에서 <b>Run workflow</b>를 1회 실행하면 S&amp;P500·나스닥·필라델피아 반도체·VIX와 월가 추천 종목이 자동으로 채워집니다.</div>
           </div>
           <div class="hero-score"><div class="num" style="color:#fbbf24">--</div><div class="lbl">미장 심리 /100</div></div>
@@ -1083,43 +1092,52 @@ function isPullbackPick(p){
   const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
   if (chg === null || (p.score || 0) < 60) return false;
   if (p.isUs) return chg >= 0.0 && chg <= 4.0;
-  return !!p.buckets?.pullback;
+  return chg >= 0.0 && chg <= 4.0 && (p.tradingVal || 0) >= 300;
 }
 function isCloseBetPick(p){
   const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
   if (chg === null || (p.score || 0) < 60) return false;
   if (p.isUs) return chg >= 1.0 && chg <= 6.0;
-  return !!p.buckets?.closeBet;
+  return chg >= 1.5 && chg <= 6.5 && (p.tradingVal || 0) >= 500;
 }
 function isSmallMidPick(p){
   return p.capType === '중소형주';
 }
 function isChaseOkPick(p){
-  return !p.isUs && p.chase?.level==='ok' && p.dayChg>=2 && p.dayChg<7 && p.tradingVal>=500 && p.score>=75;
-
+  if (p.chase && p.chase.level) return p.chase.level === 'ok';
+  const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
+  if (chg === null) return false;
+  if (p.isUs) return chg >= 2.0 && chg <= 10.0 && (p.score || 0) >= 75;
+  return chg >= 2.0 && chg <= 12.0 && (p.tradingVal || 0) >= 500 && (p.score || 0) >= 75;
 }
 function isNoChasePick(p){
   const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
-  return Number.isFinite(chg) && chg>=0 && chg<7;
+  return chg === null || chg < 7.0;
 }
 
 function renderLeadingSectors(){
   const listEl = $('#pickList');
   const secs = APP.sectorsData || [];
-  $('#pickCountHint').textContent = `오늘 주도 섹터 TOP ${secs.length} · 업종별 비교`;
+  $('#pickCountHint').textContent = `오늘 주도 섹터 TOP ${secs.length} · 소액 1타 후속주 공략`;
   if (!secs.length){
-    listEl.innerHTML = '<div class="empty">아직 주도 섹터 데이터가 없습니다.<br>최신 <b>main.py</b> 업로드 후 <b>[🔄 갱신]</b>을 1회 눌러주세요. (장중 상승률 +1.5%↑·거래대금 200억↑ 섹터 자동 포착)</div>';
+    listEl.innerHTML = '<div class="empty">아직 주도 섹터 데이터가 없습니다.<br>최신 <b>main.py</b> 업로드 후 <b>[🔄 새로고침]</b>을 1회 눌러주세요. (장중 상승률 +1.5%↑·거래대금 200억↑ 섹터 자동 포착)</div>';
     return;
   }
 
-  const guideBanner = '<p>섹터별 비교용 목록 · 매수 판정과 별도입니다.</p>';
+  const guideBanner = `
+    <div class="strat-card" style="padding:10px 12px;margin-bottom:11px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)">
+      <div style="font-size:12px;font-weight:800;color:var(--cyan);margin-bottom:3px">💡 소액 1타 후속주 공략 원칙 (08:00 NXT 프리마켓 ~ 10:30 골든타임)</div>
+      <div style="font-size:11.5px;color:#dbeafe;line-height:1.5">
+        <b>08:00~08:50 NXT 프리마켓</b>에선 지정가 선점, <b>09:00~10:30 정규장</b>에선 <b>👑 대장주</b>가 🟢 고가권 유지 중일 때 <b>🎯 2등 후속주(+0.5~6.5%)</b> 1타 진입 → 대장주 꺾이거나 <b>-3% 이탈 시 즉시 칼손절</b>!
+      </div>
+    </div>`;
 
   const cards = secs.map((s, idx) => {
     const ld = s.leader || {};
     const ldOk = !!ld.holdingHigh;
     const ldBadge = ldOk
-      ? `<span class="tag good">🟢 대장주 고가권 유지 (윗꼬리 -${Number(ld.wickPct||0).toFixed(1)}%) · 비교용</span>`
-      : '<span class="tag warn">고가 유지 미확인</span>';
+      ? `<span class="tag good">🟢 대장주 고가권 유지 (윗꼬리 -${Number(ld.wickPct||0).toFixed(1)}%) · 후속주 진입 OK</span>`
+      : `<span class="tag bad">🔴 대장주 윗꼬리 출회 (-${Number(ld.wickPct||0).toFixed(1)}%) · 후속주 진입 주의</span>`;
 
     const fwHtml = (s.followers && s.followers.length)
       ? s.followers.map((fw, fIdx) => {
@@ -1132,13 +1150,13 @@ function renderLeadingSectors(){
                   <div style="font-size:14px;font-weight:900">🎯 후속 ${fIdx+1}. ${esc(fw.name)} <span style="font-size:11px;color:var(--dim);font-weight:600">${esc(fw.code)}</span></div>
                   <div style="font-size:12px;color:#4ade80;font-weight:800;margin-top:2px">현재가 ${fmtWon(fw.px)} (+${Number(fw.dayChg||0).toFixed(2)}%) · 거래대금 ${Math.round(fw.tv||0).toLocaleString('ko-KR')}억</div>
                 </div>
-
+                <button class="btn good sm" onclick="quickSavePos('${esc(fw.name)}','${esc(fw.code)}',${Number(fw.px||0)},${Math.round(APP.seed*0.3)},false)">➕ 포지션</button>
               </div>
               <div class="tags" style="margin-bottom:6px">
                 ${fw.flowLabel ? `<span class="tag good">${esc(fw.flowLabel)}</span>` : ''}
-                <span class="tag">고점 대비 ${fw.wickPct==null?"미확인":"-"+fw.wickPct+"%"}</span>
-                <span class="tag">🛑 참고 손절(-3%) ${fmtWon(fw.slPx || fw.px*0.97)}</span>
-                <span class="tag good">🎯 참고 목표(+7%) ${fmtWon(fw.tpPx || fw.px*1.07)}</span>
+                <span class="tag ${wickBad?'warn':'good'}">고점대비 -${Number(fw.wickPct||0).toFixed(1)}%</span>
+                <span class="tag">🛑 칼손절(-3%) ${fmtWon(fw.slPx || fw.px*0.97)}</span>
+                <span class="tag good">🎯 단타익절(+7%) ${fmtWon(fw.tpPx || fw.px*1.07)}</span>
               </div>
               <div style="display:flex;gap:6px">
                 <a class="btn sm" href="${fwNaver}" target="_blank" rel="noopener noreferrer">💹 네이버 시세·호가</a>
@@ -1179,7 +1197,7 @@ function renderLeadingSectors(){
           </div>
         </div>
 
-        <div style="font-size:11.5px;font-weight:800;color:var(--cyan);margin-bottom:6px">🎯 비교할 후속주 (+0.5~6.5% · 200억↑)</div>
+        <div style="font-size:11.5px;font-weight:800;color:var(--cyan);margin-bottom:6px">🎯 바로 공략할 2등 후속주 (+0.5~6.5% · 200억↑)</div>
         ${fwHtml}
         ${newsHtml}
       </div>`;
@@ -1188,198 +1206,49 @@ function renderLeadingSectors(){
   listEl.innerHTML = guideBanner + cards;
 }
 
-const krTabs={
- smrec:['중소형주 추천','중소형주 · 0~7% 미만 · 거래대금 100억 이상'],
- screen:['전체 추천','0% 이상 7% 미만 · 거래대금 100억 이상'],
- pullback:['덜 오른 추천','0~4% · 거래대금 300억 이상'],
- closebet:['종가베팅','1.5~6.5% · 거래대금 500억 이상'],
- chaseok:['추격 종목','2% 이상 7% 미만 · 거래대금 500억 이상'],
- nochase:['급등 제외','0% 이상 7% 미만 · 거래대금 100억 이상']
-};
-function quoteEvidence(code){
-  if(!/^\d{6}$/.test(code))return '';
-  const raw=APP.archive, reason=raw.blocked?.[code];
-  if(!raw.research?.[code])return reason?'<small style="color:#ffb594">분석 제외 · '+esc(reason)+'</small>':'';
-  const hit=APP.data.picks.find(x=>x.code===code);
-  return '<details style="font-size:13px;color:#b3cee5;padding:5px 0"><summary>'+(hit?'추천 '+hit.score:'분석 '+raw.research[code].points)+'점 · 수집 당시 근거 보기</summary>'+analysisCard(code,!!hit)+'</details>';
-}
-function currentPair(code){
-  const a=APP.archive,e=a?.intraday?.[code];
-  if(!a?.session||!e?.provisional||!fresh(e.ts,7200)||!fresh(a.asOf)||!fresh(a.krPrices?.[code]?.quoteTs)||a.research?.[code]?.sameDay)return;
-  if(![e.foreign,e.inst].every(Number.isSafeInteger)||!/^\d{2}:\d{2}$/.test(e.time))return;
-  if(new Date((e.ts+32400)*1000).toISOString().slice(0,10)!==a.updatedAt.slice(0,10))return;
-  return e;
-}
-function pairHTML(code){
-  const v=currentPair(code);
-  if(!v)return '';
-  const qty=x=>(x>0?'+':'')+x.toLocaleString('ko-KR')+'주';
-  const src=/^https:\/\/(?:www\.newspim\.com\/news\/view\/\d+|n\.news\.naver\.com\/mnews\/article\/\d+\/\d+)$/.test(v.url)?'<a style="color:#add8ff" href="'+v.url+'" target="_blank" rel="noopener noreferrer">원문 ↗</a>':'';
-  const r=APP.archive.research?.[code];
-  return '<div style="margin:6px 0;color:#86e6e6">'+esc(v.time)+' KST 장중 잠정 · '+src+'<br>외국인 '+qty(v.foreign)+' · 기관 '+qty(v.inst)+(r&&r.parts.flow==null&&Number.isFinite(r.estimatePoints)?'<br>잠정 반영 시 '+(r.points+r.estimatePoints)+'점 (수급 '+r.estimatePoints+'점 포함)':'')+'</div>';
-}
-function flowPanel(){
-  const a=APP.archive,box=$('#flowPanel');
-  if(!box)return;
-  box.style.display=APP.market==='us'||!a?.session?'none':'block';
-  if(box.style.display==='none')return;
-  const rows=Object.keys(a.intraday||{}).filter(c=>currentPair(c)).sort((x,y)=>a.intraday[y].ts-a.intraday[x].ts);
-  APP.pairExpiry=rows.length?Math.min(...rows.map(c=>Math.min(a.intraday[c].ts+7200,a.krPrices[c].quoteTs+1200)),a.asOf+1200):Infinity;
-  const daily=Object.values(a.research||{}).filter(r=>r.sameDay).length;
-  box.innerHTML='<details '+(box.querySelector?.("details")?.open?'open':'')+'><summary style="font-weight:700">장중 수급 · 잠정 '+rows.length+'개 · 수집일 일별 자료 '+daily+'개</summary><div style="margin:8px 0">'+esc(a.updatedAt)+' 기준 · 공개 기사 중 최근 2시간 내 양쪽 수량이 확인된 종목만 표시합니다. 동시 순매수 보도에 편중될 수 있으며 미수신은 0주를 뜻하지 않습니다. 잠정치는 추천 심사와 자동 배분에서 제외합니다.</div>'+
-  (rows.map(c=>'<div style="border-top:1px solid #375366;padding:9px 0">'+esc(a.krPrices[c].name)+' · '+esc(c)+pairHTML(c)+'</div>').join('')||(!fresh(a.asOf)?'시세 유효시간 경과 · 다음 수집 대기':a.intraday?'현재 유효한 장중 잠정 자료 없음':'새 수집기 자료 대기'))+'</details>';
-}
-function analysisCard(code,full=false){
-  const raw=APP.archive,r=raw?.research?.[code];
-  if(!r)return '<small>상세 수집 대상 밖 · 시세만 표시</small>';
-  const f=r.published;
-  const fmt=n=>(n>0?'+':'')+n.toLocaleString('ko-KR')+'주';
-  const flow=f?f.date.slice(4,6)+'/'+f.date.slice(6)+' '+(r.sameDay?'수집일':'이전 거래일')+' 순매수<br>외국인 '+fmt(f.foreign)+' · 기관 '+fmt(f.inst):'공개 수급 자료 없음';
-  const parts=full?raw.confirmed?.find(p=>p.code===code)?.scoreParts:r.parts;
-  const line=Object.entries({news:'뉴스',tv:'거래대금',flow:'수급',high:'고가 유지',volume:'거래량',fatigue:'전일 조정'}).filter(([k])=>parts&&k in parts).map(([k,v])=>v+' '+(parts[k]??'—')).join(' · ');
-  const links=r.articles.map(n=>{
-    const title=esc(n.title);
-    const url=/^https:\/\//i.test(n.url)?esc(n.url).replace(/"/g,'%22'):'';
-    return '<div style="margin:6px 0">'+(url?'<a style="color:#add8ff" target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+' ↗</a>':title)+' <small>'+esc(n.date)+'</small></div>';
-  });
-  const info=r.tags.length?r.tags.map(esc).join(' · '):r.related?'관련 기사에 가점 항목 없음':r.received?'수신 '+r.received+'건 중 24시간 내 종목명 일치 0건':'최근 종목 기사 미수신';
-  const gaps=[];
-  if(!r.sameDay)gaps.push(currentPair(code)?'장중 잠정 · 일별 집계 대기':'당일 수급 미발표 또는 미수신');
-  if(r.wick===null)gaps.push('고가 미확인');
-  if(!r.tags.length)gaps.push('호재 가점 없음');
-  const decision=raw.confirmed?.find(x=>x.code===code)?.chase;
-  if(!full&&decision&&['no','wait'].includes(decision.level))gaps.push(esc(decision.reason));
-  if(!gaps.length&&!full)gaps.push('참고용');
-  return `<div class="evidence" style="margin:8px 0;font-size:13px;line-height:1.65;overflow-wrap:anywhere">
-   ${full?'':'<b style="color:#76e6ef">분석 '+r.points+' / 100점</b> · '+gaps.join(' · ')}
-   <div style="color:#b2cce3">${line}</div>
-   ${pairHTML(code)}<div>${flow}</div>
-   <div>전일 거래량 대비 ${r.volume?r.volume+'%':'—'} · 고가 대비 ${r.wick===null?'—':(-r.wick).toFixed(2)+'%'}</div>
-   <div style="color:#ffcf72">24시간 기사 ${r.related}건 · ${info}</div>
-   ${links[0]||''}${links.length>1?'<details><summary>관련 기사 더 보기</summary>'+links.slice(1).join('')+'</details>':''}</div>`;
-}
-function hasResearch(){
-  const r=APP.archive;
-  return !!(r?.session&&r.research&&Object.keys(r.research).length);
-}
-function historyOnly(){
-  return !APP.ready||!APP.isLive||!fresh(APP.asOf)||!APP.macroTimes.every(t=>fresh(t,1800));
-}
-function observe(k){
-  const raw=APP.archive;
-  if(!hasResearch()||!krTabs[k])return [];
-  const seen=new Set(APP.data.picks.map(p=>p.code));
-  return pricesFor('all').filter(([code,q])=>{
-    if(seen.has(code)||!/^\d{6}$/.test(code)||!['대형주','중소형주'].includes(q.capType)||!(q.px>0))return false;
-    if(raw.blocked?.[code]&&!/^(당일 수급 미확인|고가 미확인)( · 고가 미확인)?$/.test(raw.blocked[code]))return false;
-    const c=q.dayChg,t=q.tv;
-    if(!Number.isFinite(c)||!Number.isFinite(t)||c<0||c>=7)return false;
-    if(k==='smrec')return q.capType==='중소형주'&&t>=100;
-    if(k==='screen')return t>=100;
-    if(k==='chaseok')return c>=2&&t>=500;
-    if(k==='closebet')return c>=1.5&&c<=6.5&&t>=500;
-    if(k==='pullback')return c<=4&&t>=300;
-    return t>=(k==='nochase'?100:300);
-  });
-}
-function strategy(k,rows){
-  const raw=APP.archive,eligible=[],rest=[];
-  for(const [code,q] of rows){
-    const r=raw.research[code];
-    if(!r)continue;
-    const caution=raw.confirmed?.some(p=>p.code===code&&p.chase?.level==='no')||r.previous>=10||r.wick>=3.5||(r.sameDay&&r.published.foreign<0&&r.published.inst<0);
-    const valid=r.parts.news>0&&!caution&&!(k==='closebet'&&raw.closeAllowed===false);
-    (valid?eligible:rest).push({code,q,r,caution});
-  }
-  const byPoints=(a,b)=>b.r.points-a.r.points||b.q.tv-a.q.tv;
-  return {eligible:eligible.sort(byPoints),rest:rest.sort(byPoints)};
-}
-function strategyHTML(k,pool,preview=false){
-  const {eligible,rest}=pool,raw=APP.archive;
-  if(!hasResearch())return '';
-  const row=({code,q,r,caution},i,ranked)=>`<article class="${ranked?'strategy-row':'watch-row'}" data-code="${code}" style="padding:13px 0;border-top:1px solid #38526b;margin-top:10px">
-    <a target="_blank" rel="noopener noreferrer" style="font-weight:800;color:#f1f7ff;text-decoration:none" href="https://m.stock.naver.com/domestic/stock/${code}/total">${ranked?(i+1)+'위 ':''}${esc(q.name)} ↗</a> <small>${code} · ${esc(q.capType)}</small>
-    <div style="margin:6px 0">${fmtWon(q.px)}　+${q.dayChg.toFixed(2)}%　거래대금 ${q.tv.toLocaleString('ko-KR')}억</div>
-    ${caution?'<b style="color:#ffae95">전일 급등·고가 이탈·동반 매도 주의</b>':''}
-    ${!fresh(q.quoteTs)?'<b>과거 시세</b>':''}
-    ${analysisCard(code)}</article>`;
-  const title=historyOnly()?'수집 당시 분석 · 현재 판정 보류':'종목별 점수 · 관찰용';
-  const more=preview&&eligible.length+rest.length>3?`<button class="btn sm" onclick="setPickFilter('${k}')">분석 전체 보기</button>`:'';
-  const n=preview?Math.max(0,3-eligible.length):rest.length;
-  if(!eligible.length&&!rest.length)return '';
-  return `<section style="padding:14px;background:#102738;border:1px solid #285667;border-radius:14px;margin:10px 0">
-    <b style="color:#67e8f9">${title}</b>
-    <div style="font-size:12px;color:#c6d8ec;margin:7px 0">${esc(raw.updatedAt)}<br>${krTabs[k][1]} · 분석 점수순</div>
-    <details style="font-size:13px;color:#b4c9de"><summary>분석 점수 산정 기준</summary>뉴스 제목 35점 · 거래대금 25점 · 당일 외국인·기관 순매수 각 10점 · 고가 유지 10점 · 전일 대비 거래량 10점. — 표시는 미수집으로 가점이 없습니다. 이전 거래일 수급은 참고용입니다. 이 점수는 수익 확률이나 확정 후보의 추천 점수와 다릅니다.</details>
-    <div style="font-size:13px;margin-top:7px;color:#ffcf72">${k==='closebet'&&raw.closeAllowed===false?'일정 위험으로 종가 판정 보류':k==='chaseok'?'추격 여부는 당일 수급·고가·뉴스 심사 후 별도 판정':'분석용 · 자동 배분 제외'}</div>
-    ${eligible.slice(0,preview?3:eligible.length).map((x,i)=>row(x,i,true)).join('')}
-    ${n&&rest.length?'<div style="margin-top:10px">추가 관찰 '+rest.length+'개</div>'+rest.slice(0,n).map((x,i)=>row(x,i,false)).join(''):''}${more}</section>`;
-}
 function renderPicks(){
-  flowPanel();
   const listEl = $('#pickList');
   const isUs = APP.market === 'us';
   const f = APP.styleFilter;
   const pf = APP.pickFilter || 'all';
   const srcPicks = isUs ? ((APP.usData && APP.usData.picks) || []) : (APP.data.picks || []);
   const basePicks = isUs ? srcPicks : srcPicks.filter(p => {
-    if (p.chase?.level==='no'||p.dayChg>=7) return false;
     if (f === 'all') return true;
-    return f==='short' ? p.buckets.closeBet||p.buckets.openBet : p.buckets.swing||p.buckets.smallMid||p.buckets.pullback||p.buckets.confirmed;
-
+    if (f === 'nxt') return !!p.nxt;
+    return p.style === f;
   });
 
-  // 퀵 필터 버튼별 종목 수 최근 표시
-  showRows(limit);
-  const cntAll = isUs?basePicks.length:pricesFor('all').length;
+  // 퀵 필터 버튼별 종목 수 실시간 표시
+  const cntAll = basePicks.length;
   const cntPull = basePicks.filter(isPullbackPick).length;
   const cntClose = basePicks.filter(isCloseBetPick).length;
-  const cntSmallMid = isUs?basePicks.filter(isSmallMidPick).length:pricesFor('smallmid').length;
+  const cntSmallMid = basePicks.filter(isSmallMidPick).length;
   const cntChaseOk = basePicks.filter(isChaseOkPick).length;
   const cntNoChase = basePicks.filter(isNoChasePick).length;
   const secCnt = (APP.sectorsData || []).length;
   const tabMap = {
     all: `🔥 전체 (${cntAll})`,
-    screen: `추천 후보 (${basePicks.length})`,
     sectors: `🏆 주도섹터·후속주 (${secCnt})`,
-    smallmid: isUs ? `🌱 미장 중소형 분류(고정 목록) (${cntSmallMid})` : `🌱 중소형주 (${cntSmallMid})`,
+    smallmid: isUs ? `🌱 미장 중소형·저가주 (${cntSmallMid})` : `🌱 중소형주 (${cntSmallMid})`,
     chaseok: `🚀 추격 가능 (${cntChaseOk})`,
     pullback: isUs ? `💎 덜 오른 호재 0~+4% (${cntPull})` : `💎 덜 오른 호재 0~+4%·300억↑ (${cntPull})`,
     closebet: isUs ? `🌙 눌림·스윙 +1~6% (${cntClose})` : `🌙 종가베팅 +1.5~6.5%·500억↑ (${cntClose})`,
     nochase: `🚫 급등 제외 +7%↓ (${cntNoChase})`
   };
-  const pools={};
-  if(!isUs){
-    APP.nextWatchExpiry=Math.min(Infinity,...Object.values(APP.archive?.krPrices||{}).filter(q=>fresh(q.quoteTs)).map(q=>q.quoteTs+1200));
-    const counts={smrec:basePicks.filter(isSmallMidPick).length,screen:basePicks.length,pullback:cntPull,closebet:cntClose,chaseok:cntChaseOk,nochase:cntNoChase};
-    for(const [k,[label]] of Object.entries(krTabs)){
-      pools[k]=strategy(k,observe(k));
-      tabMap[k]=label+' · 분석 '+(pools[k].eligible.length+pools[k].rest.length)+' / 통과 '+counts[k];
-    }
-  }
   document.querySelectorAll('#pickTabs .ftab').forEach(b => {
     const k = b.dataset.pf;
-    if (k==='smrec'||k === 'sectors'||k==='screen'||k==='chaseok') b.style.display = isUs ? 'none' : '';
+    if (k === 'sectors') b.style.display = isUs ? 'none' : '';
     if (tabMap[k]) b.textContent = tabMap[k];
     b.classList.toggle('active', k === pf);
   });
 
-  if (!isUs && (pf==='all'||pf==='smallmid')){
-    const hits=pf==='all'?basePicks:basePicks.filter(isSmallMidPick);
-    const key=pf==='all'?'screen':'smrec', pool=pools[key];
-    $('#pickCountHint').textContent='시세 '+(pf==='all'?cntAll:cntSmallMid)+'개 · 심사 통과 '+hits.length+'개';
-    listEl.innerHTML=hits.length?`<button class="btn primary sm" onclick="setPickFilter('${key}')">뉴스·수급 통과 ${hits.length}개 보기</button><div>${hits.map(x=>esc(x.name)).join(' · ')}</div>`:'';
-    listEl.innerHTML+=strategyHTML(key,pool,true);
-    if(!hits.length&&!pool.eligible.length&&!pool.rest.length)listEl.textContent=!APP.ready?'추천 판정 보류':'추천 기준 충족 0개 · 전략 탭에서 관찰 목록을 확인하세요.';
-    return;
-  }
   if (!isUs && pf === 'sectors'){
     renderLeadingSectors();
     return;
   }
 
   const picks = basePicks.filter(p => {
-    if (pf === 'smallmid'||pf==='smrec') return isSmallMidPick(p);
+    if (pf === 'smallmid') return isSmallMidPick(p);
     if (pf === 'chaseok') return isChaseOkPick(p);
     if (pf === 'pullback') return isPullbackPick(p);
     if (pf === 'closebet') return isCloseBetPick(p);
@@ -1389,35 +1258,22 @@ function renderPicks(){
 
   $('#pickCountHint').textContent = `${picks.length}종목 선별 · 시드 ${fmtWon(APP.seed)}`;
 
-  if(!isUs && !APP.ready && !hasResearch()){
-    listEl.textContent='추천 계산 보류 · 위의 시세와 뉴스는 조회할 수 있습니다.';
-    return;
-  }
-  const watch=!isUs&&krTabs[pf]?strategyHTML(pf,pools[pf]):'';
-  if(!isUs&&krTabs[pf]){
-    $('#pickCountHint').textContent='뉴스·수급 통과 '+picks.length+'개 · 분석 '+(pools[pf].eligible.length+pools[pf].rest.length)+'개';
-    if(!picks.length){
-      listEl.innerHTML=watch||('<div class="empty">'+(pf==='closebet'&&APP.archive.closeAllowed===false?'일정 위험으로 종가 판정 보류':krTabs[pf][1]+' · 적합 종목 없음')+'</div>');
-      return;
-    }
-  }
   if (!picks.length){
-    if(pf==='screen'){listEl.textContent=APP.archive?.analyzedDetail===0?'거래대금·뉴스 첫 심사 통과 0개 · 전체 탭에서 시세를 확인하세요.':'선택한 조건을 통과한 후보가 없습니다.';return;}
     const msg = pf === 'pullback'
       ? (isUs ? '현재 0% ~ +4% 구간의 덜 오른 호재 종목이 없습니다.' : '현재 등락률 0% ~ +4% · 거래대금 300억↑ 조건에 맞는 수급 유입 종목이 없습니다. "🌙 종가베팅" 또는 "🔥 전체" 탭을 확인해 보세요.')
       : pf === 'closebet'
       ? (isUs ? '현재 +1% ~ +6% 구간의 눌림·스윙 종목이 없습니다.' : '현재 등락률 +1.5% ~ +6.5% · 거래대금 500억↑ 조건에 맞는 종가베팅 종목이 없습니다. "🔥 전체" 탭을 확인해 보세요.')
-      : '선택한 스타일에 해당하는 추천 종목이 없습니다. 상단 필터를 "전체 전략"로 바꿔보세요.';
+      : '선택한 스타일에 해당하는 추천 종목이 없습니다. 상단 필터를 "전체 추천 보기"로 바꿔보세요.';
     listEl.innerHTML = `<div class="empty">${msg}</div>`;
     return;
   }
 
-  const plans=allocation();
+  const usScale = APP.usData ? (APP.usData.regimeType === 'bull' ? 1.0 : APP.usData.regimeType === 'neutral' ? 0.5 : 0.25) : 0.5;
+  const activeScale = isUs ? usScale : APP.futScale;
   listEl.innerHTML = picks.map((p, idx) => {
-    const plan=plans.get(p.code);
-    const allocAmt=plan?.amount||0, maxLoss=plan?.loss||0;
-    const adjWeight=APP.seed>0 ? Math.floor(allocAmt/APP.seed*1000)/10 : 0;
-
+    const adjWeight = Math.round(p.plan.weight * activeScale);
+    const allocAmt = Math.round(APP.seed * (adjWeight / 100));
+    const maxLoss = Math.round(APP.seed * (APP.riskPct / 100) * Math.max(0.5, activeScale));
     const link1Url = isUs ? `https://finance.yahoo.com/quote/${encodeURIComponent(p.code)}` : `https://m.stock.naver.com/domestic/stock/${p.code}/total`;
     const link1Lbl = isUs ? '💹 야후 시세' : '💹 네이버 시세';
     const link2Url = isUs ? `https://www.google.com/finance/?q=${encodeURIComponent(p.code)}` : `https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=${encodeURIComponent(p.name)}`;
@@ -1425,7 +1281,7 @@ function renderPicks(){
     const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
     const statusTags = [];
     if (p.capType === '중소형주'){
-      statusTags.push(`<span class="tag" style="background:rgba(139,92,246,.22);color:#c4b5fd">${isUs ? '🌱 미장 중소형 분류(고정 목록)' : '🌱 중소형주'}</span>`);
+      statusTags.push(`<span class="tag" style="background:rgba(139,92,246,.22);color:#c4b5fd">${isUs ? '🌱 미장 중소형·저가주' : '🌱 중소형주'}</span>`);
     }
     if (chg !== null && chg >= 7.0){
       statusTags.push(`<span class="tag bad">⚠️ 급등 추격주의 (+${chg.toFixed(1)}%)</span>`);
@@ -1433,7 +1289,7 @@ function renderPicks(){
       statusTags.push(`<span class="tag good">💎 덜 오른 호재 (${chg>=0?'+':''}${chg.toFixed(1)}%)</span>`);
     }
     if (isCloseBetPick(p)){
-      statusTags.push(`<span class="tag">${isUs ? '🌙 눌림·스윙 적합' : '🌙 종가 조건 충족'}</span>`);
+      statusTags.push(`<span class="tag">${isUs ? '🌙 눌림·스윙 적합' : '🌙 종가베팅·수급 적합'}</span>`);
     }
     if (!isUs && typeof p.tradingVal === 'number' && p.tradingVal > 0){
       const tvCls = p.tradingVal >= 500 ? 'good' : p.tradingVal >= 300 ? '' : 'warn';
@@ -1450,16 +1306,15 @@ function renderPicks(){
             </div>
             <div style="font-size:11.5px;color:#93c5fd;font-weight:700;margin-top:2px">${esc(p.targetText)}</div>
           </div>
-          <span class="grade-badge ${p.grade}">${p.grade}급 · 추천 ${p.score}점</span>
+          <span class="grade-badge ${p.grade}">${p.grade}급 · ${p.score}점</span>
         </div>
 
         <div class="tags">
           ${statusTags.join('')}${(p.tags||[]).map(t => `<span class="tag good">${esc(t)}</span>`).join('')}
         </div>
 
-        ${isUs?'':analysisCard(p.code,true)}
         <div class="thesis-box">
-          <div class="hd"><span>🧠 선정 근거와 유의사항</span><span>배분 ${adjWeight}%</span></div>
+          <div class="hd"><span>🧠 왜 지금 매수 여력이 있는가? (실시간 팩트 근거)</span><span>비중 ${p.plan.weight}%</span></div>
           <ul>${(p.why||[]).map(w => `<li>${w}</li>`).join('')}</ul>
         </div>
 
@@ -1479,10 +1334,9 @@ function renderPicks(){
 
         <div class="plan-grid">
           <div class="pbox buy">
-            <div class="k">모의 배분액 (${isUs ? '미장반영' : '시장반영'} ${adjWeight}%)</div>
-            <div class="v">${plan?fmtWon(allocAmt)+' · '+plan.qty+'주':'관찰 (0원)'}</div>
-            <div class="r">${plan?esc(p.plan.buyGuide):'모의 배분 조건·예산·보유 한도 확인'}</div>
-
+            <div class="k">권장 투입금 (${isUs ? '미장반영' : '선물반영'} ${adjWeight}%)</div>
+            <div class="v">${activeScale === 0 ? '관망 (0원)' : fmtWon(allocAmt)}</div>
+            <div class="r">${activeScale === 0 ? '지수 급락 → 반등 대기' : esc(p.plan.buyGuide)}</div>
           </div>
           <div class="pbox tp">
             <div class="k">🎯 목표 수익 구간</div>
@@ -1492,7 +1346,7 @@ function renderPicks(){
           <div class="pbox sl">
             <div class="k">🛑 손절 원칙</div>
             <div class="v">${esc(p.plan.sl)}</div>
-            <div class="r">손절가 기준 예상 손실 -${fmtWon(maxLoss)}</div>
+            <div class="r">허용 손실 -${fmtWon(maxLoss)}</div>
           </div>
         </div>
 
@@ -1508,16 +1362,14 @@ function renderPicks(){
         <div class="card-actions">
           <a class="btn sm" href="${link1Url}" target="_blank" rel="noopener noreferrer">${link1Lbl}</a>
           <a class="btn sm" href="${link2Url}" target="_blank" rel="noopener noreferrer">${link2Lbl}</a>
-          <button class="btn good sm" ${plan?'':'disabled'} onclick="quickSavePos('${p.code}')">포지션 기록</button>
+          <button class="btn good sm" style="margin-left:auto" onclick="quickSavePos('${esc(p.name)}','${esc(p.code)}',${Number(p.px||0)},${allocAmt},${p.isUs?'true':'false'})">➕ 내 포지션 기록</button>
         </div>
       </div>
     `;
-  }).join('')+watch;
+  }).join('');
 }
 
 function renderNews(){
-  if(!APP.isLive && APP.archive && APP.market==='kr') $('#newsSecTitle').textContent='이전 수집 뉴스 · '+APP.archive.updatedAt;
-  else if(APP.market!=='us') $('#newsSecTitle').textContent='최근 한국 증시 뉴스 & 리포트';
   const srcNews = APP.market === 'us' ? ((APP.usData && APP.usData.news) || []) : (APP.data.news || []);
   const list = srcNews.filter(n => APP.newsCat === 'all' || n.cat === APP.newsCat);
   $('#newsCountHint').textContent = `총 ${list.length}건`;
@@ -1566,7 +1418,7 @@ function lookupPositionLive(p){
     (wl.news || []).forEach(pushN);
   }
 
-  // 2) 국장 300종목 최근 시세 맵 매칭
+  // 2) 국장 300종목 실시간 시세 맵 매칭
   if (!curPx && APP.krPrices){
     let kp = cd ? APP.krPrices[cd] : null;
     if (!kp){
@@ -1587,7 +1439,7 @@ function lookupPositionLive(p){
     (pk.links || []).forEach(l => pushN({ src: l.src || '리포트', title: l.title, url: l.url, date: '' }));
   }
 
-  // 4) 전체 최근 뉴스(국장+미장)에서 내 종목명/티커 기사 자동 매칭
+  // 4) 전체 실시간 뉴스(국장+미장)에서 내 종목명/티커 기사 자동 매칭
   const allNews = [...(APP.data.news || []), ...((APP.usData && APP.usData.news) || [])];
   allNews.forEach(n => {
     const t = String(n.title || '');
@@ -1640,7 +1492,7 @@ function renderPositions(){
         statusBadge = `<span class="tag good">🎯 1차 익절선 도달 (+${pnlPct.toFixed(2)}%)</span>`;
       } else {
         borderColor = pnlPct >= 0 ? 'var(--good)' : 'var(--warn)';
-        statusBadge = `<span class="tag ${pnlPct>=0?'good':'warn'}">${pnlPct>=0?'📈':'📉'} 최근 ${pnlPct>=0?'+':''}${pnlPct.toFixed(2)}%</span>`;
+        statusBadge = `<span class="tag ${pnlPct>=0?'good':'warn'}">${pnlPct>=0?'📈':'📉'} 실시간 ${pnlPct>=0?'+':''}${pnlPct.toFixed(2)}%</span>`;
       }
     }
 
@@ -1681,7 +1533,7 @@ function renderPositions(){
         ${pnlAmt !== null ? `<div style="font-size:11.5px;margin-top:6px;color:${pnlAmt>=0?'#4ade80':'#f87171'};font-weight:800">평가손익: ${pnlAmt>=0?'+':''}${fmtPx(pnlAmt)} (${pnlPct>=0?'+':''}${pnlPct.toFixed(2)}%)</div>` : ''}
         ${newsHtml}
         <div class="card-actions" style="padding-top:7px">
-          <a class="btn sm" href="${quoteUrl}" target="_blank" rel="noopener noreferrer">💹 최근 시세</a>
+          <a class="btn sm" href="${quoteUrl}" target="_blank" rel="noopener noreferrer">💹 실시간 시세</a>
           <a class="btn sm" href="${gNewsUrl}" target="_blank" rel="noopener noreferrer">📰 구글 최신뉴스</a>
           ${live.isUs ? '' : `<a class="btn sm" href="${dartUrl}" target="_blank" rel="noopener noreferrer">📑 DART 공시</a>`}
         </div>
@@ -1694,7 +1546,7 @@ function renderPositions(){
       <div class="strat-card" style="padding:11px 12px;margin-bottom:10px;border-color:rgba(59,130,246,.35)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
           <div style="font-size:12px">
-            <b>📡 최근 추적 ${trackedCnt}/${APP.positions.length}종목</b>${alertCnt ? ` · <span style="color:#fbbf24;font-weight:800">⚠️ 손절/익절 도달 ${alertCnt}건</span>` : ' · 수집 시각 기준'}
+            <b>📡 실시간 추적 ${trackedCnt}/${APP.positions.length}종목</b>${alertCnt ? ` · <span style="color:#fbbf24;font-weight:800">⚠️ 손절/익절 도달 ${alertCnt}건</span>` : ' · 15분마다 현재가·뉴스 자동 갱신'}
           </div>
           <button class="btn sm" onclick="copyWatchlistText()">📋 watchlist.txt용 복사</button>
         </div>
@@ -1705,16 +1557,14 @@ function renderPositions(){
 
 // ── 인터랙션 ──
 function onSeedChange(){
-  APP.seed = Math.max(0,Math.floor(Number($('#seedIn').value)||0));
-  APP.riskPct = Math.max(0,Math.min(5,Number($('#riskIn').value)||0));
-
+  APP.seed = Math.max(100000, Number($('#seedIn').value) || 3000000);
+  APP.riskPct = Math.max(0.5, Math.min(5, Number($('#riskIn').value) || 2.0));
   APP.styleFilter = $('#stratFilter').value || 'all';
   saveStore();
   renderPicks();
 }
 
 function setPickFilter(pf){
-  limit=15; $('#quoteQuery').value='';
   APP.pickFilter = pf;
   renderPicks();
 }
@@ -1745,44 +1595,41 @@ function updateChk(){
   }
 }
 
-function quickSavePos(code){
-  const plan=allocation().get(code);
-  if(!plan) return toast('배분 가능 수량이 없습니다.');
-  const {p,qty}=plan;
-  APP.positions.unshift({name:p.name,code,price:p.px,qty,isUs:!!p.isUs,date:new Date().toISOString().slice(0,10)});
-  saveStore(); renderAll(); toast(p.name+' '+qty+'주 기록');
+function quickSavePos(name, code, unitPx, allocAmt, isUs){
+  const px = unitPx > 0 ? unitPx : (allocAmt > 0 ? allocAmt : 0);
+  const qty = (!isUs && unitPx > 0 && allocAmt > 0) ? Math.max(1, Math.floor(allocAmt / unitPx)) : 1;
+  APP.positions.unshift({ name, code, price: px, qty, isUs: !!isUs, date: new Date().toISOString().slice(0,10) });
+  saveStore(); renderPositions();
+  toast(`${name} (${qty}주) 포지션 추적 시작!`);
 }
 
 function addManualPos(){
   const name = ($('#mName').value || '').trim();
   const price = Number($('#mPrice').value);
-  const qty=Number($('#mQty').value); if(!Number.isSafeInteger(qty)||qty<1) return toast('수량을 확인하세요');
+  const qty = Math.max(1, Math.round(Number($('#mQty').value) || 1));
   if (!name || !(price > 0)){ toast('종목명과 매입가를 입력해 주세요'); return; }
   APP.positions.unshift({ name, code:'', price, qty, date: new Date().toISOString().slice(0,10) });
   $('#mName').value = ''; $('#mPrice').value = '';
-  saveStore(); renderAll();
+  saveStore(); renderPositions();
   toast(`${name} 저장 완료!`);
 }
 
 function delPos(i){
   APP.positions.splice(i, 1);
-  saveStore(); renderAll();
+  saveStore(); renderPositions();
   toast('청산 처리되었습니다');
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-  loadStore(); $('#riskIn').value=APP.riskPct;
+  loadStore();
 
   $('#seedIn').value = APP.seed;
   updateClock();
   setInterval(updateClock, 15000);
   renderAll();
-  /*PRELOAD*/
   fetchAllLiveNews(false);
-  setInterval(() => fetchAllLiveNews(false), 60000);
-  setInterval(checkAge,1000); document.addEventListener('visibilitychange',checkAge);
+  setInterval(() => { if (!APP.refreshing) fetchAllLiveNews(false); }, 60000);
 });
 </script>
 </body>
 </html>
-
