@@ -286,7 +286,7 @@
     </div>
 
     <div class="sec-hd">
-      <h2 id="pickSecTitle">국내 전략별 추천 · v2.6</h2>
+      <h2 id="pickSecTitle">국내 전략별 분석 · v2.7</h2>
       <span class="hint" id="pickCountHint">핵심 근거 · 목표가 · 매수 플랜</span>
     </div>
     <div class="feed-tabs" id="pickTabs">
@@ -752,7 +752,8 @@ async function fetchAllLiveNews(manual){
     const pushList = (arr, styleName, bucketKey) => {
       (arr || []).forEach(p => {
         if (!APP.ready || !p?.code || !fresh(p.quoteTs) || !(p.px>0) || !(p.score>=(p.capType==='중소형주'?55:60)) || !p.chase || raw.blocked?.[p.code]) return;
-        if(p.chase.level==='no'||p.dayChg>=7||p.dayChg<0)return;
+        if(!['ok','normal'].includes(p.chase.level)||!Number.isFinite(p.dayChg)||p.dayChg>=7||p.dayChg<0)return;
+        if(raw.engineVersion==='2.7'&&(!raw.research?.[p.code]?.sameDay||!raw.research[p.code].tags.length))return;
         if(p.chase.level==='ok' && (p.dayChg<2 || p.tradingVal<500 || p.score<75))return;
         if (byCode.has(p.code)){
           const ex = byCode.get(p.code);
@@ -916,7 +917,7 @@ async function fetchAllLiveNews(manual){
       sb.className = 'status-bar ok';
       const usCnt = APP.usData ? APP.usData.picks.length : 0;
       sb.className=APP.ready?'status-bar ok':'status-bar warn';
-      sb.textContent=APP.data.dateLabel+' · '+(APP.ready?'국내 시세 '+Object.keys(raw.krPrices||{}).length+'개 · 뉴스·수급 통과 '+mergedPicks.length+'개':krWait(raw))+(APP.usData?' · 미장 '+usCnt+'개':' · 미장 자료 대기');
+      sb.textContent=APP.data.dateLabel+' · '+(APP.ready?'국내 시세 '+Object.keys(raw.krPrices||{}).length+'개 · 상세 분석 '+Object.keys(raw.research||{}).length+'개 · 뉴스·수급 통과 '+mergedPicks.length+'개':krWait(raw))+(APP.usData?' · 미장 '+usCnt+'개':' · 미장 자료 대기');
     }
     renderAll();
     if (manual && !APP.ready) toast('수집 자료 표시 · 국장 추천 보류');
@@ -1099,7 +1100,7 @@ function setMarketMode(mkt){
   if ($('#calStrip')) $('#calStrip').style.display = isUs ? 'none' : '';
   if ($('#futCard')) $('#futCard').style.display = isUs ? 'none' : '';
   if ($('#stratFilter') && $('#stratFilter').parentElement) $('#stratFilter').parentElement.style.display = isUs ? 'none' : '';
-  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 추천 · v2.6';
+  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 분석 · v2.7';
   if ($('#newsSecTitle')) $('#newsSecTitle').textContent = isUs ? '🇺🇸 최근 미국 증시 & 월가 뉴스' : '⚡ 최근 한국 증시 뉴스 & 리포트';
   updateClock();
   renderAll();
@@ -1138,7 +1139,7 @@ function showRows(n=15){
   limit=n;
   $('#quoteTitle').textContent=(APP.pickFilter==='smallmid'?'중소형주 ':'전체 시세 ')+rows.length.toLocaleString('ko-KR')+'개 · 뉴스 '+(raw.news||[]).length+'건';
   $('#quoteStamp').textContent=raw.updatedAt+' · '+(APP.isLive?(raw.engineVersion==='2.3'?'이름순':'거래대금순'):'과거 자료')+' · 시세 조회용'+(APP.pickFilter==='smallmid'?(raw.engineVersion==='2.3'?' · 구버전 수집 순서로 추정, 일부 누락 가능':' · 코스피 상위 100위·코스닥 상위 30위 밖, 주요 ETF 제외'):' · ETF 포함');
-  $('#quoteRows').innerHTML=rows.slice(0,n).map(([code,x])=>'<div class="quote-row" data-code="'+esc(code)+'" style="display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #30415a;padding:9px 0;font-size:14px"><div>'+esc(x.name)+'<br><small style="color:#abbad0">'+esc(x.market)+' · '+esc(code)+(Number.isFinite(x.tv)?' · '+x.tv.toLocaleString('ko-KR')+'억':'')+'</small></div><div style="text-align:right;white-space:nowrap">'+fmtWon(Number(x.px))+'<br><b style="color:'+(x.dayChg>0?'#ff8e99':x.dayChg<0?'#84bdff':'#ccd3de')+'">'+(x.dayChg>0?'+':'')+Number(x.dayChg).toFixed(2)+'%</b></div></div>').join('')||(query?'검색 결과 없음':'이 수집분에 유효한 국내 시세가 없습니다.');
+  $('#quoteRows').innerHTML=rows.slice(0,n).map(([code,x])=>'<div class="quote-row" data-code="'+esc(code)+'" style="display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #30415a;padding:9px 0;font-size:14px"><div>'+esc(x.name)+'<br><small style="color:#abbad0">'+esc(x.market)+' · '+esc(code)+(Number.isFinite(x.tv)?' · '+x.tv.toLocaleString('ko-KR')+'억':'')+'</small></div><div style="text-align:right;white-space:nowrap">'+fmtWon(Number(x.px))+'<br><b style="color:'+(x.dayChg>0?'#ff8e99':x.dayChg<0?'#84bdff':'#ccd3de')+'">'+(x.dayChg>0?'+':'')+Number(x.dayChg).toFixed(2)+'%</b></div></div>'+quoteEvidence(code)).join('')||(query?'검색 결과 없음':'이 수집분에 유효한 국내 시세가 없습니다.');
   $('#moreQuotes').hidden=rows.length<=n;
 }
 function renderAll(){
@@ -1329,22 +1330,66 @@ function renderLeadingSectors(){
 
 const krTabs={
  smrec:['중소형주 추천','중소형주 · 0~7% 미만 · 거래대금 100억 이상'],
- screen:['전체 추천','0% 이상 7% 미만 · 거래대금 300억 이상'],
+ screen:['전체 추천','0% 이상 7% 미만 · 거래대금 100억 이상'],
  pullback:['덜 오른 추천','0~4% · 거래대금 300억 이상'],
  closebet:['종가베팅','1.5~6.5% · 거래대금 500억 이상'],
  chaseok:['추격 종목','2% 이상 7% 미만 · 거래대금 500억 이상'],
  nochase:['급등 제외','0% 이상 7% 미만 · 거래대금 100억 이상']
 };
+function quoteEvidence(code){
+  if(!/^\d{6}$/.test(code))return '';
+  const raw=APP.archive, reason=raw.blocked?.[code];
+  if(!raw.research?.[code])return reason?'<small style="color:#ffb594">분석 제외 · '+esc(reason)+'</small>':'';
+  const hit=APP.data.picks.find(x=>x.code===code);
+  return '<details style="font-size:13px;color:#b3cee5;padding:5px 0"><summary>'+(hit?'추천 '+hit.score:'분석 '+raw.research[code].points)+'점 · 수집 당시 근거 보기</summary>'+analysisCard(code,!!hit)+'</details>';
+}
+function analysisCard(code,full=false){
+  const raw=APP.archive,r=raw?.research?.[code];
+  if(!r)return '<small>상세 수집 대상 밖 · 시세만 표시</small>';
+  const f=r.published;
+  const fmt=n=>(n>0?'+':'')+n.toLocaleString('ko-KR')+'주';
+  const flow=f?f.date.slice(4,6)+'/'+f.date.slice(6)+' '+(r.sameDay?'수집일':'이전 거래일')+' 순매수<br>외국인 '+fmt(f.foreign)+' · 기관 '+fmt(f.inst):'공개 수급 자료 없음';
+  const parts=full?raw.confirmed?.find(p=>p.code===code)?.scoreParts:r.parts;
+  const line=Object.entries({news:'뉴스',tv:'거래대금',flow:'수급',high:'고가 유지',volume:'거래량',fatigue:'전일 조정'}).filter(([k])=>parts&&k in parts).map(([k,v])=>v+' '+(parts[k]??'—')).join(' · ');
+  const links=r.articles.map(n=>{
+    const title=esc(n.title);
+    const url=/^https:\/\//i.test(n.url)?esc(n.url).replace(/"/g,'%22'):'';
+    return '<div style="margin:6px 0">'+(url?'<a style="color:#add8ff" target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+' ↗</a>':title)+' <small>'+esc(n.date)+'</small></div>';
+  });
+  const info=r.tags.length?r.tags.map(esc).join(' · '):r.related?'관련 기사에 가점 항목 없음':r.received?'수신 '+r.received+'건 중 24시간 내 종목명 일치 0건':'최근 종목 기사 미수신';
+  const gaps=[];
+  if(!r.sameDay)gaps.push('당일 수급 미발표 또는 미수신');
+  if(r.wick===null)gaps.push('고가 미확인');
+  if(!r.tags.length)gaps.push('호재 가점 없음');
+  const decision=raw.confirmed?.find(x=>x.code===code)?.chase;
+  if(!full&&decision&&['no','wait'].includes(decision.level))gaps.push(esc(decision.reason));
+  if(!gaps.length&&!full)gaps.push('참고용');
+  return `<div class="evidence" style="margin:8px 0;font-size:13px;line-height:1.65;overflow-wrap:anywhere">
+   ${full?'':'<b style="color:#76e6ef">분석 '+r.points+' / 100점</b> · '+gaps.join(' · ')}
+   <div style="color:#b2cce3">${line}</div>
+   <div>${flow}</div>
+   <div>전일 거래량 대비 ${r.volume?r.volume+'%':'—'} · 고가 대비 ${r.wick===null?'—':(-r.wick).toFixed(2)+'%'}</div>
+   <div style="color:#ffcf72">24시간 기사 ${r.related}건 · ${info}</div>
+   ${links[0]||''}${links.length>1?'<details><summary>관련 기사 더 보기</summary>'+links.slice(1).join('')+'</details>':''}</div>`;
+}
+function hasResearch(){
+  const r=APP.archive;
+  return !!(r?.session&&r.research&&Object.keys(r.research).length);
+}
+function historyOnly(){
+  return !APP.ready||!APP.isLive||!fresh(APP.asOf)||!APP.macroTimes.every(t=>fresh(t,1800));
+}
 function observe(k){
-  if(!APP.isLive||!APP.ready||!fresh(APP.asOf)||!APP.macroTimes.every(t=>fresh(t,1800))||!krTabs[k])return [];
-  const raw=APP.archive, seen=new Set([...APP.data.picks,...(raw.confirmed||[])].map(p=>p.code));
+  const raw=APP.archive;
+  if(!hasResearch()||!krTabs[k])return [];
+  const seen=new Set(APP.data.picks.map(p=>p.code));
   return pricesFor('all').filter(([code,q])=>{
-    if(seen.has(code)||!/^\d{6}$/.test(code)||!['대형주','중소형주'].includes(q.capType)||!fresh(q.quoteTs)||!(q.px>0))return false;
-    const blocked=raw.blocked?.[code];
-    if(blocked&&!/^(당일 수급 미확인|고가 미확인)( · 고가 미확인)?$/.test(blocked))return false;
+    if(seen.has(code)||!/^\d{6}$/.test(code)||!['대형주','중소형주'].includes(q.capType)||!(q.px>0))return false;
+    if(raw.blocked?.[code]&&!/^(당일 수급 미확인|고가 미확인)( · 고가 미확인)?$/.test(raw.blocked[code]))return false;
     const c=q.dayChg,t=q.tv;
     if(!Number.isFinite(c)||!Number.isFinite(t)||c<0||c>=7)return false;
     if(k==='smrec')return q.capType==='중소형주'&&t>=100;
+    if(k==='screen')return t>=100;
     if(k==='chaseok')return c>=2&&t>=500;
     if(k==='closebet')return c>=1.5&&c<=6.5&&t>=500;
     if(k==='pullback')return c<=4&&t>=300;
@@ -1352,38 +1397,37 @@ function observe(k){
   });
 }
 function strategy(k,rows){
-  const raw=APP.archive;
-  const eligible=[], rest=[];
+  const raw=APP.archive,eligible=[],rest=[];
   for(const [code,q] of rows){
-    const benchmark=raw.regime?.items?.find(x=>x.name===q.market)?.chg;
-    const gap=Number.isFinite(benchmark)?q.dayChg-benchmark:null;
-    const limited=raw.blocked?.[code]||raw.regime?.riskScale<=0||
-      (k==='closebet'&&raw.closeAllowed===false)||k==='nochase';
-    const good=!limited && gap!==null && (k==='pullback'||k==='closebet'? q.dayChg>0&&gap>=-1 : gap>0&&q.dayChg>0);
-    const item={code,q,gap};
-    (good?eligible:rest).push(item);
+    const r=raw.research[code];
+    if(!r)continue;
+    const caution=raw.confirmed?.some(p=>p.code===code&&p.chase?.level==='no')||r.previous>=10||r.wick>=3.5||(r.sameDay&&r.published.foreign<0&&r.published.inst<0);
+    const valid=r.parts.news>0&&!caution&&!(k==='closebet'&&raw.closeAllowed===false);
+    (valid?eligible:rest).push({code,q,r,caution});
   }
-  eligible.sort((a,b)=>k==='pullback'?a.q.dayChg-b.q.dayChg||b.q.tv-a.q.tv:
-    k==='chaseok'?b.gap-a.gap||b.q.tv-a.q.tv:b.q.tv-a.q.tv||b.gap-a.gap);
-  return {eligible,rest};
+  const byPoints=(a,b)=>b.r.points-a.r.points||b.q.tv-a.q.tv;
+  return {eligible:eligible.sort(byPoints),rest:rest.sort(byPoints)};
 }
 function strategyHTML(k,pool,preview=false){
   const {eligible,rest}=pool,raw=APP.archive;
-  const rule=k==='closebet'?'소속 지수 대비 -1%p 이상인 종목을 거래대금 순으로 표시합니다. 장중 예비 순위로 마감까지 달라질 수 있습니다.':k==='pullback'?'상승률이 양수이고 소속 지수보다 1%p 넘게 뒤처지지 않은 종목을 상승률 낮은 순으로 표시합니다.':
-    '상승률이 양수이고 소속 지수를 앞선 종목을 '+(k==='chaseok'?'지수 대비 초과 상승률':'거래대금')+' 순으로 표시합니다.';
-  const row=({code,q,gap},i,ranked)=>`<a class="${ranked?'strategy-row':'watch-row'}" data-code="${code}" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/${code}/total" style="display:block;color:#edf3ff;padding:12px 0;border-top:1px solid #30415a;text-decoration:none;margin-top:6px">
-    <b>${ranked?'<span style="color:#67e8f9">'+(i+1)+'위</span> ':''}${esc(q.name)} ↗</b> <small>${code} · ${esc(q.capType)}</small>
-    <div style="margin:5px 0">${fmtWon(q.px)}　+${q.dayChg.toFixed(2)}%　${q.tv.toLocaleString('ko-KR')}억</div>
-    <small style="color:#b1c8e4">${esc(q.market)} 대비 ${gap===null?'미확인':(gap>0?'+':'')+gap.toFixed(2)+'%p'} · ${esc(raw.diagnostics?.[code]||raw.blocked?.[code]||'뉴스·수급 미검증')}</small></a>`;
-  const heading=k==='smrec'?'중소형주':k==='pullback'?'덜 오른 종목':k==='screen'?'전체':krTabs[k][0];
-  const more=preview&&eligible.length>3?`<button class="btn sm" onclick="setPickFilter('${k}')">순위 전체 ${eligible.length}개 보기</button>`:'';
-  const ranked=eligible.length?`<section style="padding:14px;background:#102738;border:1px solid #285667;border-radius:14px;margin:10px 0"><b style="color:#67e8f9">${heading} · 시세 기준 추천 ${eligible.length}개</b>
-   <div style="font-size:13px;margin:8px 0">${krTabs[k][1]}</div><div style="font-size:12px;color:#c6d8ec">${rule}</div>
-   <div style="font-size:12px;color:#ffcf72;margin-top:6px">뉴스·당일 수급 검증 전 · 매수 신호 없음</div>
-   ${eligible.slice(0,preview?3:eligible.length).map((x,i)=>row(x,i,true)).join('')}${more}</section>`:'';
-  if(preview)return ranked;
-  const why=k==='closebet'&&raw.closeAllowed===false?'일정 위험으로 종가 판정 보류':krTabs[k][1];
-  return ranked+(rest.length?`<section style="padding:14px;background:#101e31;border-radius:14px"><b>추가 관찰 ${rest.length}개</b><div style="font-size:13px">${why}</div>${rest.map((x,i)=>row(x,i,false)).join('')}</section>`:'');
+  if(!hasResearch())return '';
+  const row=({code,q,r,caution},i,ranked)=>`<article class="${ranked?'strategy-row':'watch-row'}" data-code="${code}" style="padding:13px 0;border-top:1px solid #38526b;margin-top:10px">
+    <a target="_blank" rel="noopener noreferrer" style="font-weight:800;color:#f1f7ff;text-decoration:none" href="https://m.stock.naver.com/domestic/stock/${code}/total">${ranked?(i+1)+'위 ':''}${esc(q.name)} ↗</a> <small>${code} · ${esc(q.capType)}</small>
+    <div style="margin:6px 0">${fmtWon(q.px)}　+${q.dayChg.toFixed(2)}%　거래대금 ${q.tv.toLocaleString('ko-KR')}억</div>
+    ${caution?'<b style="color:#ffae95">전일 급등·고가 이탈·동반 매도 주의</b>':''}
+    ${!fresh(q.quoteTs)?'<b>과거 시세</b>':''}
+    ${analysisCard(code)}</article>`;
+  const title=historyOnly()?'수집 당시 분석 · 현재 판정 보류':'종목별 점수 · 관찰용';
+  const more=preview&&eligible.length+rest.length>3?`<button class="btn sm" onclick="setPickFilter('${k}')">분석 전체 보기</button>`:'';
+  const n=preview?Math.max(0,3-eligible.length):rest.length;
+  if(!eligible.length&&!rest.length)return '';
+  return `<section style="padding:14px;background:#102738;border:1px solid #285667;border-radius:14px;margin:10px 0">
+    <b style="color:#67e8f9">${title}</b>
+    <div style="font-size:12px;color:#c6d8ec;margin:7px 0">${esc(raw.updatedAt)}<br>${krTabs[k][1]} · 분석 점수순</div>
+    <details style="font-size:13px;color:#b4c9de"><summary>분석 점수 산정 기준</summary>뉴스 제목 35점 · 거래대금 25점 · 당일 외국인·기관 순매수 각 10점 · 고가 유지 10점 · 전일 대비 거래량 10점. — 표시는 미수집으로 가점이 없습니다. 이전 거래일 수급은 참고용입니다. 이 점수는 수익 확률이나 확정 후보의 추천 점수와 다릅니다.</details>
+    <div style="font-size:13px;margin-top:7px;color:#ffcf72">${k==='closebet'&&raw.closeAllowed===false?'일정 위험으로 종가 판정 보류':k==='chaseok'?'추격 여부는 당일 수급·고가·뉴스 심사 후 별도 판정':'분석용 · 자동 배분 제외'}</div>
+    ${eligible.slice(0,preview?3:eligible.length).map((x,i)=>row(x,i,true)).join('')}
+    ${n&&rest.length?'<div style="margin-top:10px">추가 관찰 '+rest.length+'개</div>'+rest.slice(0,n).map((x,i)=>row(x,i,false)).join(''):''}${more}</section>`;
 }
 function renderPicks(){
   const listEl = $('#pickList');
@@ -1423,7 +1467,7 @@ function renderPicks(){
     const counts={smrec:basePicks.filter(isSmallMidPick).length,screen:basePicks.length,pullback:cntPull,closebet:cntClose,chaseok:cntChaseOk,nochase:cntNoChase};
     for(const [k,[label]] of Object.entries(krTabs)){
       pools[k]=strategy(k,observe(k));
-      tabMap[k]=label+' ('+(counts[k]+pools[k].eligible.length)+')'+(pools[k].rest.length?' · 관찰 '+pools[k].rest.length:'');
+      tabMap[k]=label+' · 분석 '+(pools[k].eligible.length+pools[k].rest.length)+' / 통과 '+counts[k];
     }
   }
   document.querySelectorAll('#pickTabs .ftab').forEach(b => {
@@ -1436,10 +1480,10 @@ function renderPicks(){
   if (!isUs && (pf==='all'||pf==='smallmid')){
     const hits=pf==='all'?basePicks:basePicks.filter(isSmallMidPick);
     const key=pf==='all'?'screen':'smrec', pool=pools[key];
-    $('#pickCountHint').textContent='시세 '+(pf==='all'?cntAll:cntSmallMid)+'개 · 추천 '+(hits.length+pool.eligible.length)+'개';
+    $('#pickCountHint').textContent='시세 '+(pf==='all'?cntAll:cntSmallMid)+'개 · 심사 통과 '+hits.length+'개';
     listEl.innerHTML=hits.length?`<button class="btn primary sm" onclick="setPickFilter('${key}')">뉴스·수급 통과 ${hits.length}개 보기</button><div>${hits.map(x=>esc(x.name)).join(' · ')}</div>`:'';
     listEl.innerHTML+=strategyHTML(key,pool,true);
-    if(!hits.length&&!pool.eligible.length)listEl.textContent=!APP.ready?'추천 판정 보류':'추천 기준 충족 0개 · 전략 탭에서 관찰 목록을 확인하세요.';
+    if(!hits.length&&!pool.eligible.length&&!pool.rest.length)listEl.textContent=!APP.ready?'추천 판정 보류':'추천 기준 충족 0개 · 전략 탭에서 관찰 목록을 확인하세요.';
     return;
   }
   if (!isUs && pf === 'sectors'){
@@ -1458,13 +1502,13 @@ function renderPicks(){
 
   $('#pickCountHint').textContent = `${picks.length}종목 선별 · 시드 ${fmtWon(APP.seed)}`;
 
-  if(!isUs && !APP.ready){
+  if(!isUs && !APP.ready && !hasResearch()){
     listEl.textContent='추천 계산 보류 · 위의 시세와 뉴스는 조회할 수 있습니다.';
     return;
   }
   const watch=!isUs&&krTabs[pf]?strategyHTML(pf,pools[pf]):'';
   if(!isUs&&krTabs[pf]){
-    $('#pickCountHint').textContent='뉴스·수급 통과 '+picks.length+'개 · 시세 추천 '+pools[pf].eligible.length+'개';
+    $('#pickCountHint').textContent='뉴스·수급 통과 '+picks.length+'개 · 분석 '+(pools[pf].eligible.length+pools[pf].rest.length)+'개';
     if(!picks.length){
       listEl.innerHTML=watch||('<div class="empty">'+(pf==='closebet'&&APP.archive.closeAllowed===false?'일정 위험으로 종가 판정 보류':krTabs[pf][1]+' · 적합 종목 없음')+'</div>');
       return;
@@ -1519,13 +1563,14 @@ function renderPicks(){
             </div>
             <div style="font-size:11.5px;color:#93c5fd;font-weight:700;margin-top:2px">${esc(p.targetText)}</div>
           </div>
-          <span class="grade-badge ${p.grade}">${p.grade}급 · ${p.score}점</span>
+          <span class="grade-badge ${p.grade}">${p.grade}급 · 추천 ${p.score}점</span>
         </div>
 
         <div class="tags">
           ${statusTags.join('')}${(p.tags||[]).map(t => `<span class="tag good">${esc(t)}</span>`).join('')}
         </div>
 
+        ${isUs?'':analysisCard(p.code,true)}
         <div class="thesis-box">
           <div class="hd"><span>🧠 선정 근거와 유의사항</span><span>배분 ${adjWeight}%</span></div>
           <ul>${(p.why||[]).map(w => `<li>${w}</li>`).join('')}</ul>
