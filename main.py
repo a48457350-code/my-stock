@@ -191,7 +191,7 @@ def fetch_stock_realtime_news(code, name, now_kst):
                     continue
                 if re.search(r"장중수급포착|로보뉴스|체결강도\s*강세", title):
                     continue
-                if re.search(r"유상증자|전환사채|영구전환사채|신주인수권|관리종목|오버행|자사주\s*처분", title):
+                if kr_subject(name,title) and re.search(r"유상증자|전환사채|영구전환사채|신주인수권|관리종목|오버행|자사주\s*처분", title):
                     overhang_hits.append(title)
                 oid = str(it.get("officeId") or "")
                 aid = str(it.get("articleId") or "")
@@ -235,7 +235,7 @@ def fetch_stock_realtime_news(code, name, now_kst):
                     continue
                 if re.search(r"장중수급포착|로보뉴스|체결강도\s*강세", title):
                     continue
-                if re.search(r"유상증자|전환사채|영구전환사채|신주인수권|관리종목|오버행|자사주\s*처분", title):
+                if kr_subject(name,title) and re.search(r"유상증자|전환사채|영구전환사채|신주인수권|관리종목|오버행|자사주\s*처분", title):
                     overhang_hits.append(title)
                 pub_lbl, pub_ts, is_fresh = parse_pub_kst(raw_pub, now_kst)
                 seen_t.add(title)
@@ -831,18 +831,37 @@ def fetch_kr_flow_and_intraday(code, today_ymd="", today_vol=0.0):
                 info["high52"] = v
             elif k == "lowPriceOf52Weeks":
                 info["low52"] = v
-        trends = j.get("dealTrendInfos") or []
+        trends = [r for r in (j.get("dealTrendInfos") or []) if isinstance(r,dict)]
+        today_ymd = today_ymd or datetime.datetime.now(KST).strftime("%Y%m%d")
+        def day(r):
+            return re.sub(r"[^0-9]","",str(r.get("bizdate") or r.get("bizDate") or r.get("businessDate") or ""))[:8]
+        def complete(r):
+            return all(numeric(r.get(k)) for k in ("foreignerPureBuyQuant","organPureBuyQuant"))
+        if not any(day(r)==today_ymd and complete(r) for r in trends):
+            extra=fetch_json(f"https://m.stock.naver.com/api/stock/{code}/trend?pageSize=10&page=1",timeout=4)
+            if isinstance(extra,dict): extra=extra.get("dealTrendInfos") or extra.get("items")
+            if isinstance(extra,list): trends=list(trends)+[r for r in extra if isinstance(r,dict)]
+        byday={}
+        for r in trends:
+            dt=day(r)
+            if len(dt)==8 and dt<=today_ymd and (dt not in byday or not complete(byday[dt])):
+                byday[dt]=r
+        trends=[byday[d] for d in sorted(byday,reverse=True)]
+        for r in trends:
+            if not complete(r): continue
+            dt=day(r)
+            age=(datetime.datetime.strptime(today_ymd,"%Y%m%d")-datetime.datetime.strptime(dt,"%Y%m%d")).days
+            if 0<=age<=7:
+                info["published"]={"date":dt,"foreign":int(to_num(r["foreignerPureBuyQuant"])),"inst":int(to_num(r["organPureBuyQuant"]))}
+            break
         if trends:
-            trends = sorted(trends, key=lambda r:re.sub(r"\D","",str(r.get("bizdate") or "")), reverse=True)
-            t0 = trends[0]
-            today_ymd = today_ymd or datetime.datetime.now(KST).strftime("%Y%m%d")
-            tdate = re.sub(r"\D", "", str(t0.get("bizdate") or ""))
-            valid = tdate == today_ymd and all(numeric(t0.get(k)) for k in ("foreignerPureBuyQuant","organPureBuyQuant"))
+            t0=trends[0]
+            tdate=day(t0)
+            valid=tdate==today_ymd and complete(t0)
             info.update(flowValid=valid, flowDate=tdate)
-            f_net = int(to_num(t0.get("foreignerPureBuyQuant")))
-            i_net = int(to_num(t0.get("organPureBuyQuant")))
-            info["foreignNet"] = f_net
-            info["instNet"] = i_net
+            f_net=int(to_num(t0.get("foreignerPureBuyQuant")))
+            i_net=int(to_num(t0.get("organPureBuyQuant")))
+            info.update(foreignNet=f_net,instNet=i_net)
             if f_net > 0 and i_net > 0:
                 info["flowLabel"] = "외인·기관 쌍끌이"
             elif f_net > 0:
@@ -855,7 +874,7 @@ def fetch_kr_flow_and_intraday(code, today_ymd="", today_vol=0.0):
                 info.update(foreignNet=0, instNet=0, flowLabel="당일 수급 미확인")
 
             # 장중이면 trends[0]이 전일, 장마감 후 trends[0]이 당일이면 trends[1]이 전일
-            t0_date = re.sub(r"\D", "", str(t0.get("bizdate") or ""))
+            t0_date = day(t0)
             prev_idx = 1 if (today_ymd and t0_date == today_ymd) else 0
             if len(trends) > prev_idx:
                 prev_day = trends[prev_idx]
@@ -1157,7 +1176,7 @@ def track(now, universe, picks):
 
 def kospi200(now):
     q = fetch_yahoo_change("^KS200")
-    if q["px"] > 0 and recent(q.get("ts"),now,1800):
+    if q["px"] > 0 and recent(q.get("ts"),now,300):
         return dict(q,source="Yahoo KS200")
     for code in ("KPI200","KOSPI200"):
         row=fetch_json(f"https://m.stock.naver.com/api/index/{code}/basic") or {}
@@ -1165,7 +1184,7 @@ def kospi200(now):
         name=str(row.get("indexName") or row.get("stockName") or "").replace(" ","").upper()
         if name not in ("코스피200","KOSPI200"): continue
         ts=quote_time(row.get("localTradedAt"))
-        if recent(ts,now,1800) and numeric(row.get("closePrice")) and numeric(row.get("fluctuationsRatio")) and to_num(row["closePrice"])>0:
+        if recent(ts,now,1800) and ts>to_num(q.get("ts")) and numeric(row.get("closePrice")) and numeric(row.get("fluctuationsRatio")) and to_num(row["closePrice"])>0:
             return dict(px=to_num(row["closePrice"]),pct=to_num(row["fluctuationsRatio"]),ts=ts,source="Naver "+code)
     return dict(q,source="Yahoo KS200")
 
@@ -1248,7 +1267,8 @@ def main(now_kst=None):
     # 2) 당일 누적 팩트 호재(50%) + 실제 거래대금·외인/기관 순매수(50%) 합산 점수화 (허수 키워드 컷!)
     # Check liquid names directly before applying the evidence gate.
     direct = {}
-    if ready:
+    targets=[]
+    if session:
         targets = []
         for group in ("대형주", "중소형주"):
             eligible = [u for u in universe if u["capType"]==group and not FUND.search(u["name"])
@@ -1256,7 +1276,7 @@ def main(now_kst=None):
             ordered = sorted(eligible,key=lambda u:u["tradingVal"],reverse=True)
             # Reserve a separate budget for names still inside the strategy ranges.
             active = [u for u in ordered if 0<=u["dayChg"]<7 and u["tradingVal"]>=300e8]
-            targets.extend({u["code"]:u for u in active[:12]+ordered[:6]}.values())
+            targets.extend({u["code"]:u for u in active[:36]+[u for u in ordered if 0<=u["dayChg"]<7 and u["tradingVal"]>=100e8][:32]+ordered[:6]}.values())
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
             jobs={ex.submit(fetch_stock_realtime_news,u["code"],u["name"],now_kst):u["code"] for u in targets}
             for job in concurrent.futures.as_completed(jobs):
@@ -1280,7 +1300,7 @@ def main(now_kst=None):
             continue
         extra=direct.get(st["code"],{}).get("news",[])
         matched=list({n["title"]:n for n in news_list+extra if recent(n.get("pubTs"),now_kst,86400) and kr_subject(nm,n["title"])}.values())
-        if not ready or not recent(st.get("ts"),now_kst,1200):
+        if not session or not recent(st.get("ts"),now_kst,1200):
             continue
         if any(RISK.search(n["title"]) for n in matched):
             blocked[st["code"]] = "부정 기사"
@@ -1313,11 +1333,12 @@ def main(now_kst=None):
     today_ymd = now_kst.strftime("%Y%m%d")
 
     flow_map = {}
-    if eval_cands:
+    detail_stocks={u["code"]:u for u in targets+[c["st"] for c in eval_cands]}
+    if detail_stocks:
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
             futs = {
-                ex.submit(fetch_kr_flow_and_intraday, c["st"]["code"], today_ymd, c["st"].get("vol", 0.0)): c["st"]["code"]
-                for c in eval_cands
+                ex.submit(fetch_kr_flow_and_intraday, u["code"], today_ymd, u.get("vol", 0.0)): u["code"]
+                for u in detail_stocks.values()
             }
             for fut in concurrent.futures.as_completed(futs):
                 cd = futs[fut]
@@ -1326,8 +1347,35 @@ def main(now_kst=None):
                 except Exception:
                     flow_map[cd] = {}
 
+    research={}
+    for code,u in detail_stocks.items():
+        if len(u["name"])<2: continue
+        fl=flow_map.get(code) or {}
+        pack=direct.get(code,{})
+        rows=list({n["title"]:n for n in pack.get("news",[])+news_list
+                   if recent(n.get("pubTs"),now_kst,86400) and kr_subject(u["name"],n["title"])}.values())
+        hits,tags,neg,_=evidence(rows,SM_POS_RULES if u["capType"]=="중소형주" else POS_RULES,NEG_RULES)
+        if neg or pack.get("overhang") or any(RISK.search(n["title"]) for n in rows):
+            blocked.setdefault(code,"위험 기사 검토")
+            continue
+        tv=int(u["tradingVal"]//1e8)
+        hi=fl.get("high") or 0
+        wick=round(100*(1-u["px"]/hi),2) if hi>=u["px"]>0 else None
+        pub=fl.get("published")
+        same=bool(pub and pub["date"]==today_ymd and fl.get("flowValid"))
+        vr=fl.get("volRatio") or 0
+        scores={"news":min(35, sum(8 if t=="시장 주도·특징주" else 18 for t in tags)),
+                "tv":25 if tv>=1000 else 21 if tv>=500 else 16 if tv>=300 else 10 if tv>=100 else 4,
+                "flow":(10*(pub["foreign"]>0)+10*(pub["inst"]>0)) if same else None,
+                "high":(10 if wick<=1 else 6 if wick<=2 else 0) if wick is not None else None,
+                "volume":(10 if vr>=150 else 6 if vr>=100 else 3 if vr>=50 else 0) if vr else None}
+        ordered_news=hits+[r for r in rows if r not in hits]
+        research[code]=dict(parts=scores,points=sum(v or 0 for v in scores.values()),tags=tags,
+            published=pub,sameDay=same,wick=wick,volume=vr,previous=fl.get("prevDayChg"),
+            articles=[{k:n.get(k) for k in ("title","url","date","src","pubTs")} for n in ordered_news[:3]],
+            related=len(rows),received=len(pack.get("news",[])))
     scored = []
-    for c in eval_cands:
+    for c in eval_cands if ready else []:
         st = c["st"]
         nm = st["name"]
         px = st["px"]
@@ -1399,7 +1447,7 @@ def main(now_kst=None):
             "tradingVal": tv_eok, "quoteTs": st["ts"],
 
             "posTags": pos_tags, "why": why, "score": total_pts,
-            "flowLabel": fl.get("flowLabel", ""), "prevDayChg": prev_chg, "volRatio": vol_ratio,
+            "scoreParts": dict(news=news_pts,tv=tv_pts,flow=flow_pts,high=struct_pts,volume=vol_pts,fatigue=fatigue_pen), "flowLabel": fl.get("flowLabel", ""), "prevDayChg": prev_chg, "volRatio": vol_ratio,
             "news": [{"src": n["src"], "title": n["title"], "url": n["url"], "date": n["date"]} for n in matched[:3]],
         })
 
@@ -1471,7 +1519,7 @@ def main(now_kst=None):
         risk = any(RISK.search(n["title"]) for n in rt_list)
         if risk:
             x["score"] = max(10, x["score"] - 20)
-        if risk or overhang_hits or not any(recent(n.get("pubTs"),now_kst,86400) for n in rt_list) or x["score"] < (55 if x["capType"]=="중소형주" else 60):
+        if risk or overhang_hits or not rt_list or evidence(rt_list,POS_RULES,NEG_RULES)[2] or x["score"] < (55 if x["capType"]=="중소형주" else 60):
             blocked[code] = "악재 또는 최신 종목뉴스 미확인"
             continue
         x["chase"] = evaluate_chase_verdict(x["px"], x["dayChg"], x["tradingVal"], x["posTags"], x["score"], flow_map[code])
@@ -1512,7 +1560,7 @@ def main(now_kst=None):
     kr_prices = {u["code"]: {"name": u["name"], "px": u["px"], "dayChg": u["dayChg"], "market": u["market"], "capType": u["capType"] if not FUND.search(u["name"]) else "펀드", "quoteTs": u["ts"], "tv": int(u["tradingVal"]//1e8)} for u in universe if recent(u.get("ts"), now_kst, 1200)}
 
     payload = {
-        "schema": 2, "engineVersion": "2.5", "reasons": reasons, "asOf": now_kst.timestamp(), "krReady": ready, "macroOk": macro_ok,
+        "schema": 2, "engineVersion": "2.7", "research":research, "session":session, "reasons": reasons, "asOf": now_kst.timestamp(), "krReady": ready, "macroOk": macro_ok,
         "performance": stats, "blocked": blocked, "diagnostics": {**diagnostics,**blocked},
         "confirmed": scored, "evaluated":len(eval_cands), "closeAllowed": ev_cal["eventScale"]>0.75,
         "updatedAt": now_kst.strftime("%Y-%m-%d %H:%M KST"),
