@@ -175,9 +175,75 @@ def parse_pub_kst(pub_str, now_kst):
         return (pub_str or "")[:16], 0.0, False
 
 
+import html
+from decimal import Decimal
+
+def plain(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", s))).strip()
+
+def read_pair(body, stamp, now, code, name, url):
+    # Only paired, explicitly timed net quantities. Never interpret a multi-day streak as today.
+    if not recent(stamp,now,7200): return
+    posted=datetime.datetime.fromtimestamp(float(stamp),KST)
+    if posted.date()!=now.date() or now.weekday()>4: return
+    text=re.sub(r"\s+","",plain(body))
+    unit=r"([0-9,]+(?:\.\d{1,4})?)(만?)주"
+    pattern=(r"(?<!\d)(\d{1,2})일(\d{1,2})시(\d{1,2})분현재"+re.escape(re.sub(r"\s+","",name))+
+             r"\("+re.escape(code)+r"\)(?:은|는|이|가)?외국인과기관이각각"+unit+","+unit+r"순매(수|도)\(잠정\)")
+    m=re.search(pattern,text)
+    if not m:return
+    try:
+        day,hour,minute=map(int,m.groups()[:3])
+        at=posted.replace(day=day,hour=hour,minute=minute,second=0,microsecond=0)
+        if day!=now.day or not 540<=hour*60+minute<=930 or not recent(at.timestamp(),posted,1800) or not recent(at.timestamp(),now,7200):return
+        def shares(n,u):
+            if not re.fullmatch(r"(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?",n):raise ValueError
+            v=Decimal(n.replace(",",""))*(10000 if u else 1)
+            if not 0<v<=2_000_000_000 or int(v)!=v:raise ValueError
+            return int(v)*(1 if m[8]=="수" else -1)
+        return dict(date=at.strftime("%Y%m%d"),time=at.strftime("%H:%M"),ts=int(at.timestamp()),
+                    foreign=shares(m[4],m[5]),inst=shares(m[6],m[7]),url=url,provisional=True)
+    except (ValueError,ArithmeticError):return
+
+def public_pairs(universe,now,direct):
+    names={re.sub(r"\s+","",x["name"]):x for x in universe if recent(x.get("ts"),now,1200)}
+    found={c:a["pair"] for c,a in direct.items() if a.get("pair")}
+    day=now.strftime("%Y%m%d")
+    pending={}
+    def get(url):
+        try:return download(url,headers=HEADERS,timeout=4).decode("utf-8","replace")
+        except Exception:return ""
+    query=urllib.parse.urlencode({"period":"all","searchfor[0]":"1","searchrange[0]":"title",
+                                 "searchword":"외국인/기관 동시 순매수","sort":"desc","type":"news"})
+    pages=["https://m.newspim.com/lists?category_cd=602"]+["https://www.newspim.com/search?page="+str(i)+"&"+query for i in range(1,4)]
+    for url in pages:
+        page=get(url)
+        for aid,markup in re.findall(r'<a\b[^>]*?/news/view/('+day+r'\d{6})[^>]*>(.*?)</a>',page,re.I|re.S):
+            m=re.search(r"장중수급포착\](.+?),외국인/기관동시순매수",re.sub(r"\s+","",plain(markup)))
+            if m and m[1] in names:
+                x=names[m[1]]
+                pending[aid]=x
+    def parse(aid):
+        x=pending[aid]
+        url="https://www.newspim.com/news/view/"+aid
+        body=plain(get(url))
+        when=re.search(r"기사입력\s*:?\s*(\d{4})년\s*(\d+)월\s*(\d+)일\s*(\d+):(\d+)",body)
+        if when:
+            posted=datetime.datetime(*map(int,when.groups()),tzinfo=KST)
+            return read_pair(body,posted.timestamp(),now,x["code"],x["name"],url)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        jobs={pool.submit(parse,a):pending[a]["code"] for a in sorted(pending,reverse=True)[:28]}
+        for job,c in jobs.items():
+            try:
+                v=job.result()
+                if v and v["ts"]>found.get(c,{}).get("ts",0):found[c]=v
+            except Exception:continue
+    return found,len(pending)
+
 def fetch_stock_realtime_news(code, name, now_kst):
     """추천 종목 전용 최신 기사(네이버 종목뉴스 + Google News 24h) 및 최근 유증/CB 오버행 이력 조회."""
     out = []
+    pair = None
     overhang_hits = []
     seen_t = set()
     # (1) 네이버 증권 종목 전용 뉴스 API (국내 중소형주 공시·특징주·유증/CB 가장 빠름)
@@ -188,6 +254,15 @@ def fetch_stock_realtime_news(code, name, now_kst):
             for it in (grp.get("items") or []):
                 title = (it.get("title") or "").strip()
                 if not title or title in seen_t:
+                    continue
+                if "장중수급포착" in title:
+                    try:
+                        dt=datetime.datetime.strptime(str(it.get("datetime"))[:12],"%Y%m%d%H%M").replace(tzinfo=KST)
+                        oid,aid=str(it["officeId"]),str(it["articleId"])
+                        if oid.isdigit() and aid.isdigit():
+                            value=read_pair(str(it.get("body") or it.get("summary") or it.get("content") or ""),dt.timestamp(),now_kst,code,name,f"https://n.news.naver.com/mnews/article/{oid}/{aid}")
+                            if value and (not pair or pair["ts"]<value["ts"]):pair=value
+                    except Exception:pass
                     continue
                 if re.search(r"장중수급포착|로보뉴스|체결강도\s*강세", title):
                     continue
@@ -249,7 +324,7 @@ def fetch_stock_realtime_news(code, name, now_kst):
                 })
     except Exception:
         pass
-    return {"news": out, "overhang": overhang_hits[:2]}
+    return {"news": out, "overhang": overhang_hits[:2],"pair":pair}
     return {"news": out[:6], "overhang": overhang_hits[:2]}
 
 
@@ -1282,6 +1357,15 @@ def main(now_kst=None):
             for job in concurrent.futures.as_completed(jobs):
                 try: direct[jobs[job]]=job.result() or {}
                 except Exception: direct[jobs[job]]={}
+    pairs,links=public_pairs(universe,now_kst,direct) if session and targets else ({},0)
+    if pairs:
+        more=[x for x in universe if x["code"] in pairs and x["code"] not in direct and not FUND.search(x["name"])]
+        targets.extend(more)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+            jobs={ex.submit(fetch_stock_realtime_news,x["code"],x["name"],now_kst):x["code"] for x in more}
+            for job,c in jobs.items():
+                try:direct[c]=job.result() or {}
+                except Exception:direct[c]={}
     diagnostics = {}
     for code,pack in direct.items():
         diagnostics[code] = "종목 뉴스 미수신" if not pack.get("news") else "최근 호재 근거 부족"
@@ -1363,6 +1447,7 @@ def main(now_kst=None):
         wick=round(100*(1-u["px"]/hi),2) if hi>=u["px"]>0 else None
         pub=fl.get("published")
         same=bool(pub and pub["date"]==today_ymd and fl.get("flowValid"))
+        estimate=pairs.get(code) if not same else None
         vr=fl.get("volRatio") or 0
         scores={"news":min(35, sum(8 if t=="시장 주도·특징주" else 18 for t in tags)),
                 "tv":25 if tv>=1000 else 21 if tv>=500 else 16 if tv>=300 else 10 if tv>=100 else 4,
@@ -1371,7 +1456,7 @@ def main(now_kst=None):
                 "volume":(10 if vr>=150 else 6 if vr>=100 else 3 if vr>=50 else 0) if vr else None}
         ordered_news=hits+[r for r in rows if r not in hits]
         research[code]=dict(parts=scores,points=sum(v or 0 for v in scores.values()),tags=tags,
-            published=pub,sameDay=same,wick=wick,volume=vr,previous=fl.get("prevDayChg"),
+            published=pub,sameDay=same,estimate=estimate,estimatePoints=(10*(estimate["foreign"]>0)+10*(estimate["inst"]>0)) if estimate else None,wick=wick,volume=vr,previous=fl.get("prevDayChg"),
             articles=[{k:n.get(k) for k in ("title","url","date","src","pubTs")} for n in ordered_news[:3]],
             related=len(rows),received=len(pack.get("news",[])))
     scored = []
@@ -1560,7 +1645,7 @@ def main(now_kst=None):
     kr_prices = {u["code"]: {"name": u["name"], "px": u["px"], "dayChg": u["dayChg"], "market": u["market"], "capType": u["capType"] if not FUND.search(u["name"]) else "펀드", "quoteTs": u["ts"], "tv": int(u["tradingVal"]//1e8)} for u in universe if recent(u.get("ts"), now_kst, 1200)}
 
     payload = {
-        "schema": 2, "engineVersion": "2.7", "research":research, "session":session, "reasons": reasons, "asOf": now_kst.timestamp(), "krReady": ready, "macroOk": macro_ok,
+        "schema": 2, "engineVersion": "2.8","intraday":pairs,"flowLinks":links, "research":research, "session":session, "reasons": reasons, "asOf": now_kst.timestamp(), "krReady": ready, "macroOk": macro_ok,
         "performance": stats, "blocked": blocked, "diagnostics": {**diagnostics,**blocked},
         "confirmed": scored, "evaluated":len(eval_cands), "closeAllowed": ev_cal["eventScale"]>0.75,
         "updatedAt": now_kst.strftime("%Y-%m-%d %H:%M KST"),
