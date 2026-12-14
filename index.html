@@ -194,8 +194,8 @@
       </div>
     </div>
     <div style="display:flex;gap:5px;align-items:center">
-      <button class="btn sm" id="ghTokenBtn" onclick="toggleTokenBox()" title="깃허브 즉시갱신 토큰 설정">🔑</button>
-      <button class="btn primary sm" id="refreshBtn" onclick="triggerLiveRefresh()">🔄 갱신</button>
+      <a class="btn sm" href="https://github.com/a48457350-code/my-stock/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer">수집 관리 ↗</a>
+      <button class="btn primary sm" id="refreshBtn" onclick="fetchAllLiveNews(true)">🔄 갱신</button>
     </div>
   </header>
 
@@ -203,23 +203,6 @@
   <details class="ctrl-card"><summary>국장 후보 추적 성과 · 관측일 기준</summary>
     <div id="stats" style="line-height:1.8;margin-top:8px">데이터 대기 중</div>
     <small>최초 포착가 대비 각 관측일 마지막 수집가 기준입니다. 수수료·세금·배당·분할 미반영. 실제 체결 수익률과 다를 수 있습니다.</small></details>
-  <div id="ghTokenBox" class="ctrl-card" style="display:none;border-color:rgba(59,130,246,.45);margin-bottom:10px">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-      <b style="font-size:12.5px;color:#93c5fd">🔑 버튼 원클릭 즉시 갱신 설정 (1회만 입력)</b>
-      <button class="btn sm" onclick="toggleTokenBox(false)">닫기</button>
-    </div>
-    <div style="font-size:11px;color:var(--dim);margin-bottom:8px;line-height:1.5">
-      선택 기능입니다. 즉시 실행과 데이터 조회 시 토큰을 GitHub API로 전송합니다. 공용 기기에서는 저장하지 마세요.
-    </div>
-    <div style="display:flex;gap:6px;margin-bottom:6px">
-      <input id="ghTokenIn" type="password" placeholder="github_pat_... 토큰 붙여넣기" style="flex:1;background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:8px 9px;border-radius:9px;font-size:12px">
-      <button class="btn primary sm" onclick="saveGhToken()">저장</button>
-      <button class="btn bad sm" onclick="clearGhToken()">삭제</button>
-    </div>
-    <div style="font-size:10.5px;color:var(--faint)">
-      발급 경로: GitHub Settings → Developer settings → Fine-grained tokens (<b>my-stock</b> 저장소 · <b>Actions: Read and write</b> 허용)
-    </div>
-  </div>
   <div id="clockBar" class="clock-bar">🕒 장 시간 확인 중...</div>
   <div class="market-switch" id="marketSwitch">
     <button class="msw-btn kr active" data-mkt="kr" onclick="setMarketMode('kr')">🇰🇷 국장 (KRX)</button>
@@ -286,9 +269,10 @@
     </div>
 
     <div class="sec-hd">
-      <h2 id="pickSecTitle">국내 전략별 분석 · v2.7</h2>
+      <h2 id="pickSecTitle">국내 전략별 분석 · v2.8</h2>
       <span class="hint" id="pickCountHint">핵심 근거 · 목표가 · 매수 플랜</span>
     </div>
+    <div id="flowPanel" style="display:none;padding:12px 14px;background:#14253a;color:#cde4fa;font-size:14px;line-height:1.6;margin:10px 0;border-radius:12px"></div>
     <div class="feed-tabs" id="pickTabs">
       <button class="ftab active" data-pf="all" onclick="setPickFilter('all')">🔥 전체</button>
       <button class="ftab" data-pf="sectors" onclick="setPickFilter('sectors')">🏆 주도섹터·후속주</button>
@@ -485,6 +469,7 @@ function allocation(){
   return plans;
 }
 function checkAge(){
+  if(Date.now()/1000>APP.pairExpiry){APP.pairExpiry=Infinity; renderPicks();}
   if(APP.isLive && APP.ready && APP.nextWatchExpiry && Date.now()/1000>APP.nextWatchExpiry)renderPicks();
   if(APP.isLive && ((APP.ready && !APP.macroTimes.every(t=>fresh(t,1800))) || !fresh(APP.asOf) || APP.data.picks.some(p=>!fresh(p.quoteTs)) || APP.usData?.picks.some(p=>!fresh(p.quoteTs))))
     resetFeed('시세 유효기간 경과 · 새 데이터 대기 중');
@@ -547,121 +532,6 @@ function krWait(raw){
   return '국장 보류 · '+(why.join(' / ')||'새 시세 대기');
 }
 
-const GH_OWNER = 'a48457350-code';
-const GH_REPO = 'my-stock';
-const GH_WORKFLOW = 'daily.yml';
-
-function getGhToken(){
-  try { return (localStorage.getItem('myStockGhPatV1') || '').trim(); } catch(_){ return ''; }
-}
-function updateTokenBtnUI(){
-  const btn = $('#ghTokenBtn');
-  if (!btn) return;
-  const has = !!getGhToken();
-  btn.textContent = has ? '🔑 ON' : '🔑 연결';
-  btn.className = has ? 'btn good sm' : 'btn sm';
-}
-function toggleTokenBox(force){
-  const box = $('#ghTokenBox');
-  if (!box) return;
-  const show = typeof force === 'boolean' ? force : (box.style.display === 'none');
-  box.style.display = show ? 'block' : 'none';
-  if (show && $('#ghTokenIn')) $('#ghTokenIn').value = getGhToken();
-}
-function saveGhToken(){
-  const v = ($('#ghTokenIn').value || '').trim();
-  if (!v){ toast('토큰을 붙여넣어 주세요'); return; }
-  try { localStorage.setItem('myStockGhPatV1', v); } catch(_){}
-  updateTokenBtnUI();
-  toggleTokenBox(false);
-  toast('토큰 저장 완료! 이제 [🔄 갱신]을 누르면 즉시 서버 갱신됩니다.');
-}
-function clearGhToken(){
-  try { localStorage.removeItem('myStockGhPatV1'); } catch(_){}
-  if ($('#ghTokenIn')) $('#ghTokenIn').value = '';
-  updateTokenBtnUI();
-  toast('저장된 토큰을 삭제했습니다');
-}
-
-async function triggerLiveRefresh(){
-  const token = getGhToken();
-  if (!token){
-    // 토큰 미등록 시 기존 data.json만 먼저 새로 읽고 토큰 설정창 열기
-    await fetchAllLiveNews(true);
-
-
-    return;
-  }
-
-  const btn = $('#refreshBtn'), sb = $('#statusBar');
-  if (btn){ btn.disabled = true; btn.textContent = '🚀 서버 실행 중...'; }
-  if (sb){ sb.className = 'status-bar'; sb.textContent = '🚀 GitHub 서버에 최근 데이터 수집을 요청하는 중...'; }
-
-  try {
-    const oldStamp=APP.asOf;
-    const startTs = Date.now();
-    const dispRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`, {
-      method: 'POST',signal:AbortSignal.timeout(15000),
-      headers: {
-        'Authorization': 'Bearer ' + token,
-        'Accept': 'application/vnd.github+json',
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({ ref: 'main' })
-    });
-    if (!dispRes.ok){
-      const errTxt = await dispRes.text().catch(()=>'');
-      if (dispRes.status === 401 || dispRes.status === 403){
-        toggleTokenBox(true);
-        throw new Error('토큰 권한 오류 (Actions: Read and write 확인 필요)');
-      }
-      throw new Error(`실행 요청 실패 (HTTP ${dispRes.status}) ${errTxt.slice(0,60)}`);
-    }
-
-    if (sb) sb.textContent = '⏳ 서버가 국장·미장 최근 뉴스와 시세를 수집 중입니다... (이전 수집분 표시 중)';
-
-    // 최대 90초 동안 4초 간격으로 Actions 완료 여부 확인
-    let finished = false;
-    for (let step = 1; step <= 22 && Date.now()-startTs<90000; step++){
-      await new Promise(r => setTimeout(r, 4000));
-      const sec = Math.round((Date.now() - startTs) / 1000);
-      if (btn) btn.textContent = `⏳ 수집 중 (${sec}초)`;
-      try {
-        const runsRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/runs?per_page=1&t=${Date.now()}`, {
-          signal:AbortSignal.timeout(5000), headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json' },
-          cache: 'no-store'
-        });
-        if (runsRes.ok){
-          const rj = await runsRes.json();
-          const latest = (rj.workflow_runs || [])[0];
-          if (latest){
-            const created = new Date(latest.created_at).getTime();
-            if (created >= startTs - 15000){
-              if (latest.status === 'completed'){
-                if (latest.conclusion === 'success'){ finished = true; break; }
-                throw new Error('서버 실행 실패 (' + (latest.conclusion || 'error') + ')');
-              }
-              if (sb) sb.textContent = `⏳ 서버 실행 상태: ${latest.status === 'in_progress' ? '데이터 수집·분석 중' : '대기열 진입'} (${sec}초 경과)...`;
-            }
-          }
-        }
-      } catch(pollErr){
-        if (String(pollErr.message || '').includes('서버 실행 실패')) throw pollErr;
-      }
-    }
-
-    await fetchAllLiveNews(true);
-    if (finished && APP.isLive && APP.asOf>oldStamp) toast('✅ 방금 서버에서 수집한 최신 데이터로 갱신 완료!');
-    else toast('새 수집분 미확인 · 기존 자료의 시각을 확인하세요');
-  } catch(e){
-    if (sb){ sb.className = 'status-bar warn'; sb.textContent = '⚠️ ' + (e.message || '즉시 갱신 실패'); }
-    toast(e.message || '즉시 갱신 실패');
-  } finally {
-    if (btn){ btn.disabled = false; btn.textContent = '🔄 갱신'; }
-  }
-}
-
-// ── GitHub Actions(main.py)가 15분마다 갱신하는 ./data.json 직접 로드 (차단 0% · 100% 수집 기사·선물·환율·만기 반영) ──
 async function fetchAllLiveNews(manual){
   if(APP.loading) return;
   const requestOptions=typeof AbortSignal!=='undefined' && AbortSignal.timeout?{signal:AbortSignal.timeout(15000)}:{};
@@ -672,16 +542,6 @@ async function fetchAllLiveNews(manual){
 
   try {
     let raw = null;
-    const tok = getGhToken();
-    if (tok){
-      try {
-        const apiRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/data.json?ref=main&t=${Date.now()}`, {
-          ...requestOptions, headers: { 'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github.raw+json' },
-          cache: 'no-store'
-        });
-        if (apiRes.ok) raw = await readSnapshot(apiRes);
-      } catch(_){}
-    }
     if(!raw){
       try{
         const res=await fetch((typeof location!=='undefined' && location.protocol==='file:'?'https://raw.githubusercontent.com/a48457350-code/my-stock/main/data.json':'./data.json')+'?t='+Date.now(),{cache:'no-store',...requestOptions});
@@ -753,7 +613,7 @@ async function fetchAllLiveNews(manual){
       (arr || []).forEach(p => {
         if (!APP.ready || !p?.code || !fresh(p.quoteTs) || !(p.px>0) || !(p.score>=(p.capType==='중소형주'?55:60)) || !p.chase || raw.blocked?.[p.code]) return;
         if(!['ok','normal'].includes(p.chase.level)||!Number.isFinite(p.dayChg)||p.dayChg>=7||p.dayChg<0)return;
-        if(raw.engineVersion==='2.7'&&(!raw.research?.[p.code]?.sameDay||!raw.research[p.code].tags.length))return;
+        if(['2.7','2.8'].includes(raw.engineVersion)&&(!raw.research?.[p.code]?.sameDay||!raw.research[p.code].tags.length))return;
         if(p.chase.level==='ok' && (p.dayChg<2 || p.tradingVal<500 || p.score<75))return;
         if (byCode.has(p.code)){
           const ex = byCode.get(p.code);
@@ -1100,7 +960,7 @@ function setMarketMode(mkt){
   if ($('#calStrip')) $('#calStrip').style.display = isUs ? 'none' : '';
   if ($('#futCard')) $('#futCard').style.display = isUs ? 'none' : '';
   if ($('#stratFilter') && $('#stratFilter').parentElement) $('#stratFilter').parentElement.style.display = isUs ? 'none' : '';
-  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 분석 · v2.7';
+  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 분석 · v2.8';
   if ($('#newsSecTitle')) $('#newsSecTitle').textContent = isUs ? '🇺🇸 최근 미국 증시 & 월가 뉴스' : '⚡ 최근 한국 증시 뉴스 & 리포트';
   updateClock();
   renderAll();
@@ -1343,6 +1203,32 @@ function quoteEvidence(code){
   const hit=APP.data.picks.find(x=>x.code===code);
   return '<details style="font-size:13px;color:#b3cee5;padding:5px 0"><summary>'+(hit?'추천 '+hit.score:'분석 '+raw.research[code].points)+'점 · 수집 당시 근거 보기</summary>'+analysisCard(code,!!hit)+'</details>';
 }
+function currentPair(code){
+  const a=APP.archive,e=a?.intraday?.[code];
+  if(!a?.session||!e?.provisional||!fresh(e.ts,7200)||!fresh(a.asOf)||!fresh(a.krPrices?.[code]?.quoteTs)||a.research?.[code]?.sameDay)return;
+  if(![e.foreign,e.inst].every(Number.isSafeInteger)||!/^\d{2}:\d{2}$/.test(e.time))return;
+  if(new Date((e.ts+32400)*1000).toISOString().slice(0,10)!==a.updatedAt.slice(0,10))return;
+  return e;
+}
+function pairHTML(code){
+  const v=currentPair(code);
+  if(!v)return '';
+  const qty=x=>(x>0?'+':'')+x.toLocaleString('ko-KR')+'주';
+  const src=/^https:\/\/(?:www\.newspim\.com\/news\/view\/\d+|n\.news\.naver\.com\/mnews\/article\/\d+\/\d+)$/.test(v.url)?'<a style="color:#add8ff" href="'+v.url+'" target="_blank" rel="noopener noreferrer">원문 ↗</a>':'';
+  const r=APP.archive.research?.[code];
+  return '<div style="margin:6px 0;color:#86e6e6">'+esc(v.time)+' KST 장중 잠정 · '+src+'<br>외국인 '+qty(v.foreign)+' · 기관 '+qty(v.inst)+(r&&r.parts.flow==null&&Number.isFinite(r.estimatePoints)?'<br>잠정 반영 시 '+(r.points+r.estimatePoints)+'점 (수급 '+r.estimatePoints+'점 포함)':'')+'</div>';
+}
+function flowPanel(){
+  const a=APP.archive,box=$('#flowPanel');
+  if(!box)return;
+  box.style.display=APP.market==='us'||!a?.session?'none':'block';
+  if(box.style.display==='none')return;
+  const rows=Object.keys(a.intraday||{}).filter(c=>currentPair(c)).sort((x,y)=>a.intraday[y].ts-a.intraday[x].ts);
+  APP.pairExpiry=rows.length?Math.min(...rows.map(c=>Math.min(a.intraday[c].ts+7200,a.krPrices[c].quoteTs+1200)),a.asOf+1200):Infinity;
+  const daily=Object.values(a.research||{}).filter(r=>r.sameDay).length;
+  box.innerHTML='<details '+(box.querySelector?.("details")?.open?'open':'')+'><summary style="font-weight:700">장중 수급 · 잠정 '+rows.length+'개 · 수집일 일별 자료 '+daily+'개</summary><div style="margin:8px 0">'+esc(a.updatedAt)+' 기준 · 공개 기사 중 최근 2시간 내 양쪽 수량이 확인된 종목만 표시합니다. 동시 순매수 보도에 편중될 수 있으며 미수신은 0주를 뜻하지 않습니다. 잠정치는 추천 심사와 자동 배분에서 제외합니다.</div>'+
+  (rows.map(c=>'<div style="border-top:1px solid #375366;padding:9px 0">'+esc(a.krPrices[c].name)+' · '+esc(c)+pairHTML(c)+'</div>').join('')||(!fresh(a.asOf)?'시세 유효시간 경과 · 다음 수집 대기':a.intraday?'현재 유효한 장중 잠정 자료 없음':'새 수집기 자료 대기'))+'</details>';
+}
 function analysisCard(code,full=false){
   const raw=APP.archive,r=raw?.research?.[code];
   if(!r)return '<small>상세 수집 대상 밖 · 시세만 표시</small>';
@@ -1358,7 +1244,7 @@ function analysisCard(code,full=false){
   });
   const info=r.tags.length?r.tags.map(esc).join(' · '):r.related?'관련 기사에 가점 항목 없음':r.received?'수신 '+r.received+'건 중 24시간 내 종목명 일치 0건':'최근 종목 기사 미수신';
   const gaps=[];
-  if(!r.sameDay)gaps.push('당일 수급 미발표 또는 미수신');
+  if(!r.sameDay)gaps.push(currentPair(code)?'장중 잠정 · 일별 집계 대기':'당일 수급 미발표 또는 미수신');
   if(r.wick===null)gaps.push('고가 미확인');
   if(!r.tags.length)gaps.push('호재 가점 없음');
   const decision=raw.confirmed?.find(x=>x.code===code)?.chase;
@@ -1367,7 +1253,7 @@ function analysisCard(code,full=false){
   return `<div class="evidence" style="margin:8px 0;font-size:13px;line-height:1.65;overflow-wrap:anywhere">
    ${full?'':'<b style="color:#76e6ef">분석 '+r.points+' / 100점</b> · '+gaps.join(' · ')}
    <div style="color:#b2cce3">${line}</div>
-   <div>${flow}</div>
+   ${pairHTML(code)}<div>${flow}</div>
    <div>전일 거래량 대비 ${r.volume?r.volume+'%':'—'} · 고가 대비 ${r.wick===null?'—':(-r.wick).toFixed(2)+'%'}</div>
    <div style="color:#ffcf72">24시간 기사 ${r.related}건 · ${info}</div>
    ${links[0]||''}${links.length>1?'<details><summary>관련 기사 더 보기</summary>'+links.slice(1).join('')+'</details>':''}</div>`;
@@ -1430,6 +1316,7 @@ function strategyHTML(k,pool,preview=false){
     ${n&&rest.length?'<div style="margin-top:10px">추가 관찰 '+rest.length+'개</div>'+rest.slice(0,n).map((x,i)=>row(x,i,false)).join(''):''}${more}</section>`;
 }
 function renderPicks(){
+  flowPanel();
   const listEl = $('#pickList');
   const isUs = APP.market === 'us';
   const f = APP.styleFilter;
@@ -1885,7 +1772,7 @@ function delPos(i){
 
 window.addEventListener('DOMContentLoaded', () => {
   loadStore(); $('#riskIn').value=APP.riskPct;
-  updateTokenBtnUI();
+
   $('#seedIn').value = APP.seed;
   updateClock();
   setInterval(updateClock, 15000);
