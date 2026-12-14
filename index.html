@@ -286,14 +286,15 @@
     </div>
 
     <div class="sec-hd">
-      <h2 id="pickSecTitle">국내 종목 · 심사 통과 / 시세 관찰</h2>
+      <h2 id="pickSecTitle">국내 전략별 추천 · v2.6</h2>
       <span class="hint" id="pickCountHint">핵심 근거 · 목표가 · 매수 플랜</span>
     </div>
     <div class="feed-tabs" id="pickTabs">
       <button class="ftab active" data-pf="all" onclick="setPickFilter('all')">🔥 전체</button>
       <button class="ftab" data-pf="sectors" onclick="setPickFilter('sectors')">🏆 주도섹터·후속주</button>
       <button class="ftab" data-pf="smallmid" onclick="setPickFilter('smallmid')">🌱 중소형주</button>
-      <button class="ftab" data-pf="screen" onclick="setPickFilter('screen')">추천 후보</button>
+      <button class="ftab" data-pf="smrec" onclick="setPickFilter('smrec')">중소형주 추천</button>
+      <button class="ftab" data-pf="screen"  onclick="setPickFilter('screen')">추천 후보</button>
       <button class="ftab" data-pf="pullback" onclick="setPickFilter('pullback')">💎 덜 오른 호재 (-2%~+3%)</button>
       <button class="ftab" data-pf="closebet" onclick="setPickFilter('closebet')">🌙 오후 눌림·종가베팅</button>
       <button class="ftab" data-pf="chaseok" onclick="setPickFilter('chaseok')">🚀 추격 가능만</button>
@@ -915,7 +916,7 @@ async function fetchAllLiveNews(manual){
       sb.className = 'status-bar ok';
       const usCnt = APP.usData ? APP.usData.picks.length : 0;
       sb.className=APP.ready?'status-bar ok':'status-bar warn';
-      sb.textContent=APP.data.dateLabel+' · '+(APP.ready?'국내 시세 '+Object.keys(raw.krPrices||{}).length+'개 · 추천 후보 '+mergedPicks.length+'개':krWait(raw))+(APP.usData?' · 미장 '+usCnt+'개':' · 미장 자료 대기');
+      sb.textContent=APP.data.dateLabel+' · '+(APP.ready?'국내 시세 '+Object.keys(raw.krPrices||{}).length+'개 · 뉴스·수급 통과 '+mergedPicks.length+'개':krWait(raw))+(APP.usData?' · 미장 '+usCnt+'개':' · 미장 자료 대기');
     }
     renderAll();
     if (manual && !APP.ready) toast('수집 자료 표시 · 국장 추천 보류');
@@ -1098,7 +1099,7 @@ function setMarketMode(mkt){
   if ($('#calStrip')) $('#calStrip').style.display = isUs ? 'none' : '';
   if ($('#futCard')) $('#futCard').style.display = isUs ? 'none' : '';
   if ($('#stratFilter') && $('#stratFilter').parentElement) $('#stratFilter').parentElement.style.display = isUs ? 'none' : '';
-  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 종목 · 심사 통과 / 시세 관찰';
+  if ($('#pickSecTitle')) $('#pickSecTitle').textContent = isUs ? '🇺🇸 미국 지수·월가 뉴스 기반 상승 여력 종목' : '국내 전략별 추천 · v2.6';
   if ($('#newsSecTitle')) $('#newsSecTitle').textContent = isUs ? '🇺🇸 최근 미국 증시 & 월가 뉴스' : '⚡ 최근 한국 증시 뉴스 & 리포트';
   updateClock();
   renderAll();
@@ -1327,10 +1328,11 @@ function renderLeadingSectors(){
 }
 
 const krTabs={
- screen:['추천 후보','0% 이상 7% 미만 · 거래대금 300억 이상'],
- pullback:['덜 오른 호재','0~4% · 거래대금 300억 이상'],
+ smrec:['중소형주 추천','중소형주 · 0~7% 미만 · 거래대금 100억 이상'],
+ screen:['전체 추천','0% 이상 7% 미만 · 거래대금 300억 이상'],
+ pullback:['덜 오른 추천','0~4% · 거래대금 300억 이상'],
  closebet:['종가베팅','1.5~6.5% · 거래대금 500억 이상'],
- chaseok:['추격','2% 이상 7% 미만 · 거래대금 500억 이상'],
+ chaseok:['추격 종목','2% 이상 7% 미만 · 거래대금 500억 이상'],
  nochase:['급등 제외','0% 이상 7% 미만 · 거래대금 100억 이상']
 };
 function observe(k){
@@ -1342,19 +1344,46 @@ function observe(k){
     if(blocked&&!/^(당일 수급 미확인|고가 미확인)( · 고가 미확인)?$/.test(blocked))return false;
     const c=q.dayChg,t=q.tv;
     if(!Number.isFinite(c)||!Number.isFinite(t)||c<0||c>=7)return false;
+    if(k==='smrec')return q.capType==='중소형주'&&t>=100;
     if(k==='chaseok')return c>=2&&t>=500;
     if(k==='closebet')return c>=1.5&&c<=6.5&&t>=500;
     if(k==='pullback')return c<=4&&t>=300;
     return t>=(k==='nochase'?100:300);
   });
 }
-function watchHTML(k,rows,n){
+function strategy(k,rows){
   const raw=APP.archive;
-  const why=raw?.closeAllowed===false&&k==='closebet'?' · 일정 위험으로 최종 판정 보류':'';
-  const detail=k==='chaseok'?'추격 판정에는 호재·당일 순매수·고가 유지·75점 이상도 필요합니다.':k==='closebet'?'장중 수치로 분류합니다. 종가와 수급은 달라질 수 있습니다.':'거래대금 순서이며 뉴스와 수급 심사를 통과한 종목은 위에 별도로 표시합니다.';
-  if(!rows.length&&n)return '';
-  return '<section class="watch-only" style="padding:12px;background:#101e31;border-radius:14px;margin:10px 0"><b style="color:#ffcf72">시세 관찰 '+rows.length+'개 · 매수 신호 없음</b><div style="margin:6px 0;font-size:13px">'+krTabs[k][1]+why+'</div><div style="font-size:12px;color:#afc1da">'+detail+'</div>'+
-    rows.map(([code,q])=>'<a class="watch-row" data-code="'+code+'" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/'+code+'/total" style="display:block;color:#edf3ff;padding:12px 0;border-top:1px solid #30415a;text-decoration:none;margin-top:6px"><b>'+esc(q.name)+' ↗</b> <small>'+code+' · '+esc(q.capType)+'</small><div>'+fmtWon(q.px)+'　+'+q.dayChg.toFixed(2)+'%　'+q.tv.toLocaleString('ko-KR')+'억</div><small style="color:#b1c8e4">'+esc(raw.diagnostics?.[code]||raw.blocked?.[code]||'뉴스·수급 확인 전')+'</small></a>').join('')+'</section>';
+  const eligible=[], rest=[];
+  for(const [code,q] of rows){
+    const benchmark=raw.regime?.items?.find(x=>x.name===q.market)?.chg;
+    const gap=Number.isFinite(benchmark)?q.dayChg-benchmark:null;
+    const limited=raw.blocked?.[code]||raw.regime?.riskScale<=0||
+      (k==='closebet'&&raw.closeAllowed===false)||k==='nochase';
+    const good=!limited && gap!==null && (k==='pullback'||k==='closebet'? q.dayChg>0&&gap>=-1 : gap>0&&q.dayChg>0);
+    const item={code,q,gap};
+    (good?eligible:rest).push(item);
+  }
+  eligible.sort((a,b)=>k==='pullback'?a.q.dayChg-b.q.dayChg||b.q.tv-a.q.tv:
+    k==='chaseok'?b.gap-a.gap||b.q.tv-a.q.tv:b.q.tv-a.q.tv||b.gap-a.gap);
+  return {eligible,rest};
+}
+function strategyHTML(k,pool,preview=false){
+  const {eligible,rest}=pool,raw=APP.archive;
+  const rule=k==='closebet'?'소속 지수 대비 -1%p 이상인 종목을 거래대금 순으로 표시합니다. 장중 예비 순위로 마감까지 달라질 수 있습니다.':k==='pullback'?'상승률이 양수이고 소속 지수보다 1%p 넘게 뒤처지지 않은 종목을 상승률 낮은 순으로 표시합니다.':
+    '상승률이 양수이고 소속 지수를 앞선 종목을 '+(k==='chaseok'?'지수 대비 초과 상승률':'거래대금')+' 순으로 표시합니다.';
+  const row=({code,q,gap},i,ranked)=>`<a class="${ranked?'strategy-row':'watch-row'}" data-code="${code}" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/${code}/total" style="display:block;color:#edf3ff;padding:12px 0;border-top:1px solid #30415a;text-decoration:none;margin-top:6px">
+    <b>${ranked?'<span style="color:#67e8f9">'+(i+1)+'위</span> ':''}${esc(q.name)} ↗</b> <small>${code} · ${esc(q.capType)}</small>
+    <div style="margin:5px 0">${fmtWon(q.px)}　+${q.dayChg.toFixed(2)}%　${q.tv.toLocaleString('ko-KR')}억</div>
+    <small style="color:#b1c8e4">${esc(q.market)} 대비 ${gap===null?'미확인':(gap>0?'+':'')+gap.toFixed(2)+'%p'} · ${esc(raw.diagnostics?.[code]||raw.blocked?.[code]||'뉴스·수급 미검증')}</small></a>`;
+  const heading=k==='smrec'?'중소형주':k==='pullback'?'덜 오른 종목':k==='screen'?'전체':krTabs[k][0];
+  const more=preview&&eligible.length>3?`<button class="btn sm" onclick="setPickFilter('${k}')">순위 전체 ${eligible.length}개 보기</button>`:'';
+  const ranked=eligible.length?`<section style="padding:14px;background:#102738;border:1px solid #285667;border-radius:14px;margin:10px 0"><b style="color:#67e8f9">${heading} · 시세 기준 추천 ${eligible.length}개</b>
+   <div style="font-size:13px;margin:8px 0">${krTabs[k][1]}</div><div style="font-size:12px;color:#c6d8ec">${rule}</div>
+   <div style="font-size:12px;color:#ffcf72;margin-top:6px">뉴스·당일 수급 검증 전 · 매수 신호 없음</div>
+   ${eligible.slice(0,preview?3:eligible.length).map((x,i)=>row(x,i,true)).join('')}${more}</section>`:'';
+  if(preview)return ranked;
+  const why=k==='closebet'&&raw.closeAllowed===false?'일정 위험으로 종가 판정 보류':krTabs[k][1];
+  return ranked+(rest.length?`<section style="padding:14px;background:#101e31;border-radius:14px"><b>추가 관찰 ${rest.length}개</b><div style="font-size:13px">${why}</div>${rest.map((x,i)=>row(x,i,false)).join('')}</section>`:'');
 }
 function renderPicks(){
   const listEl = $('#pickList');
@@ -1391,24 +1420,26 @@ function renderPicks(){
   const pools={};
   if(!isUs){
     APP.nextWatchExpiry=Math.min(Infinity,...Object.values(APP.archive?.krPrices||{}).filter(q=>fresh(q.quoteTs)).map(q=>q.quoteTs+1200));
-    const counts={screen:basePicks.length,pullback:cntPull,closebet:cntClose,chaseok:cntChaseOk,nochase:cntNoChase};
+    const counts={smrec:basePicks.filter(isSmallMidPick).length,screen:basePicks.length,pullback:cntPull,closebet:cntClose,chaseok:cntChaseOk,nochase:cntNoChase};
     for(const [k,[label]] of Object.entries(krTabs)){
-      pools[k]=observe(k);
-      tabMap[k]=label+' · '+counts[k]+' / 관찰 '+pools[k].length;
+      pools[k]=strategy(k,observe(k));
+      tabMap[k]=label+' ('+(counts[k]+pools[k].eligible.length)+')'+(pools[k].rest.length?' · 관찰 '+pools[k].rest.length:'');
     }
   }
   document.querySelectorAll('#pickTabs .ftab').forEach(b => {
     const k = b.dataset.pf;
-    if (k === 'sectors'||k==='screen'||k==='chaseok') b.style.display = isUs ? 'none' : '';
+    if (k==='smrec'||k === 'sectors'||k==='screen'||k==='chaseok') b.style.display = isUs ? 'none' : '';
     if (tabMap[k]) b.textContent = tabMap[k];
     b.classList.toggle('active', k === pf);
   });
 
   if (!isUs && (pf==='all'||pf==='smallmid')){
     const hits=pf==='all'?basePicks:basePicks.filter(isSmallMidPick);
-    $('#pickCountHint').textContent='시세 '+(pf==='all'?cntAll:cntSmallMid)+'개 · 추천 후보 '+hits.length+'개';
-    listEl.innerHTML=hits.length?'<button class="btn primary sm" onclick="setPickFilter(\'screen\')">추천 후보 보기</button><div style="margin:7px 0">'+hits.map(x=>esc(x.name)).join(' · ')+'</div>':'';
-    if(!hits.length)listEl.textContent=!APP.ready?'추천 판정 보류':(APP.archive?.analyzedDetail===0?'추천 후보 0개 · 거래대금과 뉴스 조건을 함께 충족한 종목이 없습니다.':'추천 심사 통과 0개 · 전략별 관찰 목록을 확인하세요.');
+    const key=pf==='all'?'screen':'smrec', pool=pools[key];
+    $('#pickCountHint').textContent='시세 '+(pf==='all'?cntAll:cntSmallMid)+'개 · 추천 '+(hits.length+pool.eligible.length)+'개';
+    listEl.innerHTML=hits.length?`<button class="btn primary sm" onclick="setPickFilter('${key}')">뉴스·수급 통과 ${hits.length}개 보기</button><div>${hits.map(x=>esc(x.name)).join(' · ')}</div>`:'';
+    listEl.innerHTML+=strategyHTML(key,pool,true);
+    if(!hits.length&&!pool.eligible.length)listEl.textContent=!APP.ready?'추천 판정 보류':'추천 기준 충족 0개 · 전략 탭에서 관찰 목록을 확인하세요.';
     return;
   }
   if (!isUs && pf === 'sectors'){
@@ -1417,7 +1448,7 @@ function renderPicks(){
   }
 
   const picks = basePicks.filter(p => {
-    if (pf === 'smallmid') return isSmallMidPick(p);
+    if (pf === 'smallmid'||pf==='smrec') return isSmallMidPick(p);
     if (pf === 'chaseok') return isChaseOkPick(p);
     if (pf === 'pullback') return isPullbackPick(p);
     if (pf === 'closebet') return isCloseBetPick(p);
@@ -1431,11 +1462,11 @@ function renderPicks(){
     listEl.textContent='추천 계산 보류 · 위의 시세와 뉴스는 조회할 수 있습니다.';
     return;
   }
-  const watch=!isUs&&krTabs[pf]?watchHTML(pf,pools[pf],picks.length):'';
-  if(watch){
-    $('#pickCountHint').textContent='심사 통과 '+picks.length+'개 · 관찰 '+pools[pf].length+'개';
+  const watch=!isUs&&krTabs[pf]?strategyHTML(pf,pools[pf]):'';
+  if(!isUs&&krTabs[pf]){
+    $('#pickCountHint').textContent='뉴스·수급 통과 '+picks.length+'개 · 시세 추천 '+pools[pf].eligible.length+'개';
     if(!picks.length){
-      listEl.innerHTML='<div style="padding:8px 0">심사 통과 0개 · 뉴스 1차 통과 '+Number(APP.archive.analyzedDetail||0)+'개 · 최종 후보 '+APP.data.picks.length+'개</div>'+watch;
+      listEl.innerHTML=watch||('<div class="empty">'+(pf==='closebet'&&APP.archive.closeAllowed===false?'일정 위험으로 종가 판정 보류':krTabs[pf][1]+' · 적합 종목 없음')+'</div>');
       return;
     }
   }
