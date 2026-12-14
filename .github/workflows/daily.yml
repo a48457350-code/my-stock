@@ -1,9 +1,15 @@
 name: Daily KRX 300 Auto Update
 on:
+  push:
+    branches: [main]
+    paths: ['main.py', '.github/workflows/daily.yml']
   schedule:
     - cron: '7,22,37,52 23 * * 0-4'
     - cron: '7,22,37,52 0-11 * * 1-5'
   workflow_dispatch:
+concurrency:
+  group: daily-stock-refresh
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
