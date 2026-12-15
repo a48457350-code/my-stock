@@ -186,12 +186,29 @@
       </div>
     </div>
     <div style="display:flex;gap:5px;align-items:center">
-      <a class="btn sm" href="https://github.com/a48457350-code/my-stock/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer">수집 관리 ↗</a>
-      <button class="btn primary sm" id="refreshBtn" onclick="fetchAllLiveNews(true)">🔄 새로고침</button>
+      <button class="btn sm" id="ghTokenBtn" onclick="toggleTokenBox()" title="깃허브 즉시갱신 토큰 설정">🔑</button>
+      <button class="btn primary sm" id="refreshBtn" onclick="triggerLiveRefresh()">🔄 실시간 갱신</button>
     </div>
   </header>
 
   <div id="statusBar" class="status-bar">⏳ 오늘의 실시간 증시 뉴스와 증권사 리포트를 수집하는 중...</div>
+  <div id="ghTokenBox" class="ctrl-card" style="display:none;border-color:rgba(59,130,246,.45);margin-bottom:10px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <b style="font-size:12.5px;color:#93c5fd">🔑 버튼 원클릭 즉시 갱신 설정 (1회만 입력)</b>
+      <button class="btn sm" onclick="toggleTokenBox(false)">닫기</button>
+    </div>
+    <div style="font-size:11px;color:var(--dim);margin-bottom:8px;line-height:1.5">
+      GitHub 토큰을 한 번만 저장해 두면 <b>[🔄 실시간 갱신]</b> 버튼을 누를 때마다 서버가 즉시 최신 데이터를 긁어와 25~30초 만에 화면을 새로고침합니다. (토큰은 내 폰 브라우저에만 저장되며 외부로 전송되지 않습니다.)
+    </div>
+    <div style="display:flex;gap:6px;margin-bottom:6px">
+      <input id="ghTokenIn" type="password" placeholder="github_pat_... 토큰 붙여넣기" style="flex:1;background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:8px 9px;border-radius:9px;font-size:12px">
+      <button class="btn primary sm" onclick="saveGhToken()">저장</button>
+      <button class="btn bad sm" onclick="clearGhToken()">삭제</button>
+    </div>
+    <div style="font-size:10.5px;color:var(--faint)">
+      발급 경로: GitHub Settings → Developer settings → Fine-grained tokens (<b>my-stock</b> 저장소 · <b>Actions: Read and write</b> 허용)
+    </div>
+  </div>
   <div id="clockBar" class="clock-bar">🕒 장 시간 확인 중...</div>
   <div class="market-switch" id="marketSwitch">
     <button class="msw-btn kr active" data-mkt="kr" onclick="setMarketMode('kr')">🇰🇷 국장 (KRX·NXT)</button>
@@ -620,6 +637,122 @@ function updateClock(){
   $('#clockBar').innerHTML = `<span>🕒 <b>${hh}:${mm} KST</b> · ${lbl}</span><span style="color:var(--cyan);font-weight:700">${act}</span>`;
 }
 
+const GH_OWNER = 'a48457350-code';
+const GH_REPO = 'my-stock';
+const GH_WORKFLOW = 'daily.yml';
+
+function getGhToken(){
+  try { return (localStorage.getItem('myStockGhPatV1') || '').trim(); } catch(_){ return ''; }
+}
+function updateTokenBtnUI(){
+  const btn = $('#ghTokenBtn');
+  if (!btn) return;
+  const has = !!getGhToken();
+  btn.textContent = has ? '🔑 ON' : '🔑 연결';
+  btn.className = has ? 'btn good sm' : 'btn sm';
+}
+function toggleTokenBox(force){
+  const box = $('#ghTokenBox');
+  if (!box) return;
+  const show = typeof force === 'boolean' ? force : (box.style.display === 'none');
+  box.style.display = show ? 'block' : 'none';
+  if (show && $('#ghTokenIn')) $('#ghTokenIn').value = getGhToken();
+}
+function saveGhToken(){
+  const v = ($('#ghTokenIn').value || '').trim();
+  if (!v){ toast('토큰을 붙여넣어 주세요'); return; }
+  try { localStorage.setItem('myStockGhPatV1', v); } catch(_){}
+  updateTokenBtnUI();
+  toggleTokenBox(false);
+  toast('토큰 저장 완료! 이제 [🔄 실시간 갱신]을 누르면 즉시 서버 갱신됩니다.');
+}
+function clearGhToken(){
+  try { localStorage.removeItem('myStockGhPatV1'); } catch(_){}
+  if ($('#ghTokenIn')) $('#ghTokenIn').value = '';
+  updateTokenBtnUI();
+  toast('저장된 토큰을 삭제했습니다');
+}
+
+async function triggerLiveRefresh(){
+  const token = getGhToken();
+  if (!token){
+    // 토큰 미등록 시 기존 data.json만 먼저 새로 읽고 토큰 설정창 열기
+    await fetchAllLiveNews(true);
+    toggleTokenBox(true);
+    toast('버튼으로 즉시 서버 갱신하려면 🔑 토큰을 1회만 연결해 주세요!');
+    return;
+  }
+
+  APP.refreshing = true;
+  const btn = $('#refreshBtn'), sb = $('#statusBar');
+  if (btn){ btn.disabled = true; btn.textContent = '🚀 서버 실행 중...'; }
+  if (sb){ sb.className = 'status-bar'; sb.textContent = '🚀 GitHub 서버에 실시간 데이터 수집을 요청하는 중...'; }
+
+  try {
+    const startTs = Date.now();
+    const dispRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`, {
+      method: 'POST',
+      headers: {
+        'Authorization': 'Bearer ' + token,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ ref: 'main' })
+    });
+    if (!dispRes.ok){
+      const errTxt = await dispRes.text().catch(()=>'');
+      if (dispRes.status === 401 || dispRes.status === 403){
+        toggleTokenBox(true);
+        throw new Error('토큰 권한 오류 (Actions: Read and write 확인 필요)');
+      }
+      throw new Error(`실행 요청 실패 (HTTP ${dispRes.status}) ${errTxt.slice(0,60)}`);
+    }
+
+    if (sb) sb.textContent = '⏳ 서버가 국장·미장 실시간 뉴스와 시세를 수집 중입니다... (약 25~35초 소요)';
+
+    // 최대 90초 동안 4초 간격으로 Actions 완료 여부 확인
+    let finished = false;
+    for (let step = 1; step <= 22; step++){
+      await new Promise(r => setTimeout(r, 4000));
+      const sec = Math.round((Date.now() - startTs) / 1000);
+      if (btn) btn.textContent = `⏳ 수집 중 (${sec}초)`;
+      try {
+        const runsRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/runs?per_page=1&t=${Date.now()}`, {
+          headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json' },
+          cache: 'no-store'
+        });
+        if (runsRes.ok){
+          const rj = await runsRes.json();
+          const latest = (rj.workflow_runs || [])[0];
+          if (latest){
+            const created = new Date(latest.created_at).getTime();
+            if (created >= startTs - 15000){
+              if (latest.status === 'completed'){
+                if (latest.conclusion === 'success'){ finished = true; break; }
+                throw new Error('서버 실행 실패 (' + (latest.conclusion || 'error') + ')');
+              }
+              if (sb) sb.textContent = `⏳ 서버 실행 상태: ${latest.status === 'in_progress' ? '데이터 수집·분석 중' : '대기열 진입'} (${sec}초 경과)...`;
+            }
+          }
+        }
+      } catch(pollErr){
+        if (String(pollErr.message || '').includes('서버 실행 실패')) throw pollErr;
+      }
+    }
+
+    await fetchAllLiveNews(true);
+    if (finished) toast('✅ 방금 서버에서 수집한 최신 데이터로 갱신 완료!');
+    else toast('최신 데이터를 불러왔습니다 (서버 반영 중이면 10초 뒤 한 번 더 눌러주세요)');
+  } catch(e){
+    if (sb){ sb.className = 'status-bar warn'; sb.textContent = '⚠️ ' + (e.message || '즉시 갱신 실패'); }
+    toast(e.message || '즉시 갱신 실패');
+  } finally {
+    APP.refreshing = false;
+    if (btn){ btn.disabled = false; btn.textContent = '🔄 실시간 갱신'; }
+  }
+}
+
+// ── GitHub Actions(main.py)가 15분마다 갱신하는 ./data.json 직접 로드 (차단 0% · 100% 실시간 기사·선물·환율·만기 반영) ──
 async function fetchAllLiveNews(manual){
   const btn = $('#refreshBtn'), sb = $('#statusBar');
   if (btn){ btn.disabled = true; btn.textContent = '⏳ 불러오는 중...'; }
@@ -627,6 +760,16 @@ async function fetchAllLiveNews(manual){
 
   try {
     let raw = null;
+    const tok = getGhToken();
+    if (tok){
+      try {
+        const apiRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/data.json?ref=main&t=${Date.now()}`, {
+          headers: { 'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github.raw+json' },
+          cache: 'no-store'
+        });
+        if (apiRes.ok) raw = await apiRes.json();
+      } catch(_){}
+    }
     if (!raw){
       const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -846,7 +989,7 @@ async function fetchAllLiveNews(manual){
     renderAll();
     if (manual) toast('data.json을 아직 찾을 수 없어요 (Actions 1회 실행 필요)');
   } finally {
-    if (btn){ btn.disabled = false; btn.textContent = '🔄 새로고침'; }
+    if (btn){ btn.disabled = false; btn.textContent = '🔄 실시간 갱신'; }
   }
 }
 
@@ -1120,7 +1263,7 @@ function renderLeadingSectors(){
   const secs = APP.sectorsData || [];
   $('#pickCountHint').textContent = `오늘 주도 섹터 TOP ${secs.length} · 소액 1타 후속주 공략`;
   if (!secs.length){
-    listEl.innerHTML = '<div class="empty">아직 주도 섹터 데이터가 없습니다.<br>최신 <b>main.py</b> 업로드 후 <b>[🔄 새로고침]</b>을 1회 눌러주세요. (장중 상승률 +1.5%↑·거래대금 200억↑ 섹터 자동 포착)</div>';
+    listEl.innerHTML = '<div class="empty">아직 주도 섹터 데이터가 없습니다.<br>최신 <b>main.py</b> 업로드 후 <b>[🔄 실시간 갱신]</b>을 1회 눌러주세요. (장중 상승률 +1.5%↑·거래대금 200억↑ 섹터 자동 포착)</div>';
     return;
   }
 
@@ -1622,7 +1765,7 @@ function delPos(i){
 
 window.addEventListener('DOMContentLoaded', () => {
   loadStore();
-
+  updateTokenBtnUI();
   $('#seedIn').value = APP.seed;
   updateClock();
   setInterval(updateClock, 15000);
