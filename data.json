@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17 20:50 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-17 20:53 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-17 20:50 KST (미국 대형·중소형 190+종목)",
+    "updatedAt": "2026-12-17 20:53 KST (미국 대형·중소형 190+종목)",
     "regime": {
       "score": 92,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 173건(호재 55 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 172건(호재 57 · 주의 2), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -23,8 +23,8 @@
         "pct": 5.99
       },
       "vix": {
-        "px": 22.12,
-        "pct": -6.94
+        "px": 22.16,
+        "pct": -6.78
       }
     },
     "picks": [
@@ -200,7 +200,7 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: 월가 목표가 상향, AI·수주·환원",
+          "미국 실시간 기사 4건 포착: 월가 목표가 상향, AI·수주·환원",
           "핵심 근거: Cloudflare stock price target raised to $363 by Bernstein on AI deal",
           "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
         ],
@@ -279,23 +279,17 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: AI·수주·환원",
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
           "핵심 근거: Quantum Computing (QUBT) Could Be 69% Undervalued On THAAD Contract News",
           "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
         ],
-        "score": 99,
+        "score": 94,
         "news": [
           {
             "src": "US·SmallCap",
             "title": "Quantum Computing (QUBT) Could Be 69% Undervalued On THAAD Contract News",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRks5djFFSFFyRk5LeXVTZGZVVm5yNHAzbVU4WUxtSnljdmhCQVdUSUlmM0xUYzZXaVhiaXJ2SmttTHhRdk9McFlFeHFQckVkTlRGWGJiMUV1LTUwVkdfTERyOU5ndTFOVHhFdjNtTlBLMDF6UXhScEs1OTAxYm9xWW51SUx1Sl90TVIyTXlJTXRXbHExR0NnWTVPd3hlV0dSTXNoMHhtNl9VaVlsMVpqX2d4UWJ1OUF2dGFPZDNjRzRob0pJSTMtU0R6RWzSAdIBQVVfeXFMT1FUSWRxQXJNNnlSZU9HR1dDbEFrTVRXd3NDVE5OVjRmckZCeGEtOUtRWHg1a1l0YmpIdnVTU2k2OEk4SXFuNEgxQ1J5Rnk5c2pfMlJveXVFVmVHWHE5czJ1NmxRc1NjZXJVSjV3OGR3VnlmNTV3Z19rbXdXVW5iZmpYUjZkRzlXSDRIeGRqeXZKS1V1TkN0YldSclRVU01TTWwxMFFkckhLZ2o2R3lDMGhwQmV5VUpXZUhNNlpwREwtM0lBU1JuY1NnR3plbUN5bnlR?oc=5",
             "date": "Wed, 16 Dec 2026"
-          },
-          {
-            "src": "US·SmallCap",
-            "title": "Quantum Computing (QUBT) Stock Forecast & Analyst Price Targets",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfZ3dMTGN4Qks5eVZDMmh6N2tEYl9SWFJqVDJ5YVZrWUgxbzhGZ0o1UjYzcGlvbWpSc1BpTmhxTmRaOU5DMEE1bjZXWGlYOWpXeDF6VFlNeGI?oc=5",
-            "date": "Tue, 15 Dec 2026"
           },
           {
             "src": "US·SmallCap",
@@ -747,33 +741,6 @@
         ]
       },
       {
-        "code": "RGTI",
-        "name": "리게티컴퓨팅",
-        "sector": "양자컴퓨터",
-        "capType": "중소형주",
-        "px": 10.42,
-        "dayChg": -2.53,
-        "slPx": 9.79,
-        "tpPx": 11.67,
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: B. Riley maintains Buy on Rigetti, lowers price target to $25",
-          "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
-        ],
-        "score": 60,
-        "news": [
-          {
-            "src": "US·SmallCap",
-            "title": "B. Riley maintains Buy on Rigetti, lowers price target to $25",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUm1obHo3NG03TjN3U0hzaXVIVHZNWEx1OVg2UmVJYy13UHJDZFA1UU5ra283cWNiQjVJd3dnWWtiX0R0QS1LZjRDUmNzdGdkYWhyMXVRUno0ck9QOTV5VWN2UWpMOUF4c0hVa1cyNjRrNEVrTU5uMlZmcm1ScVNmQ2dra01XUTRZV3dmaWlHNkZKc01JcVVPVFYwRXNSbkhERVJWYWtUZWprQTRvSlE?oc=5",
-            "date": "Wed, 16 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "ASTS",
         "name": "AST스페이스모바일",
         "sector": "우주통신",
@@ -832,6 +799,33 @@
             "date": "Thu, 17 Dec 2026"
           }
         ]
+      },
+      {
+        "code": "QBTS",
+        "name": "디웨이브퀀텀",
+        "sector": "양자컴퓨터",
+        "capType": "중소형주",
+        "px": 8.69,
+        "dayChg": -0.91,
+        "slPx": 8.17,
+        "tpPx": 9.73,
+        "posTags": [
+          "미장 중소형 뉴스 포착"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: Buy D-Wave Quantum for a double, this analyst says",
+          "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
+        ],
+        "score": 60,
+        "news": [
+          {
+            "src": "US·SmallCap",
+            "title": "Buy D-Wave Quantum for a double, this analyst says",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnV5RGlVaVR0ajNOZGxXOGJRUkJrRks4X0RQS191RkpqLTdmTzRSem5XRVV4eW4xdGxSOGR1dkE5X1ZoVXlyckdzRG9kS3ZSSlRRTVZoazNsRVlPeXZxNmI3YXI1aU1vaHloaDU5QlM2TGRGc21oOFV3dzlKOVBlZ3BRSk56MklUbE93UDlwZnRoUQ?oc=5",
+            "date": "Wed, 16 Dec 2026"
+          }
+        ]
       }
     ],
     "smallMid": [
@@ -888,23 +882,17 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: AI·수주·환원",
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
           "핵심 근거: Quantum Computing (QUBT) Could Be 69% Undervalued On THAAD Contract News",
           "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
         ],
-        "score": 99,
+        "score": 94,
         "news": [
           {
             "src": "US·SmallCap",
             "title": "Quantum Computing (QUBT) Could Be 69% Undervalued On THAAD Contract News",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRks5djFFSFFyRk5LeXVTZGZVVm5yNHAzbVU4WUxtSnljdmhCQVdUSUlmM0xUYzZXaVhiaXJ2SmttTHhRdk9McFlFeHFQckVkTlRGWGJiMUV1LTUwVkdfTERyOU5ndTFOVHhFdjNtTlBLMDF6UXhScEs1OTAxYm9xWW51SUx1Sl90TVIyTXlJTXRXbHExR0NnWTVPd3hlV0dSTXNoMHhtNl9VaVlsMVpqX2d4UWJ1OUF2dGFPZDNjRzRob0pJSTMtU0R6RWzSAdIBQVVfeXFMT1FUSWRxQXJNNnlSZU9HR1dDbEFrTVRXd3NDVE5OVjRmckZCeGEtOUtRWHg1a1l0YmpIdnVTU2k2OEk4SXFuNEgxQ1J5Rnk5c2pfMlJveXVFVmVHWHE5czJ1NmxRc1NjZXJVSjV3OGR3VnlmNTV3Z19rbXdXVW5iZmpYUjZkRzlXSDRIeGRqeXZKS1V1TkN0YldSclRVU01TTWwxMFFkckhLZ2o2R3lDMGhwQmV5VUpXZUhNNlpwREwtM0lBU1JuY1NnR3plbUN5bnlR?oc=5",
             "date": "Wed, 16 Dec 2026"
-          },
-          {
-            "src": "US·SmallCap",
-            "title": "Quantum Computing (QUBT) Stock Forecast & Analyst Price Targets",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfZ3dMTGN4Qks5eVZDMmh6N2tEYl9SWFJqVDJ5YVZrWUgxbzhGZ0o1UjYzcGlvbWpSc1BpTmhxTmRaOU5DMEE1bjZXWGlYOWpXeDF6VFlNeGI?oc=5",
-            "date": "Tue, 15 Dec 2026"
           },
           {
             "src": "US·SmallCap",
@@ -1149,33 +1137,6 @@
         ]
       },
       {
-        "code": "RGTI",
-        "name": "리게티컴퓨팅",
-        "sector": "양자컴퓨터",
-        "capType": "중소형주",
-        "px": 10.42,
-        "dayChg": -2.53,
-        "slPx": 9.79,
-        "tpPx": 11.67,
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: B. Riley maintains Buy on Rigetti, lowers price target to $25",
-          "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
-        ],
-        "score": 60,
-        "news": [
-          {
-            "src": "US·SmallCap",
-            "title": "B. Riley maintains Buy on Rigetti, lowers price target to $25",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUm1obHo3NG03TjN3U0hzaXVIVHZNWEx1OVg2UmVJYy13UHJDZFA1UU5ra283cWNiQjVJd3dnWWtiX0R0QS1LZjRDUmNzdGdkYWhyMXVRUno0ck9QOTV5VWN2UWpMOUF4c0hVa1cyNjRrNEVrTU5uMlZmcm1ScVNmQ2dra01XUTRZV3dmaWlHNkZKc01JcVVPVFYwRXNSbkhERVJWYWtUZWprQTRvSlE?oc=5",
-            "date": "Wed, 16 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "ASTS",
         "name": "AST스페이스모바일",
         "sector": "우주통신",
@@ -1288,6 +1249,33 @@
             "date": "Thu, 17 Dec 2026"
           }
         ]
+      },
+      {
+        "code": "NNE",
+        "name": "나노뉴클리어",
+        "sector": "소형원전",
+        "capType": "중소형주",
+        "px": 6.48,
+        "dayChg": -1.22,
+        "slPx": 6.09,
+        "tpPx": 7.26,
+        "posTags": [
+          "미장 중소형 뉴스 포착"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: Analysts Offer Insights on Industrial Goods Companies: Waste Connections (WCN), Nano Nuclear Energy Inc. (NNE) and Union Pacific (UNP)",
+          "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
+        ],
+        "score": 60,
+        "news": [
+          {
+            "src": "US·SmallCap",
+            "title": "Analysts Offer Insights on Industrial Goods Companies: Waste Connections (WCN), Nano Nuclear Energy Inc. (NNE) and Union Pacific (UNP)",
+            "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQWmhkMjItdWUwZ3lDa1Bka3FxR0JyYS15LUN3SU4tbU1GYV9TOG5qbmNaQk9mVjFPZC1ibnlOcVBvODM3aHh4LV9HNS1iZGVjZTRMbDRETWtkMzh5ZUFpcnNVLUtXV0JiVG5nRWNBNG9HNjZLNjZZZ1BQcGJBWVRGQ09ldFJra1ByMGh5N2xrLUk0ODdCT0p5VlRKdUJpcnZONFNXU0JJNDlZYUxsMk1ldVhuV0YwZUtMenNfTnpsZzY0VVQ2Y3ZRWTd6MXJfMDMyckcxNnZENDRCdXBuemNraWtoa1pxZXd3S2tkcXdYb19ucUVyYW1wLU04WnJQQzN4dmVzbDg2MVQwNTl6Z1pXNl9QWEV2cDFnazZiR05zVXdnLW9ZbHFvZWVNbGFlUWJUeExz?oc=5",
+            "date": "Wed, 16 Dec 2026"
+          }
+        ]
       }
     ],
     "pullback": [
@@ -1344,7 +1332,7 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: 월가 목표가 상향, AI·수주·환원",
+          "미국 실시간 기사 4건 포착: 월가 목표가 상향, AI·수주·환원",
           "핵심 근거: Cloudflare stock price target raised to $363 by Bernstein on AI deal",
           "미국 지수 반영: S&P500 +1.17% · 나스닥 +1.48% · 필라반도체 +5.99%"
         ],
@@ -1746,12 +1734,6 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Wall Street Analysts Are Bullish on Top Industrial Goods Picks",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU1FjdGh1QTNYWVN5Q1M2VG1KTE83MlNzUXRuWHhQTXBUcDZ3OWlvUDE3RjFPNlFmQ3BuY3FEc0JOamdXMWx6aUpYR3JNWFg3WEZuM1JVbWx0cEtsNWNOSDYzUVNBOVQwWlVOYk1QRThIbHFLNjhWdDJDZEd6SHB3Q1VZLUR0bjZwRk4weXF3NXdpZm5DQ1FaVDV3SE9mY0lpc3JBYTQtSGd1dXFFVWJwMDVhSGdOODhoVTNVTlFKUUpEZ0JZeklRNk9LY25nQkZZR2p4NWpBNlNFbkVBNjlfVGlSWQ?oc=5",
-        "date": "Thu, 17 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "Cloudflare stock price target raised to $363 by Bernstein on AI deal",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX1RzX2tFTll6cVdOZF9PcDA4MU5NNG83M2xLNWtUZUZYOHdmT2cwbHYweFBZbkl6UG1SdnlEU21jdWtSc19QbzhzeWdCNloxTWcxd0pBQVZadHdkUVRkdU12S2hOZHJVZllPMVFnNkhvTjZFODlxbkhRZW1jSlRncjZMWTY3cXhqZzJVU3VRcFVkT1hsVnktUVJXcmxoRllQX29IRklZZF92UVp5TzVFM2Vzc1BVeW1EYVlLMHFlMVBHc1BBWXc?oc=5",
         "date": "Wed, 16 Dec 2026"
@@ -1770,9 +1752,9 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "XPeng Inc. Stock 12‑Month Price Target Raised to $14.13, Implies 64% Upside",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXJPNkhIR05taEk5YnRDN2pTWmFFcUtkZmtlWVRlSUtvTDlEN04zNkROUFZnVDZIWFpqYkdJd3V6bEl0TTFxclhiUEpnbHcxcVRfX1RNV0poZ2hZYnJPTUs0dlM3WVdNRmxQWjMwODRjTzVQNXd3RlRpMjJaeUJ1VEtHbURYR2JnZG1BR0pHdENPZ3pLMlVxbTZwR2RCemFWVWZUcmpMU0J1dTc3bEFnWFJKM255cjkzTmtQZUprQ3c0dHlQSy1BU25MeXlFQQ?oc=5",
-        "date": "Thu, 17 Dec 2026"
+        "title": "Citigroup raises Leidos Holdings price target to $163, maintains Buy",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZU15M2FJMWlQWTI5QktlbUJHbzVUX2xLUkpYVUlLcnpZUS12ZEc1N1JIc0M4T0xIQU5RRkFpVkFRN2l0Y0FQaHA4TGU1bXJTUmdNR01SSXZhNTNLVGdUU25kRHhCc09jR3lLa3I4T1JGeWhVWTl6dXdFbkFkVklyVEl1a1FWblFjT0dtVFNnUnR3TG1PeXFfbWlYcU43RF9ZSWVjaDNfem5UdGlIa3FpNnhWVnBxRjJmVmFBZg?oc=5",
+        "date": "Wed, 16 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -1788,14 +1770,20 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Corpay, Inc. Stock 12‑Month Price Target Raised to $511.53, Implies 18% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGEwSGtNcE9FbFFGZUpkM1ZnYzhRRS1zUEkwLXhJMXI5RHU3SjVtMEpLVXJpMlNaMGJidWp0VUttZ2hlRE5sTFZEU0tybUNHVnAtNjlVMmVoVzBaVEwxS1dudW1icE44b0Z2M293NW9waVo2cW9KV296TThtS3pleUxiSXRXY0ZpT1htQTd4Wm1xTDhZWVpxTWtOcU03QzBNMjB6S0xoQ0s4SFJVNDRfWXUxWmt2OGI3Vk1SX1lKc2ZvdFFKQ0p5M3IxNHNsNjl2?oc=5",
-        "date": "Wed, 16 Dec 2026"
+        "title": "XPeng Inc. Stock 12‑Month Price Target Raised to $14.13, Implies 64% Upside",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXJPNkhIR05taEk5YnRDN2pTWmFFcUtkZmtlWVRlSUtvTDlEN04zNkROUFZnVDZIWFpqYkdJd3V6bEl0TTFxclhiUEpnbHcxcVRfX1RNV0poZ2hZYnJPTUs0dlM3WVdNRmxQWjMwODRjTzVQNXd3RlRpMjJaeUJ1VEtHbURYR2JnZG1BR0pHdENPZ3pLMlVxbTZwR2RCemFWVWZUcmpMU0J1dTc3bEFnWFJKM255cjkzTmtQZUprQ3c0dHlQSy1BU25MeXlFQQ?oc=5",
+        "date": "Thu, 17 Dec 2026"
       },
       {
         "src": "WallSt·PT",
         "title": "Analysts Offer Insights on Financial Companies: Arthur J Gallagher & Co (AJG) and Robinhood (HOOD)",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2VKUDJpU18xQXZpRHhYdU5DQUtJVDIwUmdoZ0lXNlNqRFZqS2VUbWRFQVNYSlZFS0F2YkRzSVdYWld5NncwMlpOSXdZbUp3UGQ5RlNKRDhIbEpaWlFQWGROVE9nMDUyaGlLMVBjeFdFQlJKaVlqT2xrSGE1WE9CTG5QRy16a2FFd3hVcU9Eell5YTFyT19Ya1JVRVAyM01GVlNDYUJ5b2RmaWUya2RhRnl5TkV0WHBwNHZNN0ctbjk5QWpRV0JicmR2U1pSMWgta2dWSWZLc3paOGdVWWE1SE94V3g5cjNQZ2FDdUJ3WlBjZTFjdkYyTk9UbXJzdEtFWkJfSGg3bw?oc=5",
+        "date": "Wed, 16 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Corpay, Inc. Stock 12‑Month Price Target Raised to $511.53, Implies 18% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGEwSGtNcE9FbFFGZUpkM1ZnYzhRRS1zUEkwLXhJMXI5RHU3SjVtMEpLVXJpMlNaMGJidWp0VUttZ2hlRE5sTFZEU0tybUNHVnAtNjlVMmVoVzBaVEwxS1dudW1icE44b0Z2M293NW9waVo2cW9KV296TThtS3pleUxiSXRXY0ZpT1htQTd4Wm1xTDhZWVpxTWtOcU03QzBNMjB6S0xoQ0s4SFJVNDRfWXUxWmt2OGI3Vk1SX1lKc2ZvdFFKQ0p5M3IxNHNsNjl2?oc=5",
         "date": "Wed, 16 Dec 2026"
       },
       {
@@ -1824,12 +1812,6 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Citigroup raises Leidos Holdings price target to $163, maintains Buy",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZU15M2FJMWlQWTI5QktlbUJHbzVUX2xLUkpYVUlLcnpZUS12ZEc1N1JIc0M4T0xIQU5RRkFpVkFRN2l0Y0FQaHA4TGU1bXJTUmdNR01SSXZhNTNLVGdUU25kRHhCc09jR3lLa3I4T1JGeWhVWTl6dXdFbkFkVklyVEl1a1FWblFjT0dtVFNnUnR3TG1PeXFfbWlYcU43RF9ZSWVjaDNfem5UdGlIa3FpNnhWVnBxRjJmVmFBZg?oc=5",
-        "date": "Wed, 16 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "\"The painful phase is behind us\": A BofA analyst sees potential for Disney shares to rise 50%",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1JHd09xSTJuRXYwenIwdUhmVzU0OGtqVGVXOHNTc29sZldYczBPV213NkxFQTEyV1lRSzVDNk5ITFV4QUxkWlhWTlNHUFluNnAzU1RSbnRzcjRrS0FMYXVvRWFDZUhscjRpMWx3WjZLYmZEd0o1QXJJNUV2RlhlaDJoVVNGRjNCckluUUNqMEp4UGRzdlBMVXo2bm53b3NfUkxJbjgzWW5NMGdoajZLZWNWZXdPdndfQkhyTi1B?oc=5",
         "date": "Wed, 16 Dec 2026"
@@ -1848,12 +1830,6 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Absci stock price target raised to $19 by BTIG on hair loss trial data",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1k4VzZ4QmxWYWd3cU9uaVgtZFJQZjQ1M2xQR3NCUll0VTBjSmpKbHZlcUprMzRGMlBJZ2NwR1k5M0lMSk14WkNxSXhtMm52NjJUVkJuQzJYTDViWlRKcjdla3hsVFZGSV9BMXJybHVQSUFSaDhQNXdpN1NXR2hibnlwSnlPdTB6bG02UUJwSEpaVnVheTVreTBPREFvZEpGaE1jOEwtVFdNQUc2QmxELW5ZNVVvc05YNGFTbFB2cDBFWFBPM2dEcA?oc=5",
-        "date": "Wed, 16 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "TG Therapeutics, Inc. Stock 12‑Month Price Target Raised to $65.2, Implies 2% Upside",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzNITWNBbTVFYUlSd1pCcE1WTkhYUGY4TlliUGcxbW8ycU4zSUpPM1pzZ3VtRmZveV9CQ25ZRHVudGNCQTl3Y3ZKUGVoSFVPUEJnNTdyUEljWG1nVWprY096N21NYjNoY2pzVjVaLVU4QXZuNUdPZXhvdFV1QmtJcm5obF9sTGtBTkpYVUZMNzZsZ25TV294cm5abjdMUnpHLVNhbTNIRXFPTlNaY0xyUEVfbGdmam1ndC1IVGg0YnpRVEZNcWdtSXVTXzFFZE93dU1uNnhZd2I?oc=5",
         "date": "Tue, 15 Dec 2026"
@@ -1866,14 +1842,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "DUOL Maintained Buy by DA Davidson -- Price Target Raised to $190",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3U0REp3VkpQLTY3clFSenhHTnlYRXFTcDlLNXgtdjBhakhPeHY2NjZPSkg4c0MtM1JSQ2p3WmhzaV9fZW9LdjF0Wk82Sk15REp5QUlVM3l1UTIta1RLMkc2N1pwYUlqaTVySmw1QnV1emdiMFd1d0VMTzNkOHV2R0tKMTRsX0x0SExyZVlTMm5YNHZPbHJnM1NKTlZyYWJpRUE?oc=5",
-        "date": "Wed, 16 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "MIRM Maintained Buy by Stifel, Price Target Raised to $162",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHFnZE9NanpyWUV4Y1k2REMwbE9GamYxMU9xVXVWSTJVRjJOTUhkZHJxOEpWMVJ2X05KQjF2SWNfd3NJU2FQY0tfbjNydFp0TUdsSjdZaVFOM1Ntc2hYUDVvanVROVVIUmRLYTRLRHNxV2luOFdaSEMwMFRVNGxlTlVGRGNUTTVQNFc0Q3pQcVBvdUJ4LXNicHF6WQ?oc=5",
+        "title": "Absci stock price target raised to $19 by BTIG on hair loss trial data",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1k4VzZ4QmxWYWd3cU9uaVgtZFJQZjQ1M2xQR3NCUll0VTBjSmpKbHZlcUprMzRGMlBJZ2NwR1k5M0lMSk14WkNxSXhtMm52NjJUVkJuQzJYTDViWlRKcjdla3hsVFZGSV9BMXJybHVQSUFSaDhQNXdpN1NXR2hibnlwSnlPdTB6bG02UUJwSEpaVnVheTVreTBPREFvZEpGaE1jOEwtVFdNQUc2QmxELW5ZNVVvc05YNGFTbFB2cDBFWFBPM2dEcA?oc=5",
         "date": "Wed, 16 Dec 2026"
       },
       {
@@ -1884,8 +1854,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Citigroup raises Clean Harbors price target to $379",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0VnLWkwbjhROUxSZE9aMVZCZE96QzJXMG5hZWlrR1Jqc2FtZkpIdERFb0YxUGlmVFRoYmtFRXVJeWNZdjd5UG5Jb2ZIRi1Ya2VGazlpWVJzRnN5X2tEZ093VE5aZzVNZEt0MnRkVmc2VEs0VG55NTQyLWJxNWxPTHVDMnBlNG5QS3dBUFdfOFJOYzlORTZCQzE2UmJoNTgxblVzVXZ4b3NGR2RWc3VyRg?oc=5",
+        "title": "DUOL Maintained Buy by DA Davidson -- Price Target Raised to $190",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3U0REp3VkpQLTY3clFSenhHTnlYRXFTcDlLNXgtdjBhakhPeHY2NjZPSkg4c0MtM1JSQ2p3WmhzaV9fZW9LdjF0Wk82Sk15REp5QUlVM3l1UTIta1RLMkc2N1pwYUlqaTVySmw1QnV1emdiMFd1d0VMTzNkOHV2R0tKMTRsX0x0SExyZVlTMm5YNHZPbHJnM1NKTlZyYWJpRUE?oc=5",
         "date": "Wed, 16 Dec 2026"
       },
       {
@@ -1893,6 +1863,24 @@
         "title": "Liberty Global Ltd. Stock 12‑Month Price Target Raised to $13.91, Implies 23% Upside",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnVWRC0yRUhQTktJN0xBSnJmY2JsVHJEZGNLbGxrcnVoclFwT0E5OG1wRVFlcERxZWFRQnFzbTZHUWhkTkc0VjVNTWkzWV9uZ3RNMDdzcXJkWTB6NFNncTRqRDZXVUdaY2JTQ0ViS3ptVzkyaVpEOGJWbUV6RURuQ3JuVXN0Rm9TaWdudWg0VEc1YjQ2aGhtaTM3NkNYSWROZERXWXFUNmw5bklpVkZKREt2OFF0aTEzWG42blVwMzJFRmNSNzNJRS1IdGc1TWpsVm44bVdkSGtjZw?oc=5",
         "date": "Tue, 15 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Pinnacle West Capital Corporation Stock 12‑Month Price Target Raised to $108.29, Implies 12% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNktCRGQzUnBLUUIybVdjNTc3S2VoZV9ySVpIS2xwWWFFbFFIVkRBYlVxd21TRDlBV3lJd2lna0htTXlsVllfRUFqeVo0REpUWWZyaFpuLTJldEUzY2dnR2FCOF9YdjNRRmlFYWdXN1VKVFZLWE5naV9obHF5YW1MTFUzal9wN0NGcFhfdkx5c1RoY3N2Tnkxd01KSkVjaUdOVl9HblhSY01tUjJYdFB2YkNYQVF4SzJvM091Y0kzY2s0QkpxU1hsZHhiR3FWRkhvU2NBWXZNZVJQNTBtdlpHSUxKakw5SWV2cmhNNlhhUQ?oc=5",
+        "date": "Tue, 15 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "MIRM Maintained Buy by Stifel, Price Target Raised to $162",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHFnZE9NanpyWUV4Y1k2REMwbE9GamYxMU9xVXVWSTJVRjJOTUhkZHJxOEpWMVJ2X05KQjF2SWNfd3NJU2FQY0tfbjNydFp0TUdsSjdZaVFOM1Ntc2hYUDVvanVROVVIUmRLYTRLRHNxV2luOFdaSEMwMFRVNGxlTlVGRGNUTTVQNFc0Q3pQcVBvdUJ4LXNicHF6WQ?oc=5",
+        "date": "Wed, 16 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Citigroup raises Clean Harbors price target to $379",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0VnLWkwbjhROUxSZE9aMVZCZE96QzJXMG5hZWlrR1Jqc2FtZkpIdERFb0YxUGlmVFRoYmtFRXVJeWNZdjd5UG5Jb2ZIRi1Ya2VGazlpWVJzRnN5X2tEZ093VE5aZzVNZEt0MnRkVmc2VEs0VG55NTQyLWJxNWxPTHVDMnBlNG5QS3dBUFdfOFJOYzlORTZCQzE2UmJoNTgxblVzVXZ4b3NGR2RWc3VyRg?oc=5",
+        "date": "Wed, 16 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -7750,101 +7738,15 @@
       "pct": 2.46
     },
     "futNasdaq": {
-      "px": 26981.75,
-      "pct": 1.74
+      "px": 26974.25,
+      "pct": 1.71
     },
     "fxKrw": {
-      "px": 1345.94,
-      "pct": -0.64
+      "px": 1346.38,
+      "pct": -0.61
     }
   },
   "swing": [
-    {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "capType": "대형주",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "slPx": 539600,
-      "tpPx": 624800,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 3.5,
-      "tradingVal": 820,
-      "posTags": [
-        "주주환원"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 820억",
-        "🆕 최근 속보(12/17 20:37): SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-        "당일 누적 호재 2건(50/50점): 주주환원",
-        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
-        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
-        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -0.36,
-      "volRatio": 91,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "🆕네이버속보",
-          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
-          "date": "12/17 20:37"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
-          "date": "12/17 19:56"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
-          "date": "12/17 19:48"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3...",
-          "url": "https://n.news.naver.com/mnews/article/028/0002837388",
-          "date": "12/17 18:24"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 820억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 559480,
-        "buyHigh": 570840,
-        "tp1": 602080,
-        "tp2": 636160,
-        "sl": 552096
-      }
-    },
     {
       "code": "005930",
       "name": "삼성전자",
@@ -7862,7 +7764,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.9% · 거래대금 31,274억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.9% · 거래대금 31,274억",
         "🆕 최근 속보(12/17 20:40): “삼성 지분 15% 요구했다는 허위 뉴스가 전 세계를 모욕”",
         "당일 누적 호재 3건(40/50점): 주주환원",
         "실수급 반영(38점): 거래대금 31,274억 · 거래량 107% · 기관 순매수 · 고점대비 -0.4%",
@@ -7948,7 +7850,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +1.6% · 거래대금 1,222억",
+        "🆕 오늘 첫 포착(20:53): 현재 +1.6% · 거래대금 1,222억",
         "🆕 최근 속보(12/17 20:16): KB자산운용 대표에 이현경 미래운용 부사장",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(26점): 거래대금 1,222억 · 거래량 53% · 외국인 순매수 · 고점대비 -0.4%",
@@ -7984,10 +7886,10 @@
           "date": "12/17 19:03"
         },
         {
-          "src": "네이버종목",
-          "title": "[THE FINANCE] 갈피 못 잡는 증시… ‘바벨 전략’ 꺼내볼까",
-          "url": "https://n.news.naver.com/mnews/article/029/0003065119",
-          "date": "12/17 17:16"
+          "src": "종목뉴스",
+          "title": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSHRLOGNZV3lNSklrbUd1Y3RjVmtScnVYTmlfcjRWVXZjbFF3WDg0MmhtSC1ZN19fUDB5U2dkVmF3SzZkMlZIVVlTbTFQR3VoX0N6MzhoRk1haVYyLXh3dlRTQUxtWHp5NXpaRTdjS0ZhTDltVXfSAXpBVV95cUxOcGxHTkRjTWd0eHNtZ2VqN3pLMDYtRXBGbDdwYTc3RTlyNDYtV3l2dHAzNkpvaTF6TWlZaXNwdjIwQmZ3MzdCdnBFNWpxYzJlMUhVbUVIek9zaVVMZVhYQTdEM2V3ckhRa2d3ZklCSmp2QlZ5X0dJY3V6QQ?oc=5",
+          "date": "12/17 18:04"
         }
       ],
       "safetyChecks": [
@@ -8015,6 +7917,97 @@
         "tp2": 154336,
         "sl": 133942
       }
+    },
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 568000.0,
+      "dayChg": 3.46,
+      "slPx": 539600,
+      "tpPx": 624800,
+      "ev": 2.9,
+      "winRate": 79,
+      "rs60": 3.5,
+      "tradingVal": 820,
+      "posTags": [
+        "주주환원"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 820억",
+        "🚨 실시간 악재/물량 주의: 35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+        "🆕 최근 속보(12/17 20:52): 35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+        "당일 누적 호재 2건(50/50점): 주주환원",
+        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
+        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
+        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
+      ],
+      "score": 59,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": -0.36,
+      "volRatio": 91,
+      "chase": {
+        "level": "wait",
+        "badge": "🟡 눌림 후 진입 (조건부 추격)",
+        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
+        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+      },
+      "news": [
+        {
+          "src": "🆕네이버속보",
+          "title": "35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+          "url": "https://n.news.naver.com/mnews/article/018/0006427278",
+          "date": "12/17 20:52"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
+          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
+          "date": "12/17 20:37"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
+          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
+          "date": "12/17 19:56"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
+          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
+          "date": "12/17 19:48"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 820억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        },
+        {
+          "ok": false,
+          "text": "🚨 악재·해지 기사 주의"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 559480,
+        "buyHigh": 570840,
+        "tp1": 602080,
+        "tp2": 636160,
+        "sl": 552096
+      }
     }
   ],
   "pullback": [
@@ -8035,7 +8028,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.9% · 거래대금 31,274억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.9% · 거래대금 31,274억",
         "🆕 최근 속보(12/17 20:40): “삼성 지분 15% 요구했다는 허위 뉴스가 전 세계를 모욕”",
         "당일 누적 호재 3건(40/50점): 주주환원",
         "실수급 반영(38점): 거래대금 31,274억 · 거래량 107% · 기관 순매수 · 고점대비 -0.4%",
@@ -8105,92 +8098,6 @@
       }
     },
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "capType": "대형주",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "slPx": 539600,
-      "tpPx": 624800,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 3.5,
-      "tradingVal": 820,
-      "posTags": [
-        "주주환원"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 820억",
-        "🆕 최근 속보(12/17 20:37): SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-        "당일 누적 호재 2건(50/50점): 주주환원",
-        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
-        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
-        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -0.36,
-      "volRatio": 91,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "🆕네이버속보",
-          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
-          "date": "12/17 20:37"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
-          "date": "12/17 19:56"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
-          "date": "12/17 19:48"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3...",
-          "url": "https://n.news.naver.com/mnews/article/028/0002837388",
-          "date": "12/17 18:24"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 820억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 559480,
-        "buyHigh": 570840,
-        "tp1": 602080,
-        "tp2": 636160,
-        "sl": 552096
-      }
-    },
-    {
       "code": "353200",
       "name": "대덕전자",
       "market": "코스피",
@@ -8207,7 +8114,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 887억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 887억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 887억 · 거래량 108% · 외국인 순매수 · 고점대비 -1.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 887억 · +3.46%)",
@@ -8225,6 +8132,12 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "대덕전자, 8만 5100원에 마감… 전일 대비 1.43% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKWHlUQXJHMTNRUzBSTk5jVkhfRGdiWFZBenFfdTk5RTVQeW9lVVhLN1pic01LclZoa1NLWUMyTXgwS2hyV1dEVUFDQQ?oc=5",
+          "date": "12/17 16:40"
+        },
+        {
           "src": "네이버종목",
           "title": "美 반도체주 훈풍에 기판주도 들썩…LG이노텍 7%↑[핫종목]",
           "url": "https://n.news.naver.com/mnews/article/421/0009337081",
@@ -8241,12 +8154,6 @@
           "title": "반도체 훈풍에 기판·소부장株도 ‘쑥’…삼성전기·LG이노텍 7%대↑[...",
           "url": "https://n.news.naver.com/mnews/article/011/0004689029",
           "date": "12/03 14:23"
-        },
-        {
-          "src": "네이버종목",
-          "title": "젠슨 황 복귀에도 반도체주 약세…AI 투자 불확실성에 종목별 희비",
-          "url": "https://n.news.naver.com/mnews/article/018/0006415461",
-          "date": "11/25 16:26"
         }
       ],
       "safetyChecks": [
@@ -8292,7 +8199,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +1.6% · 거래대금 1,222억",
+        "🆕 오늘 첫 포착(20:53): 현재 +1.6% · 거래대금 1,222억",
         "🆕 최근 속보(12/17 20:16): KB자산운용 대표에 이현경 미래운용 부사장",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(26점): 거래대금 1,222억 · 거래량 53% · 외국인 순매수 · 고점대비 -0.4%",
@@ -8328,10 +8235,10 @@
           "date": "12/17 19:03"
         },
         {
-          "src": "네이버종목",
-          "title": "[THE FINANCE] 갈피 못 잡는 증시… ‘바벨 전략’ 꺼내볼까",
-          "url": "https://n.news.naver.com/mnews/article/029/0003065119",
-          "date": "12/17 17:16"
+          "src": "종목뉴스",
+          "title": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSHRLOGNZV3lNSklrbUd1Y3RjVmtScnVYTmlfcjRWVXZjbFF3WDg0MmhtSC1ZN19fUDB5U2dkVmF3SzZkMlZIVVlTbTFQR3VoX0N6MzhoRk1haVYyLXh3dlRTQUxtWHp5NXpaRTdjS0ZhTDltVXfSAXpBVV95cUxOcGxHTkRjTWd0eHNtZ2VqN3pLMDYtRXBGbDdwYTc3RTlyNDYtV3l2dHAzNkpvaTF6TWlZaXNwdjIwQmZ3MzdCdnBFNWpxYzJlMUhVbUVIek9zaVVMZVhYQTdEM2V3ckhRa2d3ZklCSmp2QlZ5X0dJY3V6QQ?oc=5",
+          "date": "12/17 18:04"
         }
       ],
       "safetyChecks": [
@@ -8379,7 +8286,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.9% · 거래대금 31,274억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.9% · 거래대금 31,274억",
         "🆕 최근 속보(12/17 20:40): “삼성 지분 15% 요구했다는 허위 뉴스가 전 세계를 모욕”",
         "당일 누적 호재 3건(40/50점): 주주환원",
         "실수급 반영(38점): 거래대금 31,274억 · 거래량 107% · 기관 순매수 · 고점대비 -0.4%",
@@ -8449,92 +8356,6 @@
       }
     },
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "capType": "대형주",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "slPx": 539600,
-      "tpPx": 624800,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 3.5,
-      "tradingVal": 820,
-      "posTags": [
-        "주주환원"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 820억",
-        "🆕 최근 속보(12/17 20:37): SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-        "당일 누적 호재 2건(50/50점): 주주환원",
-        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
-        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
-        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -0.36,
-      "volRatio": 91,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "🆕네이버속보",
-          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
-          "date": "12/17 20:37"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
-          "date": "12/17 19:56"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
-          "date": "12/17 19:48"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3...",
-          "url": "https://n.news.naver.com/mnews/article/028/0002837388",
-          "date": "12/17 18:24"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 820억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 559480,
-        "buyHigh": 570840,
-        "tp1": 602080,
-        "tp2": 636160,
-        "sl": 552096
-      }
-    },
-    {
       "code": "353200",
       "name": "대덕전자",
       "market": "코스피",
@@ -8551,7 +8372,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 887억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 887억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 887억 · 거래량 108% · 외국인 순매수 · 고점대비 -1.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 887억 · +3.46%)",
@@ -8569,6 +8390,12 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "대덕전자, 8만 5100원에 마감… 전일 대비 1.43% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKWHlUQXJHMTNRUzBSTk5jVkhfRGdiWFZBenFfdTk5RTVQeW9lVVhLN1pic01LclZoa1NLWUMyTXgwS2hyV1dEVUFDQQ?oc=5",
+          "date": "12/17 16:40"
+        },
+        {
           "src": "네이버종목",
           "title": "美 반도체주 훈풍에 기판주도 들썩…LG이노텍 7%↑[핫종목]",
           "url": "https://n.news.naver.com/mnews/article/421/0009337081",
@@ -8585,12 +8412,6 @@
           "title": "반도체 훈풍에 기판·소부장株도 ‘쑥’…삼성전기·LG이노텍 7%대↑[...",
           "url": "https://n.news.naver.com/mnews/article/011/0004689029",
           "date": "12/03 14:23"
-        },
-        {
-          "src": "네이버종목",
-          "title": "젠슨 황 복귀에도 반도체주 약세…AI 투자 불확실성에 종목별 희비",
-          "url": "https://n.news.naver.com/mnews/article/018/0006415461",
-          "date": "11/25 16:26"
         }
       ],
       "safetyChecks": [
@@ -8636,7 +8457,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +1.6% · 거래대금 1,222억",
+        "🆕 오늘 첫 포착(20:53): 현재 +1.6% · 거래대금 1,222억",
         "🆕 최근 속보(12/17 20:16): KB자산운용 대표에 이현경 미래운용 부사장",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(26점): 거래대금 1,222억 · 거래량 53% · 외국인 순매수 · 고점대비 -0.4%",
@@ -8672,10 +8493,10 @@
           "date": "12/17 19:03"
         },
         {
-          "src": "네이버종목",
-          "title": "[THE FINANCE] 갈피 못 잡는 증시… ‘바벨 전략’ 꺼내볼까",
-          "url": "https://n.news.naver.com/mnews/article/029/0003065119",
-          "date": "12/17 17:16"
+          "src": "종목뉴스",
+          "title": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSHRLOGNZV3lNSklrbUd1Y3RjVmtScnVYTmlfcjRWVXZjbFF3WDg0MmhtSC1ZN19fUDB5U2dkVmF3SzZkMlZIVVlTbTFQR3VoX0N6MzhoRk1haVYyLXh3dlRTQUxtWHp5NXpaRTdjS0ZhTDltVXfSAXpBVV95cUxOcGxHTkRjTWd0eHNtZ2VqN3pLMDYtRXBGbDdwYTc3RTlyNDYtV3l2dHAzNkpvaTF6TWlZaXNwdjIwQmZ3MzdCdnBFNWpxYzJlMUhVbUVIek9zaVVMZVhYQTdEM2V3ckhRa2d3ZklCSmp2QlZ5X0dJY3V6QQ?oc=5",
+          "date": "12/17 18:04"
         }
       ],
       "safetyChecks": [
@@ -8707,92 +8528,6 @@
   ],
   "openBet": [
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "capType": "대형주",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "slPx": 539600,
-      "tpPx": 624800,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 3.5,
-      "tradingVal": 820,
-      "posTags": [
-        "주주환원"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 820억",
-        "🆕 최근 속보(12/17 20:37): SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-        "당일 누적 호재 2건(50/50점): 주주환원",
-        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
-        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
-        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -0.36,
-      "volRatio": 91,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "🆕네이버속보",
-          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
-          "date": "12/17 20:37"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
-          "date": "12/17 19:56"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
-          "date": "12/17 19:48"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3...",
-          "url": "https://n.news.naver.com/mnews/article/028/0002837388",
-          "date": "12/17 18:24"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 820억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 559480,
-        "buyHigh": 570840,
-        "tp1": 602080,
-        "tp2": 636160,
-        "sl": 552096
-      }
-    },
-    {
       "code": "005930",
       "name": "삼성전자",
       "market": "코스피",
@@ -8809,7 +8544,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.9% · 거래대금 31,274억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.9% · 거래대금 31,274억",
         "🆕 최근 속보(12/17 20:40): “삼성 지분 15% 요구했다는 허위 뉴스가 전 세계를 모욕”",
         "당일 누적 호재 3건(40/50점): 주주환원",
         "실수급 반영(38점): 거래대금 31,274억 · 거래량 107% · 기관 순매수 · 고점대비 -0.4%",
@@ -8895,7 +8630,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 887억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 887억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 887억 · 거래량 108% · 외국인 순매수 · 고점대비 -1.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 887억 · +3.46%)",
@@ -8913,6 +8648,12 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "대덕전자, 8만 5100원에 마감… 전일 대비 1.43% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKWHlUQXJHMTNRUzBSTk5jVkhfRGdiWFZBenFfdTk5RTVQeW9lVVhLN1pic01LclZoa1NLWUMyTXgwS2hyV1dEVUFDQQ?oc=5",
+          "date": "12/17 16:40"
+        },
+        {
           "src": "네이버종목",
           "title": "美 반도체주 훈풍에 기판주도 들썩…LG이노텍 7%↑[핫종목]",
           "url": "https://n.news.naver.com/mnews/article/421/0009337081",
@@ -8929,12 +8670,6 @@
           "title": "반도체 훈풍에 기판·소부장株도 ‘쑥’…삼성전기·LG이노텍 7%대↑[...",
           "url": "https://n.news.naver.com/mnews/article/011/0004689029",
           "date": "12/03 14:23"
-        },
-        {
-          "src": "네이버종목",
-          "title": "젠슨 황 복귀에도 반도체주 약세…AI 투자 불확실성에 종목별 희비",
-          "url": "https://n.news.naver.com/mnews/article/018/0006415461",
-          "date": "11/25 16:26"
         }
       ],
       "safetyChecks": [
@@ -8980,7 +8715,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +1.6% · 거래대금 1,222억",
+        "🆕 오늘 첫 포착(20:53): 현재 +1.6% · 거래대금 1,222억",
         "🆕 최근 속보(12/17 20:16): KB자산운용 대표에 이현경 미래운용 부사장",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(26점): 거래대금 1,222억 · 거래량 53% · 외국인 순매수 · 고점대비 -0.4%",
@@ -9016,10 +8751,10 @@
           "date": "12/17 19:03"
         },
         {
-          "src": "네이버종목",
-          "title": "[THE FINANCE] 갈피 못 잡는 증시… ‘바벨 전략’ 꺼내볼까",
-          "url": "https://n.news.naver.com/mnews/article/029/0003065119",
-          "date": "12/17 17:16"
+          "src": "종목뉴스",
+          "title": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSHRLOGNZV3lNSklrbUd1Y3RjVmtScnVYTmlfcjRWVXZjbFF3WDg0MmhtSC1ZN19fUDB5U2dkVmF3SzZkMlZIVVlTbTFQR3VoX0N6MzhoRk1haVYyLXh3dlRTQUxtWHp5NXpaRTdjS0ZhTDltVXfSAXpBVV95cUxOcGxHTkRjTWd0eHNtZ2VqN3pLMDYtRXBGbDdwYTc3RTlyNDYtV3l2dHAzNkpvaTF6TWlZaXNwdjIwQmZ3MzdCdnBFNWpxYzJlMUhVbUVIek9zaVVMZVhYQTdEM2V3ckhRa2d3ZklCSmp2QlZ5X0dJY3V6QQ?oc=5",
+          "date": "12/17 18:04"
         }
       ],
       "safetyChecks": [
@@ -9049,6 +8784,97 @@
       }
     },
     {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "capType": "대형주",
+      "px": 568000.0,
+      "dayChg": 3.46,
+      "slPx": 539600,
+      "tpPx": 624800,
+      "ev": 2.9,
+      "winRate": 79,
+      "rs60": 3.5,
+      "tradingVal": 820,
+      "posTags": [
+        "주주환원"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 820억",
+        "🚨 실시간 악재/물량 주의: 35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+        "🆕 최근 속보(12/17 20:52): 35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+        "당일 누적 호재 2건(50/50점): 주주환원",
+        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
+        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
+        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
+      ],
+      "score": 59,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": -0.36,
+      "volRatio": 91,
+      "chase": {
+        "level": "wait",
+        "badge": "🟡 눌림 후 진입 (조건부 추격)",
+        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
+        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+      },
+      "news": [
+        {
+          "src": "🆕네이버속보",
+          "title": "35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익 93% 증발",
+          "url": "https://n.news.naver.com/mnews/article/018/0006427278",
+          "date": "12/17 20:52"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
+          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
+          "date": "12/17 20:37"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
+          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
+          "date": "12/17 19:56"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
+          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
+          "date": "12/17 19:48"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 820억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        },
+        {
+          "ok": false,
+          "text": "🚨 악재·해지 기사 주의"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 559480,
+        "buyHigh": 570840,
+        "tp1": 602080,
+        "tp2": 636160,
+        "sl": 552096
+      }
+    },
+    {
       "code": "027360",
       "name": "아주IB투자",
       "market": "코스닥",
@@ -9065,7 +8891,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.2% · 거래대금 768억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.2% · 거래대금 768억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(26점): 거래대금 768억 · 거래량 167% · 외국인 순매수 · 고점대비 -6.8%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 768억 · +3.24%)",
@@ -9127,7 +8953,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +9.9% · 거래대금 521억",
+        "🆕 오늘 첫 포착(20:53): 현재 +9.9% · 거래대금 521억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 521억 · 거래량 249% · 외인·기관 쌍끌이 · 고점대비 -1.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 521억 · +9.88%)",
@@ -9196,92 +9022,6 @@
       }
     },
     {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "capType": "대형주",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "slPx": 539600,
-      "tpPx": 624800,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 3.5,
-      "tradingVal": 820,
-      "posTags": [
-        "주주환원"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 820억",
-        "🆕 최근 속보(12/17 20:37): SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-        "당일 누적 호재 2건(50/50점): 주주환원",
-        "실수급 반영(29점): 거래대금 820억 · 거래량 91% · 기관 순매수 · 고점대비 -2.1%",
-        "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
-        "🌱 52주 고점 대비 낙폭과대(-38.3%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -0.36,
-      "volRatio": 91,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +3.5% · 거래대금 820억 · 고점대비 -2.1% · 기관 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "🆕네이버속보",
-          "title": "SK인천석유화학, 비톨과 공동경영…SK이노 1조 실탄 확보",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114653",
-          "date": "12/17 20:37"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "SK이노, 1.4조에 인천석화 지분 절반 넘겨… 비톨과 공동경영",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183926",
-          "date": "12/17 19:56"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "같은 실적 내도 이익 반토막…지주사 회계기준 변경 쇼크 온다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427264",
-          "date": "12/17 19:48"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3...",
-          "url": "https://n.news.naver.com/mnews/article/028/0002837388",
-          "date": "12/17 18:24"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 820억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 559480,
-        "buyHigh": 570840,
-        "tp1": 602080,
-        "tp2": 636160,
-        "sl": 552096
-      }
-    },
-    {
       "code": "005930",
       "name": "삼성전자",
       "market": "코스피",
@@ -9298,7 +9038,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.9% · 거래대금 31,274억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.9% · 거래대금 31,274억",
         "🆕 최근 속보(12/17 20:40): “삼성 지분 15% 요구했다는 허위 뉴스가 전 세계를 모욕”",
         "당일 누적 호재 3건(40/50점): 주주환원",
         "실수급 반영(38점): 거래대금 31,274억 · 거래량 107% · 기관 순매수 · 고점대비 -0.4%",
@@ -9384,7 +9124,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +7.6% · 거래대금 344억",
+        "🆕 오늘 첫 포착(20:53): 현재 +7.6% · 거래대금 344억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(46점): 거래대금 344억 · 거래량 129% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 344억 · +7.57%)",
@@ -9402,6 +9142,18 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "메타케어·루닛 펄쩍 뛰었는데…실적 갈림길 선 의료기기, 옥석 가리기 칼바람",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMUFCaXJ0amZmaUJVNExKTUZRTjJ6R2k2X3pjWVNXWU5NQ1BiaENmSzlOLUxBWTBuTWZWeFdfYS1uOGtEa1NidEN0Yzh5UkxkRWpuNGtUTEIzSU1mdGtlYU8yQkU3N245UFJNOHBUT3BMYXPSAXdBVV95cUxOdFNuUEVXSDFBSGQ4UkN5UG1PbHpHREVjeUNDNnJwUkhVOTJXVlBzcWowZXoyaWxhOGhRWml5OHpuWkZkYmV2OF80bDhiZW04TTNOWFVCcFVpWVozN1kxZW16dm1vTUMxLUk5YjJ0YU5fM3pPM0VyTQ?oc=5",
+          "date": "12/17 15:20"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "루닛, 카카오 '톡톡박사'에 의료정보 제공…병원용 생성형 AI도 매출 발생",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rQkxodElYVU5WbUF6RnpNSkNHZEVHaExmV1ZzcWFqcmp5Q0lBYlZWNWw0V2ZLZThBYVQtSlFLX0RLYkRNcTMyUHFuTUVDdHFDbXRpVU1pdF8yUVdlMXpSM09ZdGlicTk5RVFoOW9RNzNhUVE?oc=5",
+          "date": "12/17 10:21"
+        },
+        {
           "src": "네이버종목",
           "title": "루닛, 英 정부 주도 유방암 AI 임상 참여… 영국 여성 70만명 실증",
           "url": "https://n.news.naver.com/mnews/article/243/0000107217",
@@ -9412,18 +9164,6 @@
           "title": "진료기록부터 보험청구까지...병원 행정 파고드는 의료 AI",
           "url": "https://n.news.naver.com/mnews/article/011/0004691768",
           "date": "12/11 07:01"
-        },
-        {
-          "src": "네이버종목",
-          "title": "루닛, 유방암 위험 예측 AI 美 FDA 허가 재도전",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776083",
-          "date": "12/10 15:10"
-        },
-        {
-          "src": "네이버종목",
-          "title": "루닛, MS 마켓플레이스서 의료 생성형 AI 판매…글로벌 유통망 확보",
-          "url": "https://n.news.naver.com/mnews/article/030/0003492976",
-          "date": "12/03 15:06"
         }
       ],
       "safetyChecks": [
@@ -9469,7 +9209,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +8.1% · 거래대금 389억",
+        "🆕 오늘 첫 포착(20:53): 현재 +8.1% · 거래대금 389억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 389억 · 거래량 165% · 기관 순매수 · 고점대비 -0.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 389억 · +8.13%)",
@@ -9554,7 +9294,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +8.6% · 거래대금 472억",
+        "🆕 오늘 첫 포착(20:53): 현재 +8.6% · 거래대금 472억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 472억 · 거래량 106% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 472억 · +8.62%)"
@@ -9620,6 +9360,91 @@
         "tp2": 7336,
         "sl": 6367
       }
+    },
+    {
+      "code": "090710",
+      "name": "휴림로봇",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 7550.0,
+      "dayChg": 8.17,
+      "slPx": 7172,
+      "tpPx": 8305,
+      "ev": 2.2,
+      "winRate": 72,
+      "rs60": 8.2,
+      "tradingVal": 1068,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(20:53): 현재 +8.2% · 거래대금 1,068억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(40점): 거래대금 1,068억 · 🔥거래량 418% · 외인·기관 쌍끌이 · 고점대비 -6.7%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,068억 · +8.17%)",
+        "🌱 52주 고점 대비 낙폭과대(-71.6%) — 바닥 반등 구간"
+      ],
+      "score": 72,
+      "flowLabel": "외인·기관 쌍끌이",
+      "prevDayChg": -4.74,
+      "volRatio": 418,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -6.7% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "휴림로봇 주가 6%대 반등…공매도 금지 효과는?",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZjJXZm9VZ2VtVjlGME9BTVN1Nm1rMEJyX0F3bV9sLVNsV0lrMXktbVNxWm5WNVREVUNJSUhZWTFOYnl0YzI1VGE4NXZ6bGdra3J0RHRCV1pDVm13LUw1Ti04RlVLRy13TlZyOG1zZGVmUQ?oc=5",
+          "date": "12/17 15:10"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "휴림로봇 뛰고 LG씨엔에스 가세…제조업 AI 전환주에 무슨 바람이?",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBad2xxYVhLTkZlaW5SNUU3YkZtWWE2bHRhM0xOcW14Wjk4cUh4eVR2VTJJRVYwQVEtbFFJamkyYjlRWU9FRXAzbU02OFloS2J5Q0EwUzhuSEJtcEpHTW51eHVHVndsQU1ESzhFc1N4LXpXcWPSAXdBVV95cUxPZFk1LVFPekVoOXM3TWI5dmRkUUxzZkp6TEgtU0FKb2UxU0syUG4xT1E2OFZuaGVKXzI0SWxnZVVMbjRSOGlnVE5iSlVLR0VIWE5aTXV1c2NRcHNaU1BDR2NUQm0tWjFBdkN3NjlDanVSSFh3VG50SQ?oc=5",
+          "date": "12/17 13:18"
+        },
+        {
+          "src": "네이버종목",
+          "title": "코스피, 상승폭 줄여 5130선 등락… 외국인 ‘팔자’ 전환",
+          "url": "https://n.news.naver.com/mnews/article/366/0001212297",
+          "date": "12/17 11:36"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "[특징주] 휴림로봇, 뚜렷한 공시 없이 장중 8%대 강세",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81b3ZaR0ptWGotMVprdlZPWUYxMkpVQXBPRlMwSkF4cGVUUndoMXRyYVFTbzZfTlhiSE94eVkyTnBndldzZXJSdEVKcw?oc=5",
+          "date": "12/17 10:25"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 -4.7%/당일 +8.2%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 1,068억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 7172,
+        "buyHigh": 7361,
+        "tp1": 8003,
+        "tp2": 8456,
+        "sl": 7339
+      }
     }
   ],
   "smallMid": [
@@ -9640,7 +9465,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +9.9% · 거래대금 521억",
+        "🆕 오늘 첫 포착(20:53): 현재 +9.9% · 거래대금 521억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 521억 · 거래량 249% · 외인·기관 쌍끌이 · 고점대비 -1.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 521억 · +9.88%)",
@@ -9725,7 +9550,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +11.7% · 거래대금 270억",
+        "🆕 오늘 첫 포착(20:53): 현재 +11.7% · 거래대금 270억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(48점): 거래대금 270억 · 거래량 172% · 외인·기관 쌍끌이 · 고점대비 -0.0%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 270억 · +11.74%)"
@@ -9809,7 +9634,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +7.6% · 거래대금 344억",
+        "🆕 오늘 첫 포착(20:53): 현재 +7.6% · 거래대금 344억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(46점): 거래대금 344억 · 거래량 129% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 344억 · +7.57%)",
@@ -9827,6 +9652,18 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "메타케어·루닛 펄쩍 뛰었는데…실적 갈림길 선 의료기기, 옥석 가리기 칼바람",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMUFCaXJ0amZmaUJVNExKTUZRTjJ6R2k2X3pjWVNXWU5NQ1BiaENmSzlOLUxBWTBuTWZWeFdfYS1uOGtEa1NidEN0Yzh5UkxkRWpuNGtUTEIzSU1mdGtlYU8yQkU3N245UFJNOHBUT3BMYXPSAXdBVV95cUxOdFNuUEVXSDFBSGQ4UkN5UG1PbHpHREVjeUNDNnJwUkhVOTJXVlBzcWowZXoyaWxhOGhRWml5OHpuWkZkYmV2OF80bDhiZW04TTNOWFVCcFVpWVozN1kxZW16dm1vTUMxLUk5YjJ0YU5fM3pPM0VyTQ?oc=5",
+          "date": "12/17 15:20"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "루닛, 카카오 '톡톡박사'에 의료정보 제공…병원용 생성형 AI도 매출 발생",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rQkxodElYVU5WbUF6RnpNSkNHZEVHaExmV1ZzcWFqcmp5Q0lBYlZWNWw0V2ZLZThBYVQtSlFLX0RLYkRNcTMyUHFuTUVDdHFDbXRpVU1pdF8yUVdlMXpSM09ZdGlicTk5RVFoOW9RNzNhUVE?oc=5",
+          "date": "12/17 10:21"
+        },
+        {
           "src": "네이버종목",
           "title": "루닛, 英 정부 주도 유방암 AI 임상 참여… 영국 여성 70만명 실증",
           "url": "https://n.news.naver.com/mnews/article/243/0000107217",
@@ -9837,18 +9674,6 @@
           "title": "진료기록부터 보험청구까지...병원 행정 파고드는 의료 AI",
           "url": "https://n.news.naver.com/mnews/article/011/0004691768",
           "date": "12/11 07:01"
-        },
-        {
-          "src": "네이버종목",
-          "title": "루닛, 유방암 위험 예측 AI 美 FDA 허가 재도전",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776083",
-          "date": "12/10 15:10"
-        },
-        {
-          "src": "네이버종목",
-          "title": "루닛, MS 마켓플레이스서 의료 생성형 AI 판매…글로벌 유통망 확보",
-          "url": "https://n.news.naver.com/mnews/article/030/0003492976",
-          "date": "12/03 15:06"
         }
       ],
       "safetyChecks": [
@@ -9894,7 +9719,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +8.1% · 거래대금 389억",
+        "🆕 오늘 첫 포착(20:53): 현재 +8.1% · 거래대금 389억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 389억 · 거래량 165% · 기관 순매수 · 고점대비 -0.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 389억 · +8.13%)",
@@ -9979,7 +9804,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +8.6% · 거래대금 472억",
+        "🆕 오늘 첫 포착(20:53): 현재 +8.6% · 거래대금 472억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 472억 · 거래량 106% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 472억 · +8.62%)"
@@ -10063,7 +9888,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +8.2% · 거래대금 1,068억",
+        "🆕 오늘 첫 포착(20:53): 현재 +8.2% · 거래대금 1,068억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(40점): 거래대금 1,068억 · 🔥거래량 418% · 외인·기관 쌍끌이 · 고점대비 -6.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,068억 · +8.17%)",
@@ -10148,7 +9973,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +9.8% · 거래대금 243억",
+        "🆕 오늘 첫 포착(20:53): 현재 +9.8% · 거래대금 243억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(40점): 거래대금 243억 · 거래량 192% · 기관 순매수 · 고점대비 -1.0%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 243억 · +9.79%)",
@@ -10233,7 +10058,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.5% · 거래대금 887억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.5% · 거래대금 887억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 887억 · 거래량 108% · 외국인 순매수 · 고점대비 -1.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 887억 · +3.46%)",
@@ -10251,6 +10076,12 @@
       },
       "news": [
         {
+          "src": "종목뉴스",
+          "title": "대덕전자, 8만 5100원에 마감… 전일 대비 1.43% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKWHlUQXJHMTNRUzBSTk5jVkhfRGdiWFZBenFfdTk5RTVQeW9lVVhLN1pic01LclZoa1NLWUMyTXgwS2hyV1dEVUFDQQ?oc=5",
+          "date": "12/17 16:40"
+        },
+        {
           "src": "네이버종목",
           "title": "美 반도체주 훈풍에 기판주도 들썩…LG이노텍 7%↑[핫종목]",
           "url": "https://n.news.naver.com/mnews/article/421/0009337081",
@@ -10267,12 +10098,6 @@
           "title": "반도체 훈풍에 기판·소부장株도 ‘쑥’…삼성전기·LG이노텍 7%대↑[...",
           "url": "https://n.news.naver.com/mnews/article/011/0004689029",
           "date": "12/03 14:23"
-        },
-        {
-          "src": "네이버종목",
-          "title": "젠슨 황 복귀에도 반도체주 약세…AI 투자 불확실성에 종목별 희비",
-          "url": "https://n.news.naver.com/mnews/article/018/0006415461",
-          "date": "11/25 16:26"
         }
       ],
       "safetyChecks": [
@@ -10318,7 +10143,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +5.3% · 거래대금 478억",
+        "🆕 오늘 첫 포착(20:53): 현재 +5.3% · 거래대금 478억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 478억 · 거래량 105% · 외국인 순매수 · 고점대비 -1.9%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 478억 · +5.27%)"
@@ -10402,7 +10227,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +11.0% · 거래대금 458억",
+        "🆕 오늘 첫 포착(20:53): 현재 +11.0% · 거래대금 458억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 458억 · 거래량 137% · 외국인 순매수 · 고점대비 -0.3%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 458억 · +10.99%)"
@@ -10486,7 +10311,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +7.7% · 거래대금 325억",
+        "🆕 오늘 첫 포착(20:53): 현재 +7.7% · 거래대금 325억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 325억 · 거래량 134% · 기관 순매수 · 고점대비 -0.8%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 325억 · +7.73%)",
@@ -10571,7 +10396,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +11.2% · 거래대금 897억",
+        "🆕 오늘 첫 포착(20:53): 현재 +11.2% · 거래대금 897억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(32점): 거래대금 897억 · 🔥거래량 718% · 외국인 순매수 · 고점대비 -5.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 897억 · +11.21%)"
@@ -10655,7 +10480,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +9.2% · 거래대금 315억",
+        "🆕 오늘 첫 포착(20:53): 현재 +9.2% · 거래대금 315억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(32점): 거래대금 315억 · 🔥거래량 566% · 기관 순매수 · 고점대비 -9.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 315억 · +9.22%)",
@@ -10740,7 +10565,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +6.9% · 거래대금 2,039억",
+        "🆕 오늘 첫 포착(20:53): 현재 +6.9% · 거래대금 2,039억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(26점): 거래대금 2,039억 · 거래량 167% · 기관 순매수 · 고점대비 -7.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 2,039억 · +6.94%)"
@@ -10824,7 +10649,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:50): 현재 +3.2% · 거래대금 768억",
+        "🆕 오늘 첫 포착(20:53): 현재 +3.2% · 거래대금 768억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(26점): 거래대금 768억 · 거래량 167% · 외국인 순매수 · 고점대비 -6.8%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 768억 · +3.24%)",
@@ -10886,15 +10711,6 @@
       "dayChg": 11.74,
       "rs60": 80,
       "ev": 3.0
-    },
-    {
-      "code": "034730",
-      "name": "SK",
-      "market": "코스피",
-      "px": 568000.0,
-      "dayChg": 3.46,
-      "rs60": 79,
-      "ev": 2.9
     },
     {
       "code": "005930",
@@ -11012,6 +10828,15 @@
       "dayChg": 1.55,
       "rs60": 60,
       "ev": 1.0
+    },
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "px": 568000.0,
+      "dayChg": 3.46,
+      "rs60": 59,
+      "ev": 2.9
     },
     {
       "code": "263860",
@@ -11263,15 +11088,15 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[모닝 리포트] \"유가 급락에 제주항공 날개…목표가 30% 상향\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWWRoV2NsV2dkNGdfQnlsS2Q3azFKY1F1N242bTNNeVFLaldaaXVvN0J5WVBWNXR4aTdJWktjUVh3VTEyQUZSbHYzSUtiQVgtMEgtWlJsQXVQTXE2?oc=5",
-      "date": "12/17 08:08"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[모닝 리포트] \"삼성전자, 100조 규모 주주환원 기대…목표가 40만원\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIQnZ0R0lBOFk0d21oOHhFT2JaYURqamktc1FQODFlTy14cUNERWxhWVpuMFRLT0Z6Q21zajhKYzFzVllpZ0Q0ZWxKZ1NONUFFdnhma1dBaU1sM2tE?oc=5",
       "date": "12/17 08:10"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "[모닝 리포트] \"유가 급락에 제주항공 날개…목표가 30% 상향\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWWRoV2NsV2dkNGdfQnlsS2Q3azFKY1F1N242bTNNeVFLaldaaXVvN0J5WVBWNXR4aTdJWktjUVh3VTEyQUZSbHYzSUtiQVgtMEgtWlJsQXVQTXE2?oc=5",
+      "date": "12/17 08:08"
     },
     {
       "src": "구글·리포트",
