@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18 23:19 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-18 23:27 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-18 23:19 KST (미국 대형·중소형 190+종목)",
+    "updatedAt": "2026-12-18 23:27 KST (미국 대형·중소형 190+종목)",
     "regime": {
       "score": 93,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 175건(호재 36 · 주의 3), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 175건(호재 37 · 주의 3), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -38,13 +38,13 @@
         "pos52": 42.0
       },
       "vix": {
-        "px": 20.46,
-        "pct": 0.39,
+        "px": 20.33,
+        "pct": -0.24,
         "prevChg": -14.26,
-        "chg3d": -19.45,
+        "chg3d": -19.96,
         "volRatio": 0.0,
         "tradingValM": 0.0,
-        "pos52": 26.6
+        "pos52": 26.1
       }
     },
     "picks": [
@@ -85,10 +85,11 @@
         "slPx": 129.5,
         "tpPx": 154.3,
         "posTags": [
+          "AI·수주·환원",
           "실적 서프라이즈"
         ],
         "why": [
-          "미국 실시간 기사 15건 포착: 실적 서프라이즈",
+          "미국 실시간 기사 15건 포착: AI·수주·환원, 실적 서프라이즈",
           "핵심 근거: Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
           "미국 지수 반영: S&P500 +3.19% · 나스닥 +4.14% · 필라반도체 +8.65%"
         ],
@@ -280,16 +281,22 @@
           "월가 목표가 상향"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
+          "미국 실시간 기사 2건 포착: 월가 목표가 상향",
           "핵심 근거: [월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
           "미국 지수 반영: S&P500 +3.19% · 나스닥 +4.14% · 필라반도체 +8.65%"
         ],
-        "score": 81,
+        "score": 86,
         "news": [
           {
             "src": "구글·미장",
             "title": "[월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkY1R4cHFMdGxLSTlTcmdISlF4dWpPTFFuNXBhc1F5djgtNDE1S0RTeVVMcmFoTThEam9kVkVhMFFfYU8xaVJ4b2xXR0p6SVJHTGVaY0pPQ0VJdm5t?oc=5",
+            "date": "Thu, 17 Dec 2026"
+          },
+          {
+            "src": "구글·미장",
+            "title": "월가, GM·캐터필러·맥도날드 등 투자의견 매수로 상향",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjdKYUtnYjRkZ0JnZ1JNMUZ3Ujl3Tnd3TXd5aHNmWnV5UERCblRkUnA4TXZqMzBzQV9HSzFKTG4tb0c5TzAzYlowRkhocUljNXJ1a3prVUZOWnpCNmoxSWE2SHg5d3NmR0Eta0Z4ODhrVTAzWXBkM3dlejVnNVhpa19kcUx2dGFYSkNCZTNUMVlZZw?oc=5",
             "date": "Thu, 17 Dec 2026"
           }
         ]
@@ -326,16 +333,22 @@
           "월가 목표가 상향"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
+          "미국 실시간 기사 2건 포착: 월가 목표가 상향",
           "핵심 근거: [월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
           "미국 지수 반영: S&P500 +3.19% · 나스닥 +4.14% · 필라반도체 +8.65%"
         ],
-        "score": 81,
+        "score": 86,
         "news": [
           {
             "src": "구글·미장",
             "title": "[월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkY1R4cHFMdGxLSTlTcmdISlF4dWpPTFFuNXBhc1F5djgtNDE1S0RTeVVMcmFoTThEam9kVkVhMFFfYU8xaVJ4b2xXR0p6SVJHTGVaY0pPQ0VJdm5t?oc=5",
+            "date": "Thu, 17 Dec 2026"
+          },
+          {
+            "src": "구글·미장",
+            "title": "월가, GM·캐터필러·맥도날드 등 투자의견 매수로 상향",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjdKYUtnYjRkZ0JnZ1JNMUZ3Ujl3Tnd3TXd5aHNmWnV5UERCblRkUnA4TXZqMzBzQV9HSzFKTG4tb0c5TzAzYlowRkhocUljNXJ1a3prVUZOWnpCNmoxSWE2SHg5d3NmR0Eta0Z4ODhrVTAzWXBkM3dlejVnNVhpa19kcUx2dGFYSkNCZTNUMVlZZw?oc=5",
             "date": "Thu, 17 Dec 2026"
           }
         ]
@@ -2305,16 +2318,22 @@
           "월가 목표가 상향"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
+          "미국 실시간 기사 2건 포착: 월가 목표가 상향",
           "핵심 근거: [월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
           "미국 지수 반영: S&P500 +3.19% · 나스닥 +4.14% · 필라반도체 +8.65%"
         ],
-        "score": 81,
+        "score": 86,
         "news": [
           {
             "src": "구글·미장",
             "title": "[월가 콜] 투자의견·목표가 상향...GM·캐터필러·맥도날드(12/16)",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkY1R4cHFMdGxLSTlTcmdISlF4dWpPTFFuNXBhc1F5djgtNDE1S0RTeVVMcmFoTThEam9kVkVhMFFfYU8xaVJ4b2xXR0p6SVJHTGVaY0pPQ0VJdm5t?oc=5",
+            "date": "Thu, 17 Dec 2026"
+          },
+          {
+            "src": "구글·미장",
+            "title": "월가, GM·캐터필러·맥도날드 등 투자의견 매수로 상향",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjdKYUtnYjRkZ0JnZ1JNMUZ3Ujl3Tnd3TXd5aHNmWnV5UERCblRkUnA4TXZqMzBzQV9HSzFKTG4tb0c5TzAzYlowRkhocUljNXJ1a3prVUZOWnpCNmoxSWE2SHg5d3NmR0Eta0Z4ODhrVTAzWXBkM3dlejVnNVhpa19kcUx2dGFYSkNCZTNUMVlZZw?oc=5",
             "date": "Thu, 17 Dec 2026"
           }
         ]
@@ -2579,14 +2598,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Are Bullish on Top Industrial Goods Stocks: Sunbelt Rentals Holdings Inc (SUNB), UL Solutions Inc. Class A (ULS)",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPOU1ZWUFMWEM2Tmd6YXFvNnJ2WTQ0YS1nNlY2ZTVCWm45cFFublc1bDQ2bXFBc1dZUVlVWG9selhwajlab2tZemRnYUhjYWJQRTNtbWVYcmlWUWZMNlBKbGIxcmc5YkZPYjdmWHdiWW03S0NvazlKejhBLTZMRE1fX2xDeHRCbWcyanRTYWZuNERvcEpUekstdVg0R2hnaUoyN1htVDBNTUlJUzZwQ0JpLTQwX0xWbnNrYWppbUxNWm9XNUlBckVMLWlDUG1yT1duTjJYek1LSXJFNEY1Y3ZGcS1mbW1nWEJfT1BzMklpNTR6ZGhURnZHeUZDXzQtYWJMRk95YnJoU05jSzVtSEJHWmsteXpCb003d2h3N2hoZWhTU0Rv?oc=5",
+        "title": "CarMax Inc Stock 12‑Month Price Target Raised to $62.38, Implies 11% Upside",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDY5d0dxU3R1cDhHSFJYN1Q5ZGxYb2RVbGcyaWdCY0pvWW1ycEtDcXhSZVRLYmJnM3dVa0paNDlvZEtWNEFIOFZlbGlKMkR0Y0plWnpPVGliX3VkQWVUdzcwcFg2ZTBVVHZkekYzTXhfX3ozbHBGTWFqRGF0aC1lT2d5Z00zQXBhMzI0OTh4WEVUSi1IckVMMnVqUUw0M2dlMW00VlVyNG0wZ3ppN2dlX282VDNyclBoSHltbnVSUlZTUnlLZGRRTVVoZVF4QnM?oc=5",
         "date": "Fri, 18 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Academy Sports and Outdoors, Inc. Stock 12‑Month Price Target Raised to $67.37, Implies 13% Upside",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWVR0SlBHREI1S21USDd4bzAwc0w2SFgzekVtUF9HYXJNcUYyMGRMWEpzRmNtUTJZZkJHOEphUFZjUWI1bFpPamNUTVdldXlaMXR5WWo4WkszREw4QkczOVhtNkRZMmRUN0lCNXpvQTZBNkpmazRjYmM4OC15RzNiVE40bXR5UTlNM3ZMRHA0VTE2QmN0dndCbFNDWHAyd3lhVnF4SUR0dHBLQ2ZEeDB2dUpsYVRiQjBYSG9EWm15V1Nic0szMEV5VEU2R0lDbUJzMlMzQ2tDRUZwRkpsY3VBWFFwYUJDcmtKSzVN?oc=5",
+        "title": "Analysts Are Bullish on Top Industrial Goods Stocks: Sunbelt Rentals Holdings Inc (SUNB), UL Solutions Inc. Class A (ULS)",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPOU1ZWUFMWEM2Tmd6YXFvNnJ2WTQ0YS1nNlY2ZTVCWm45cFFublc1bDQ2bXFBc1dZUVlVWG9selhwajlab2tZemRnYUhjYWJQRTNtbWVYcmlWUWZMNlBKbGIxcmc5YkZPYjdmWHdiWW03S0NvazlKejhBLTZMRE1fX2xDeHRCbWcyanRTYWZuNERvcEpUekstdVg0R2hnaUoyN1htVDBNTUlJUzZwQ0JpLTQwX0xWbnNrYWppbUxNWm9XNUlBckVMLWlDUG1yT1duTjJYek1LSXJFNEY1Y3ZGcS1mbW1nWEJfT1BzMklpNTR6ZGhURnZHeUZDXzQtYWJMRk95YnJoU05jSzVtSEJHWmsteXpCb003d2h3N2hoZWhTU0Rv?oc=5",
         "date": "Fri, 18 Dec 2026"
       },
       {
@@ -2621,14 +2640,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Citigroup maintains Buy on Charter Communications, raises target to $150",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3dUbXdNMHMzd0MwdTN0Y0RYUld3NE5iRHpLeFpkXzZval84a3ZPQ25UcFdHYnNuQm1lUzZHdy1BYUxpRmxlSURvaXY5Vy1uWkx6NHJhVUlkaUN0LWJiMUFvXzdxYkg0TUxobGVIUU5vU0tqTUtSVUxuaWo0eWNoVzRNNlJGU1RXSHFSei1IWTJnMkhLaGM2MmJiRkkzaUlOMTl5T29CQVlKSHJJQ180RVVxVmNucXpGbnVPUk9iWHpkQ2ZYYl9MeGI5NGw?oc=5",
-        "date": "Fri, 18 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Wall Street Wrap – WEN, GM And CMCSA Stocks Win Analysts While WOOF, NBIS And STLA Face Doubts",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa3VaUEQ1MGluZEhaY09YblZ3eG9wMTYtVmdYT1ROY3ZvNHpnemNlY1BKT0o3LXNFR0NGNHZ2VDB0aVBxZ3ZGOFZobjNodlZYMTRpT05LcE5CNFlEbFFUZkF2NTE3bmhrT0tJX2owN2M2eE5CQ3NWbjNCZ0ROMkhOT0FiVDJxMU1yV0VENXdCWUl0blh2by11S3RwbWZOdGNHT19WWTVzNzQzR3RoYUhZTlVybTZSbk91VllUMTI3ZHJ4N3ZYMXZ5U0hhcVZwMFluMzZUSFVpRDdDeGFNdVVMZTRDUXllZw?oc=5",
+        "title": "Academy Sports and Outdoors, Inc. Stock 12‑Month Price Target Raised to $67.37, Implies 13% Upside",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWVR0SlBHREI1S21USDd4bzAwc0w2SFgzekVtUF9HYXJNcUYyMGRMWEpzRmNtUTJZZkJHOEphUFZjUWI1bFpPamNUTVdldXlaMXR5WWo4WkszREw4QkczOVhtNkRZMmRUN0lCNXpvQTZBNkpmazRjYmM4OC15RzNiVE40bXR5UTlNM3ZMRHA0VTE2QmN0dndCbFNDWHAyd3lhVnF4SUR0dHBLQ2ZEeDB2dUpsYVRiQjBYSG9EWm15V1Nic0szMEV5VEU2R0lDbUJzMlMzQ2tDRUZwRkpsY3VBWFFwYUJDcmtKSzVN?oc=5",
         "date": "Fri, 18 Dec 2026"
       },
       {
@@ -2651,8 +2664,20 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Wall Street Wrap – WEN, GM And CMCSA Stocks Win Analysts While WOOF, NBIS And STLA Face Doubts",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa3VaUEQ1MGluZEhaY09YblZ3eG9wMTYtVmdYT1ROY3ZvNHpnemNlY1BKT0o3LXNFR0NGNHZ2VDB0aVBxZ3ZGOFZobjNodlZYMTRpT05LcE5CNFlEbFFUZkF2NTE3bmhrT0tJX2owN2M2eE5CQ3NWbjNCZ0ROMkhOT0FiVDJxMU1yV0VENXdCWUl0blh2by11S3RwbWZOdGNHT19WWTVzNzQzR3RoYUhZTlVybTZSbk91VllUMTI3ZHJ4N3ZYMXZ5U0hhcVZwMFluMzZUSFVpRDdDeGFNdVVMZTRDUXllZw?oc=5",
+        "date": "Fri, 18 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Barclays Reaffirms Their Buy Rating on DSV A/S (0JN9)",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2l4WjVMbkN3c21RSXczNjJOaW0zX0hZRlNtU1oxZlZDWTAxMGdGUko2eHZzYWJoLUIwR2wwbnlXcEpicHRoNHRON3ZTdllmQ21YcHlpSWo1Y19iYXIzeWxWQVhjTXhvSzhldWpPd0VkNklhRUUwbHhYNk1nSXVCc1JNU3VOOWVkdFQxcTVxOUg1d2VqMHhoREd2RGM2aGNxandaRkRPQWhuN3I0YzQtUGNsd1JIYzNDcVpBY1o2T0lZWk9NRlRWOWxfSWpiYmNvNGc?oc=5",
+        "date": "Fri, 18 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "AXIS Capital upgraded by BofA Securities with a new price target",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcUhmb3BOcnVGSDlCZXJiOHVsWlIwWkpOUzFfQXNJU19qM0lYT0hjRGRuUXdZanFJb2t0MFFhRUM3cnJBRlQ4dFllMzRIdFdGem5LczhfTUl0cEZKYllHVEJfRkNfaEhoLW01ckxhRS1reF83Vjl0OG01SXlKc0twQ2ZXbGFHZVZKRUZMd01rdkJTVF9yeG95ZHUtYnZiTHowdWc?oc=5",
         "date": "Fri, 18 Dec 2026"
       },
       {
@@ -2663,8 +2688,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "AXIS Capital upgraded by BofA Securities with a new price target",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFlkQXRWTVFzUlRMZzhnVEpTQmRFb3NIVldIektkTkpYbmJYMGNfRTNFVk5qMHBfZVhMVTA2RjRhRGdFYTZzU1J2VmJYR0EzdHltb05IWkE0SFZJN09tVFMwWlktTEpZRlNfdXRiNHZiZlQ4Tl9JdmJQRTRlbFBPN3BpLVFCQmw4R0N2b1htNzRqZlk4YXlkUTNOYzI?oc=5",
+        "title": "Analysts Offer Insights on Consumer Goods Companies: Performance Food Group (PFGC) and Unilever (UL)",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3dfM1hXUnlmZ0loMmZNUERjS3NyZDhrSkZwT3l0TGZLTWVYb3E1bnl4OTRKXzJTNlg0MTBiTXNWeVl5WmJxRW5yT0tVWlpKdWd3M0Q0MURVZkttZjVZMVJLelFlZDNuajVvVDNKMzBENHhDN1k2LU85U3A4LTltOWRlbm1VUlZKX013TXZGd243VTNub2ZjaUFfbjBzQ2hqSGFjNC00M1JDYmJpMTVKVVc1TUdqNllWT0w4OEt6dTJna3diR1hwc185NHh3T0JweUtRVWczTUZsenB5NnpIM3JPa3NtVjJTTkMzTVlZaWJUMmFsMUFKT1JEWU1DV2pJM1JuWGJxT2oxZw?oc=5",
         "date": "Fri, 18 Dec 2026"
       },
       {
@@ -2672,12 +2697,6 @@
         "title": "FuelCell Energy, Inc. Stock 12‑Month Price Target Raised to $21.83, Implies 172% Upside",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHFfeklWQm9fWWZOdElGeGRJYzdlWFpteVU1eV8tTURsMkNaVlJEY1BRNFFjSV9MTXpLQ1J0Rjk4MWF1bkJKc3k4eTI1aktueFdIeXVaRm13UEwzblYyR1pmS2xNTDl1b0hyLXpzTVJRZUx5UVFJTEJWaVhjelEyeDN3eWhTRTR0Q1FSZEdOUTVUbVRiRzN5QzZBWlcxeEljdTZpQW1nTVMzVFZiV2xlZlhhUDNBTkExbGgzWUYwVkFKZlJmNnNraVhPZV9admZzT0x5SExoTnAxWXR4?oc=5",
         "date": "Thu, 17 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Consumer Goods Companies: Performance Food Group (PFGC) and Unilever (UL)",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3dfM1hXUnlmZ0loMmZNUERjS3NyZDhrSkZwT3l0TGZLTWVYb3E1bnl4OTRKXzJTNlg0MTBiTXNWeVl5WmJxRW5yT0tVWlpKdWd3M0Q0MURVZkttZjVZMVJLelFlZDNuajVvVDNKMzBENHhDN1k2LU85U3A4LTltOWRlbm1VUlZKX013TXZGd243VTNub2ZjaUFfbjBzQ2hqSGFjNC00M1JDYmJpMTVKVVc1TUdqNllWT0w4OEt6dTJna3diR1hwc185NHh3T0JweUtRVWczTUZsenB5NnpIM3JPa3NtVjJTTkMzTVlZaWJUMmFsMUFKT1JEWU1DV2pJM1JuWGJxT2oxZw?oc=5",
-        "date": "Fri, 18 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -2711,14 +2730,14 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Consumer Cyclical Companies: Crocs (CROX) and Life Time Group Holdings (LTH)",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeDJGclZtY2JVcHNqZmJYN0VYY0pPLVdieVh5VzNCME5XZkVFYUhsalVIUkdIZ0F4dWxhVktQZ1lGaTZsRGhsNktmdkhyc2lTdmdWVkcyYng3VVVLQXR3VjF1cnRsZ3VCV1hWNFlnbXdlWU9LWDJtVHpndTdFbVNDVXFvamxPV1AwNlVmNHlaWkpzSHpLZENDWWRENHdSaWhLMm5MRFVKVFVxdFVBeHdNMjVQQkdVZGprSFZ0bnh3ZHowbHFNdzhtWFhzd1FoQW5tOVFyaXI2ZGNVdkl3MlVSS0tlaVR0NHBhLTZFR29jMUE3SjBES25Lbm5lTnBPc1pjRXI1T3hQV1lwUU12a3NvNnNTTQ?oc=5",
+        "title": "XPeng Inc. Stock 12‑Month Price Target Raised to $14.13, Implies 64% Upside",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXJPNkhIR05taEk5YnRDN2pTWmFFcUtkZmtlWVRlSUtvTDlEN04zNkROUFZnVDZIWFpqYkdJd3V6bEl0TTFxclhiUEpnbHcxcVRfX1RNV0poZ2hZYnJPTUs0dlM3WVdNRmxQWjMwODRjTzVQNXd3RlRpMjJaeUJ1VEtHbURYR2JnZG1BR0pHdENPZ3pLMlVxbTZwR2RCemFWVWZUcmpMU0J1dTc3bEFnWFJKM255cjkzTmtQZUprQ3c0dHlQSy1BU25MeXlFQQ?oc=5",
         "date": "Thu, 17 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "XPeng Inc. Stock 12‑Month Price Target Raised to $14.13, Implies 64% Upside",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXJPNkhIR05taEk5YnRDN2pTWmFFcUtkZmtlWVRlSUtvTDlEN04zNkROUFZnVDZIWFpqYkdJd3V6bEl0TTFxclhiUEpnbHcxcVRfX1RNV0poZ2hZYnJPTUs0dlM3WVdNRmxQWjMwODRjTzVQNXd3RlRpMjJaeUJ1VEtHbURYR2JnZG1BR0pHdENPZ3pLMlVxbTZwR2RCemFWVWZUcmpMU0J1dTc3bEFnWFJKM255cjkzTmtQZUprQ3c0dHlQSy1BU25MeXlFQQ?oc=5",
+        "title": "Analysts Offer Insights on Consumer Cyclical Companies: Crocs (CROX) and Life Time Group Holdings (LTH)",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeDJGclZtY2JVcHNqZmJYN0VYY0pPLVdieVh5VzNCME5XZkVFYUhsalVIUkdIZ0F4dWxhVktQZ1lGaTZsRGhsNktmdkhyc2lTdmdWVkcyYng3VVVLQXR3VjF1cnRsZ3VCV1hWNFlnbXdlWU9LWDJtVHpndTdFbVNDVXFvamxPV1AwNlVmNHlaWkpzSHpLZENDWWRENHdSaWhLMm5MRFVKVFVxdFVBeHdNMjVQQkdVZGprSFZ0bnh3ZHowbHFNdzhtWFhzd1FoQW5tOVFyaXI2ZGNVdkl3MlVSS0tlaVR0NHBhLTZFR29jMUE3SjBES25Lbm5lTnBPc1pjRXI1T3hQV1lwUU12a3NvNnNTTQ?oc=5",
         "date": "Thu, 17 Dec 2026"
       },
       {
@@ -2729,9 +2748,9 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Goldman Sachs upgrades Zeta Global to Buy, raises price target to $45",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnYxNnFEeS1xMkxNZXhKTjVuMDVZM1FLX1diTW12bnhVQmlBLUt2dzNjMEg2bHBRNmx5bDdiQ29rTHdTNDFPcW5hUnJLc3RhYURtZWhiUGhyOWxRaHBjUUZkT09YRHZzUmUtblZoRjdhWU5MTWlGSlQwVW1YVTl4MjBhTHZBOTVDMTR6NTEwbEhzZTMyTmRLazNvRXZmaUNaTGxyNlBaV3didnYtSVFjMlJCUHB6cFBpc2FvbmR1UktIYjg?oc=5",
-        "date": "Thu, 17 Dec 2026"
+        "title": "Citigroup maintains Buy on Charter Communications, raises target to $150",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3dUbXdNMHMzd0MwdTN0Y0RYUld3NE5iRHpLeFpkXzZval84a3ZPQ25UcFdHYnNuQm1lUzZHdy1BYUxpRmxlSURvaXY5Vy1uWkx6NHJhVUlkaUN0LWJiMUFvXzdxYkg0TUxobGVIUU5vU0tqTUtSVUxuaWo0eWNoVzRNNlJGU1RXSHFSei1IWTJnMkhLaGM2MmJiRkkzaUlOMTl5T29CQVlKSHJJQ180RVVxVmNucXpGbnVPUk9iWHpkQ2ZYYl9MeGI5NGw?oc=5",
+        "date": "Fri, 18 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -2753,8 +2772,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "J.P. Morgan Remains a Buy on Viking Holdings (VIK)",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEpqd2RyYjdYTXdfc0NCR1FNRGhiNkc3Ynd2VVpRY2c5YTJGUXk1c2ZqWUxNZ1cteFlXbGRHUGVKWGE5TVBqOUZuRkdNX3RkWURHcHpwYnRKeTNmMHNyYVNmU3RYQUduWUl3WlVXTFAyTDA1WTlMZ2hxaDgwck4wc3NkSU5ZQ0wwZy1aQmdNLWxNSGVuclV2QjllblN2Qjc3WlFmQjFOMmkwVFVCV3JpTXBHQ0lySlBMbm9VMC1YcXlaN3JQUnFyNi1n?oc=5",
+        "title": "Wells Fargo Remains a Buy on Cognizant (CTSH)",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjVoMUVIOTRiaVpaWHRYcUNkYTdWUG9ySEZKaWdhak9POG5JN2NvcXNpRXhVRzdBYU9fX09DTWhZc05NdUtHQVZCeVFiWVV1bUhDWnVpdFA4UG5ZRVR5WmdaclRQcExiblgyUmRpYzV5b2hfMjBaSVlmeV9yeHRvLXlhNGhTVlFVZEtPa2xaSm1LX3NjYWM3X19wNm0zUGd1MWhIY2F0QzJnbXBib1dIeHdoZW84MHdsdnctQTRMUVQtWThIeUYyYXRn?oc=5",
         "date": "Thu, 17 Dec 2026"
       },
       {
@@ -2789,12 +2808,6 @@
       },
       {
         "src": "US·Movers",
-        "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVl9DazhRa0VSaUJCQ0l4MXU3WmJTSWhfS1d2ZlhqWDNzb0VzX1dfV2R1MEdWVWpUcnUtM3hGOUM1X3BKSkNBSEFsNUt0UGlIdk5lZ0dOX2RzU2dseS1CYWpzMUVXLWF0NEdJU1RnaG5HT0Z5YkU4NWFOUHd6Vzc3cHNhdGk5OE5uemdNVEMzYTJ2U2tidDJkcEQxX2dqeGM1OVM5QU9XTWdEbGpTZnBXZ0RQN3B0RkdSVGNiUFBQbFNhWVhvdVJ2OHdhNUdmcUwyMzYydWswZ3diZUNuVElJ?oc=5",
-        "date": "Fri, 18 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
         "title": "Palantir (NASDAQ: PLTR) Surges 44% In Six Months Even As Michael Burry Doubles Down On His Bearish Put Position",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ0p3TWpvSnIwOFc4ZVJYYy1tbTJacEpzb2pEem5lVGRZbXNYMDFTQVhtRE5rMmpkS0NGOEdJLUROYkdHUzRwUVF5czdqM1BaZlRnUHkxZ21UODJ4WERrOGViNEhtUXdNLXltUGZtUFRoNlhTMWR2MDZHX0RqdmJ3Zy1LLWQtcHpXVVFjaUZLV2lsaUdndF80SE1WZ05RUnNrLWljU3RQOW82ZEZmUno0Szg2cnh1UHRlRE1vYVV1VmNzMFU5cUpTZEZiLUM5SjRZWXJTRkJxNFg3dDlsVmZyQkZ2VU5YRFZGYnpMQg?oc=5",
         "date": "Fri, 18 Dec 2026"
@@ -2813,14 +2826,20 @@
       },
       {
         "src": "US·Movers",
+        "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQczZWTTQ1S2JfOG9UWGN2QUk4RDB1OEZRR3doZzhkd0dOTWptSGRVOVlpMmtONkJCQW9Kb19KSHhqOWFuSF9tUnE4VXo4dkdGTzZpQkFlV1Zuakx1THlxVTlGOEFjUnV4d2JTaE1kUXQ3Y3ZabHl5aVBkTmx3UFhtZ0Q3OFVCMHFLQUJhUXJjdTM1Y2lBejZWdXdpSUxtcW9EYWROU1dFdDRteW1KYXB6b1BqdnpHbWFxQWw0RHEzSWRZWlJ3bFJGQ0JlLU9QaWpnM2cxeFNmMV9tM2VKRFVaMU9nZlVwS28?oc=5",
+        "date": "Fri, 18 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
         "title": "Micron Technology Q1 Profit Surges As Revenue Soars 366%",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkZTSm1IQU1NVWtFRGtlNUVLU1BRbU1VU3I1V0NNdUN5Yy1KeDNhOFNEeXI4ZGxHVllURjRfSG52N3VKZXlPc24yMTMyVE1jTC1WcUxmVkNEd090REZreWFLTkdTUXZtMnc1UWhKOC13eWtKVWhFcndzeEJOVmlGZ1NDUWZKUkdicnZBRQ?oc=5",
         "date": "Thu, 17 Dec 2026"
       },
       {
         "src": "US·Movers",
-        "title": "Micron (NASDAQ:MU) Beats Estimates but Shares Slide; What It Means for Sandisk (NASDAQ:SNDK) and Where Analysts See Upside",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNemlucXhVS1lSQi0yOTRkTGtSSVF0ckM4VDlFT182UHlPNWppbUZxM2VwWWR0SmNxcVE5UFM5R0RtMFl4b1ZHcnI4a3otMTdfMzExZy15Z0pvamxYM09GRGgxaHl5S1dVQTAzU3dDdlc4U0VQWTVDVVdiNVRNUzJqV3RuS3czZ3JNRUtxUWNncXIySWNMX1JkSWdCLVlJZVd1QjB1Mjk1UXlhU1pSVXZrakN2emI1WEQ3NWVCSlhaSTFpU1hhbmVlTFNLZmpEUkg4d0wyM1h4NTBybjVBRC0tQTlXdHV3bGhjeWY2NVN2RDE1WjBBZWVJ?oc=5",
+        "title": "Copper rallies hard as the Nasdaq surges",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWnc1a0gtT09DWTZyNlVHbEdvQkEtTzdPelNybm44cXozU1JWeXVnbDFjRzVHZmlUWExQVXNfd1BLUEpNTXRtcGRQNDJ0X3NWODZNUXgzMXVBRm1ZQnhDUTJBd0F6X0FSLXR6RkdzYXI?oc=5",
         "date": "Fri, 18 Dec 2026"
       }
     ]
@@ -8840,22 +8859,22 @@
       "chg3d": 0.0,
       "volRatio": 100.0,
       "tradingValM": 95.1,
-      "pos52": 30.3
+      "pos52": 97.2
     },
     "futNasdaq": {
-      "px": 27530.75,
-      "pct": -0.5,
+      "px": 27560.5,
+      "pct": -0.39,
       "prevChg": 4.33,
-      "chg3d": 6.92,
-      "volRatio": 48.9,
-      "tradingValM": 3678.03,
-      "pos52": 52.8
+      "chg3d": 7.04,
+      "volRatio": 49.9,
+      "tradingValM": 3756.39,
+      "pos52": 53.1
     },
     "fxKrw": {
-      "px": 1344.97,
-      "pct": 0.38,
+      "px": 1344.75,
+      "pct": 0.36,
       "prevChg": 0.92,
-      "chg3d": 1.64,
+      "chg3d": 1.63,
       "volRatio": 0.0,
       "tradingValM": 0.0,
       "pos52": 13.0
@@ -8879,7 +8898,7 @@
         "목표가 상향"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.0% · 거래대금 2,245억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.0% · 거래대금 2,245억",
         "당일 누적 호재 4건(50/50점): 목표가 상향",
         "실수급 반영(52점): 거래대금 2,245억 · 거래량 154% · 외인·기관 쌍끌이 · 고점대비 -0.5%",
         "핵심 근거: “삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
@@ -8909,16 +8928,16 @@
           "date": "12/18 17:26"
         },
         {
+          "src": "종목뉴스",
+          "title": "“삼성E&A, 19조 수주에도 ‘마진 경고등’…현금 79% 급감·주가 고평가 부담”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRkJRb3VtVDFnc0VjNG0wVlhQOGFDOVM3TzdhOUlQSTNEQV9nWjVkNGpPN04zbjBoYXBHMkF1ZWhmQllXVnVIdFpEUjNJSEFhYTRMdmNGNHlmcmF0bGFCQ1FQeW5fcDlRb1Z1UVFkOA?oc=5",
+          "date": "12/18 17:13"
+        },
+        {
           "src": "네이버종목",
           "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
           "url": "https://n.news.naver.com/mnews/article/015/0005367404",
           "date": "12/18 16:40"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "[종목이 보영] 삼성E&A, 삼성전자 따라 바뀌는 주력사업",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQXJTUFMyWDJoU29nbFhjZnE3cjQwYzhpZmw3LUl2QzlQcndoTkxDb0hBTS13eEpZYU1Xb0JWdWxaSzVRWXlWRWhfc2pKd2FXQ29HNjJ0R1RIM2t5RkZSMUpXRnBtODgycVRVMkNJc2tDRUXSAXdBVV95cUxPWnVIUkVyN0dLRkJGSGhKd1A0U3hLWkFHZnVOeXhDVUxNYWZ6Q1pyZ2xObE9MVGI3MDVGQWc0MHhVZW5SNHowZmNLZUdydXlTZUJVVnZJNWVUUW1Vb1lUbnlEMzhKYVk5ZzI5bDkyVlhHLVJURmNxYw?oc=5",
-          "date": "12/18 16:35"
         }
       ],
       "safetyChecks": [
@@ -8964,7 +8983,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +0.7% · 거래대금 1,458억",
+        "🆕 오늘 첫 포착(23:27): 현재 +0.7% · 거래대금 1,458억",
         "🆕 최근 속보(12/18 23:01): BNK경남은행 김태한 연임 수순…BNK시스템 대표에 IT 전문가 배진호",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(38점): 거래대금 1,458억 · 거래량 118% · 기관 순매수 · 고점대비 -1.8%",
@@ -9049,7 +9068,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 -4.8% · 거래대금 1,152억",
+        "🆕 오늘 첫 포착(23:27): 현재 -4.8% · 거래대금 1,152억",
         "당일 누적 호재 2건(50/50점): 주주환원",
         "실수급 반영(20점): 거래대금 1,152억 · 거래량 147% · 기관 순매수 · 고점대비 -8.6%",
         "핵심 근거: [모닝 리포트] \"SK, 주주환원 강화 기대…목표주가 68만원 유지\"",
@@ -9136,7 +9155,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +0.7% · 거래대금 1,458억",
+        "🆕 오늘 첫 포착(23:27): 현재 +0.7% · 거래대금 1,458억",
         "🆕 최근 속보(12/18 23:01): BNK경남은행 김태한 연임 수순…BNK시스템 대표에 IT 전문가 배진호",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(38점): 거래대금 1,458억 · 거래량 118% · 기관 순매수 · 고점대비 -1.8%",
@@ -9221,7 +9240,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.6% · 거래대금 476억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.6% · 거래대금 476억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(33점): 거래대금 476억 · 거래량 98% · 외국인 순매수 · 고점대비 -3.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 476억 · +2.59%)"
@@ -9305,7 +9324,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.8% · 거래대금 625억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.8% · 거래대금 625억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 625억 · 거래량 72% · 외인·기관 쌍끌이 · 고점대비 -6.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 625억 · +2.83%)",
@@ -9374,7 +9393,7 @@
         "목표가 상향"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.0% · 거래대금 2,245억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.0% · 거래대금 2,245억",
         "당일 누적 호재 4건(50/50점): 목표가 상향",
         "실수급 반영(52점): 거래대금 2,245억 · 거래량 154% · 외인·기관 쌍끌이 · 고점대비 -0.5%",
         "핵심 근거: “삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
@@ -9404,16 +9423,16 @@
           "date": "12/18 17:26"
         },
         {
+          "src": "종목뉴스",
+          "title": "“삼성E&A, 19조 수주에도 ‘마진 경고등’…현금 79% 급감·주가 고평가 부담”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRkJRb3VtVDFnc0VjNG0wVlhQOGFDOVM3TzdhOUlQSTNEQV9nWjVkNGpPN04zbjBoYXBHMkF1ZWhmQllXVnVIdFpEUjNJSEFhYTRMdmNGNHlmcmF0bGFCQ1FQeW5fcDlRb1Z1UVFkOA?oc=5",
+          "date": "12/18 17:13"
+        },
+        {
           "src": "네이버종목",
           "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
           "url": "https://n.news.naver.com/mnews/article/015/0005367404",
           "date": "12/18 16:40"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "[종목이 보영] 삼성E&A, 삼성전자 따라 바뀌는 주력사업",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQXJTUFMyWDJoU29nbFhjZnE3cjQwYzhpZmw3LUl2QzlQcndoTkxDb0hBTS13eEpZYU1Xb0JWdWxaSzVRWXlWRWhfc2pKd2FXQ29HNjJ0R1RIM2t5RkZSMUpXRnBtODgycVRVMkNJc2tDRUXSAXdBVV95cUxPWnVIUkVyN0dLRkJGSGhKd1A0U3hLWkFHZnVOeXhDVUxNYWZ6Q1pyZ2xObE9MVGI3MDVGQWc0MHhVZW5SNHowZmNLZUdydXlTZUJVVnZJNWVUUW1Vb1lUbnlEMzhKYVk5ZzI5bDkyVlhHLVJURmNxYw?oc=5",
-          "date": "12/18 16:35"
         }
       ],
       "safetyChecks": [
@@ -9459,7 +9478,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.4% · 거래대금 571억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.4% · 거래대금 571억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(46점): 거래대금 571억 · 거래량 103% · 외인·기관 쌍끌이 · 고점대비 -1.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 571억 · +6.43%)",
@@ -9544,7 +9563,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.8% · 거래대금 625억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.8% · 거래대금 625억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 625억 · 거래량 72% · 외인·기관 쌍끌이 · 고점대비 -6.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 625억 · +2.83%)",
@@ -9613,7 +9632,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +4.1% · 거래대금 443억",
+        "🆕 오늘 첫 포착(23:27): 현재 +4.1% · 거래대금 443억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 443억 · 거래량 119% · 외인·기관 쌍끌이 · 고점대비 -3.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 443억 · +4.06%)",
@@ -9698,7 +9717,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +0.7% · 거래대금 1,458억",
+        "🆕 오늘 첫 포착(23:27): 현재 +0.7% · 거래대금 1,458억",
         "🆕 최근 속보(12/18 23:01): BNK경남은행 김태한 연임 수순…BNK시스템 대표에 IT 전문가 배진호",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(38점): 거래대금 1,458억 · 거래량 118% · 기관 순매수 · 고점대비 -1.8%",
@@ -9783,7 +9802,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.6% · 거래대금 476억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.6% · 거래대금 476억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(33점): 거래대금 476억 · 거래량 98% · 외국인 순매수 · 고점대비 -3.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 476억 · +2.59%)"
@@ -9867,7 +9886,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.8% · 거래대금 625억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.8% · 거래대금 625억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 625억 · 거래량 72% · 외인·기관 쌍끌이 · 고점대비 -6.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 625억 · +2.83%)",
@@ -9936,7 +9955,7 @@
         "목표가 상향"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.0% · 거래대금 2,245억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.0% · 거래대금 2,245억",
         "당일 누적 호재 4건(50/50점): 목표가 상향",
         "실수급 반영(52점): 거래대금 2,245억 · 거래량 154% · 외인·기관 쌍끌이 · 고점대비 -0.5%",
         "핵심 근거: “삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
@@ -9966,16 +9985,16 @@
           "date": "12/18 17:26"
         },
         {
+          "src": "종목뉴스",
+          "title": "“삼성E&A, 19조 수주에도 ‘마진 경고등’…현금 79% 급감·주가 고평가 부담”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRkJRb3VtVDFnc0VjNG0wVlhQOGFDOVM3TzdhOUlQSTNEQV9nWjVkNGpPN04zbjBoYXBHMkF1ZWhmQllXVnVIdFpEUjNJSEFhYTRMdmNGNHlmcmF0bGFCQ1FQeW5fcDlRb1Z1UVFkOA?oc=5",
+          "date": "12/18 17:13"
+        },
+        {
           "src": "네이버종목",
           "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
           "url": "https://n.news.naver.com/mnews/article/015/0005367404",
           "date": "12/18 16:40"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "[종목이 보영] 삼성E&A, 삼성전자 따라 바뀌는 주력사업",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQXJTUFMyWDJoU29nbFhjZnE3cjQwYzhpZmw3LUl2QzlQcndoTkxDb0hBTS13eEpZYU1Xb0JWdWxaSzVRWXlWRWhfc2pKd2FXQ29HNjJ0R1RIM2t5RkZSMUpXRnBtODgycVRVMkNJc2tDRUXSAXdBVV95cUxPWnVIUkVyN0dLRkJGSGhKd1A0U3hLWkFHZnVOeXhDVUxNYWZ6Q1pyZ2xObE9MVGI3MDVGQWc0MHhVZW5SNHowZmNLZUdydXlTZUJVVnZJNWVUUW1Vb1lUbnlEMzhKYVk5ZzI5bDkyVlhHLVJURmNxYw?oc=5",
-          "date": "12/18 16:35"
         }
       ],
       "safetyChecks": [
@@ -10021,7 +10040,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +9.1% · 거래대금 339억",
+        "🆕 오늘 첫 포착(23:27): 현재 +9.1% · 거래대금 339억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 339억 · 거래량 167% · 기관 순매수 · 고점대비 -1.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 339억 · +9.08%)",
@@ -10106,7 +10125,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +5.4% · 거래대금 470억",
+        "🆕 오늘 첫 포착(23:27): 현재 +5.4% · 거래대금 470억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 470억 · 거래량 138% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 470억 · +5.37%)"
@@ -10190,7 +10209,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +4.1% · 거래대금 443억",
+        "🆕 오늘 첫 포착(23:27): 현재 +4.1% · 거래대금 443억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 443억 · 거래량 119% · 외인·기관 쌍끌이 · 고점대비 -3.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 443억 · +4.06%)",
@@ -10275,7 +10294,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +0.7% · 거래대금 1,458억",
+        "🆕 오늘 첫 포착(23:27): 현재 +0.7% · 거래대금 1,458억",
         "🆕 최근 속보(12/18 23:01): BNK경남은행 김태한 연임 수순…BNK시스템 대표에 IT 전문가 배진호",
         "당일 누적 호재 1건(34/50점): 주주환원",
         "실수급 반영(38점): 거래대금 1,458억 · 거래량 118% · 기관 순매수 · 고점대비 -1.8%",
@@ -10360,7 +10379,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +8.9% · 거래대금 888억",
+        "🆕 오늘 첫 포착(23:27): 현재 +8.9% · 거래대금 888억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(47점): 거래대금 888억 · 거래량 175% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 888억 · +8.90%)"
@@ -10446,7 +10465,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +7.2% · 거래대금 211억",
+        "🆕 오늘 첫 포착(23:27): 현재 +7.2% · 거래대금 211억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(48점): 거래대금 211억 · 거래량 153% · 외인·기관 쌍끌이 · 고점대비 -0.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 211억 · +7.21%)"
@@ -10530,7 +10549,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +9.1% · 거래대금 339억",
+        "🆕 오늘 첫 포착(23:27): 현재 +9.1% · 거래대금 339억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 339억 · 거래량 167% · 기관 순매수 · 고점대비 -1.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 339억 · +9.08%)",
@@ -10615,7 +10634,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +13.3% · 거래대금 185억",
+        "🆕 오늘 첫 포착(23:27): 현재 +13.3% · 거래대금 185억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(43점): 거래대금 185억 · 거래량 280% · 외인·기관 쌍끌이 · 고점대비 -2.9%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 185억 · +13.30%)",
@@ -10700,7 +10719,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +5.4% · 거래대금 470억",
+        "🆕 오늘 첫 포착(23:27): 현재 +5.4% · 거래대금 470억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 470억 · 거래량 138% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 470억 · +5.37%)"
@@ -10784,7 +10803,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +4.1% · 거래대금 443억",
+        "🆕 오늘 첫 포착(23:27): 현재 +4.1% · 거래대금 443억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(41점): 거래대금 443억 · 거래량 119% · 외인·기관 쌍끌이 · 고점대비 -3.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 443억 · +4.06%)",
@@ -10869,7 +10888,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +8.9% · 거래대금 888억",
+        "🆕 오늘 첫 포착(23:27): 현재 +8.9% · 거래대금 888억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(47점): 거래대금 888억 · 거래량 175% · 외인·기관 쌍끌이 · 고점대비 -3.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 888억 · +8.90%)"
@@ -10953,7 +10972,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.4% · 거래대금 571억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.4% · 거래대금 571억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(46점): 거래대금 571억 · 거래량 103% · 외인·기관 쌍끌이 · 고점대비 -1.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 571억 · +6.43%)",
@@ -11038,7 +11057,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.3% · 거래대금 250억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.3% · 거래대금 250억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 250억 · 거래량 105% · 외국인 순매수 · 고점대비 -1.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 250억 · +6.28%)"
@@ -11122,7 +11141,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.6% · 거래대금 476억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.6% · 거래대금 476억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(33점): 거래대금 476억 · 거래량 98% · 외국인 순매수 · 고점대비 -3.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 476억 · +2.59%)"
@@ -11206,7 +11225,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +4.6% · 거래대금 274억",
+        "🆕 오늘 첫 포착(23:27): 현재 +4.6% · 거래대금 274억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(54점): 거래대금 274억 · 🔥거래량 309% · 외인·기관 쌍끌이 · 고점대비 -1.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 274억 · +4.62%)",
@@ -11292,7 +11311,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +5.3% · 거래대금 257억",
+        "🆕 오늘 첫 포착(23:27): 현재 +5.3% · 거래대금 257억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(29점): 거래대금 257억 · 거래량 104% · 기관 순매수 · 고점대비 -3.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 257억 · +5.28%)",
@@ -11377,7 +11396,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +13.4% · 거래대금 932억",
+        "🆕 오늘 첫 포착(23:27): 현재 +13.4% · 거래대금 932억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 932억 · 거래량 138% · 외인·기관 쌍끌이 · 고점대비 -4.9%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 932억 · +13.38%)"
@@ -11461,7 +11480,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +2.8% · 거래대금 625억",
+        "🆕 오늘 첫 포착(23:27): 현재 +2.8% · 거래대금 625억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 625억 · 거래량 72% · 외인·기관 쌍끌이 · 고점대비 -6.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 625억 · +2.83%)",
@@ -11528,7 +11547,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +13.3% · 거래대금 438억",
+        "🆕 오늘 첫 포착(23:27): 현재 +13.3% · 거래대금 438억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 438억 · 거래량 95% · 외인·기관 쌍끌이 · 고점대비 -4.9%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 438억 · +13.28%)",
@@ -11613,7 +11632,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(23:19): 현재 +6.2% · 거래대금 223억",
+        "🆕 오늘 첫 포착(23:27): 현재 +6.2% · 거래대금 223억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 223억 · 거래량 75% · 기관 순매수 · 고점대비 -1.3%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 223억 · +6.15%)"
