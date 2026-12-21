@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21 22:49 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-21 22:52 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-21 22:49 KST (미국 대형·중소형 190+종목)",
+    "updatedAt": "2026-12-21 22:52 KST (미국 대형·중소형 190+종목)",
     "regime": {
       "score": 86,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 160건(호재 14 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 161건(호재 14 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -38,13 +38,13 @@
         "pos52": 41.1
       },
       "vix": {
-        "px": 17.34,
-        "pct": -0.29,
+        "px": 17.32,
+        "pct": -0.4,
         "prevChg": -14.67,
-        "chg3d": -27.05,
+        "chg3d": -27.14,
         "volRatio": 0.0,
         "tradingValM": 0.0,
-        "pos52": 14.9
+        "pos52": 14.8
       }
     },
     "picks": [
@@ -316,69 +316,6 @@
             "title": "IBM’s $30B Quantum Revenue Ambition Wins Wall Street Support, Citi Raises Price Target",
             "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQkkxVktJU05ZUXVySEgxczFvVlBWbjVqQ0RUaTBzeHNGNW9SNHA5b1VHY0QzMFc0T0JRd1FTMEZtMWNtckdReFplYkZHdHQ5X1VBN1BoVmtWX1RYVGhlOXE1ZVhEX0JTOXkxU3NXcUJpcTQ4ZkgyNFY4c3RRLU14djdaWDJTRUpzLW5mZ21RbmZ5eU9VUnQ0eTF4YXg0UXVpSTBvTkFuazZDMG42eDNvNnFWcThOTEZNN3ZXeGZNVjhMNURLSXBGXzMxUFZrWTlnclFnQUUyd1VmR1RjRWpLTEE0ZzYtbnM1QUdJVWhIZFZtcElHalRaZ3cwcnF4SUhxRjFWeHlhaw?oc=5",
             "date": "12/20 23:38"
-          }
-        ]
-      },
-      {
-        "code": "TTD",
-        "name": "트레이드데스크",
-        "sector": "애드테크",
-        "capType": "중소형주",
-        "px": 15.5,
-        "dayChg": 5.66,
-        "prevChg": 2.52,
-        "chg3d": 9.54,
-        "volRatio": 228.5,
-        "tradingValM": 409.19,
-        "pos52": 13.3,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $409M"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (228%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (13%)"
-          }
-        ],
-        "slPx": 14.88,
-        "tpPx": 16.83,
-        "pricePlan": {
-          "buyLow": 15.19,
-          "buyHigh": 15.58,
-          "tp1": 16.83,
-          "tp2": 17.76,
-          "sl": 14.88,
-          "netRR": 1.73,
-          "netTp1Pct": 7.92
-        },
-        "posTags": [
-          "월가 목표가 상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
-          "핵심 근거: UBS maintains Buy on Trade Desk, raises price target to $19",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 87,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "UBS maintains Buy on Trade Desk, raises price target to $19",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUdQc29mdkFEckQ4clFkd08wMWtOSzVxeS03RWlHMmxCbDBzUGp3SllaRE9nSTlqZTdDeHFIN1IwMUI5TmJvUXNSYW5sVlhJdl8ydkhQNUVUN3otVUE1em9nd3d2Q2ZxUTQ0eFQ5Vi1UZlJtclNTVER2Z1hKZXVSUUZ3NE1DVEQ0UzBqRFhMNXg5cExSMVY3SmJzWG5qclVObEZFa3huN1pYb2F5dHFueTJ1WXNNQQ?oc=5",
-            "date": "12/20 05:19"
           }
         ]
       },
@@ -810,7 +747,7 @@
         "score": 63,
         "news": [
           {
-            "src": "US·Movers",
+            "src": "US·SmallCap",
             "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
             "date": "12/21 02:09"
@@ -1007,65 +944,6 @@
             "title": "Should You Buy SoFi Stock at Its Lowest Price Since April 2025?",
             "url": "https://www.fool.com/investing/2026/12/21/should-you-buy-sofi-stock-at-its-lowest-price-since-april-2025/?.tsrc=rss",
             "date": "12/21 22:23"
-          }
-        ]
-      },
-      {
-        "code": "LITE",
-        "name": "루멘텀",
-        "sector": "AI·광통신",
-        "capType": "중소형주",
-        "px": 691.19,
-        "dayChg": -1.18,
-        "prevChg": 10.94,
-        "chg3d": 18.1,
-        "volRatio": 128.2,
-        "tradingValM": 3466.3,
-        "pos52": 45.3,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 -1.2%/3일 +18.1%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $3.5B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 활발 (128%)"
-          }
-        ],
-        "slPx": 663.39,
-        "tpPx": 750.22,
-        "pricePlan": {
-          "buyLow": 677.37,
-          "buyHigh": 694.65,
-          "tp1": 750.22,
-          "tp2": 791.9,
-          "sl": 663.39,
-          "netRR": 1.72,
-          "netTp1Pct": 7.89
-        },
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 60,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMm1KeUFQdUhHVDQ3NTBtOGUxQmo3TS1kRGN6NFpOa05icTJiOE5ZLVNNTksyRGpQalBfbTM1MkZHeWRRby1ucjlDZ3FRd1Q5QVVWM0ZnWjRBeEdKdGFpRUthR0ZrTkN3WkdwR3NTSHAxZERuMDFFQmFFRURKS2hQb0NyX211VHd0YzVKMWVVZlQtNTlPTFNNXzR3UXF5dDJOMTFWckF2M2JqYXZhVjBZSFlMYWdERXFhSkY3R2Q0V3BjRnpwckZ5ZjJXLW8xdlo0WEl6am4yc2RRS1dDMlVlbjRn?oc=5",
-            "date": "12/21 20:00"
           }
         ]
       },
@@ -1503,72 +1381,78 @@
             "date": "12/21 08:12"
           }
         ]
-      }
-    ],
-    "smallMid": [
+      },
       {
-        "code": "TTD",
-        "name": "트레이드데스크",
-        "sector": "애드테크",
+        "code": "ONDS",
+        "name": "온다스홀딩스",
+        "sector": "드론·통신",
         "capType": "중소형주",
-        "px": 15.5,
-        "dayChg": 5.66,
-        "prevChg": 2.52,
-        "chg3d": 9.54,
-        "volRatio": 228.5,
-        "tradingValM": 409.19,
-        "pos52": 13.3,
+        "px": 4.68,
+        "dayChg": 10.9,
+        "prevChg": 13.14,
+        "chg3d": 28.93,
+        "volRatio": 152.6,
+        "tradingValM": 266.25,
+        "pos52": 10.2,
         "safetyChecks": [
           {
             "ok": true,
             "text": "✅ 오퍼링 없음"
           },
           {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
+            "ok": false,
+            "text": "⚠️ 급등피로 (당일 +10.9%/3일 +28.9%)"
           },
           {
             "ok": true,
-            "text": "✅ 거래대금 $409M"
+            "text": "✅ 거래대금 $266M"
           },
           {
             "ok": true,
-            "text": "✅ 거래량 폭증 (228%)"
+            "text": "✅ 거래량 활발 (153%)"
           },
           {
             "ok": true,
-            "text": "💎 52주 바닥권 (13%)"
+            "text": "💎 52주 바닥권 (10%)"
           }
         ],
-        "slPx": 14.88,
-        "tpPx": 16.83,
+        "slPx": 4.34,
+        "tpPx": 4.9,
         "pricePlan": {
-          "buyLow": 15.19,
-          "buyHigh": 15.58,
-          "tp1": 16.83,
-          "tp2": 17.76,
-          "sl": 14.88,
-          "netRR": 1.73,
-          "netTp1Pct": 7.92
+          "buyLow": 4.4,
+          "buyHigh": 4.54,
+          "tp1": 4.9,
+          "tp2": 5.18,
+          "sl": 4.34,
+          "netRR": 1.74,
+          "netTp1Pct": 7.82
         },
         "posTags": [
-          "월가 목표가 상향"
+          "미장 중소형 뉴스 포착"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 월가 목표가 상향",
-          "핵심 근거: UBS maintains Buy on Trade Desk, raises price target to $19",
+          "미국 실시간 기사 2건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 87,
+        "score": 48,
         "news": [
           {
-            "src": "WallSt·PT",
-            "title": "UBS maintains Buy on Trade Desk, raises price target to $19",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUdQc29mdkFEckQ4clFkd08wMWtOSzVxeS03RWlHMmxCbDBzUGp3SllaRE9nSTlqZTdDeHFIN1IwMUI5TmJvUXNSYW5sVlhJdl8ydkhQNUVUN3otVUE1em9nd3d2Q2ZxUTQ0eFQ5Vi1UZlJtclNTVER2Z1hKZXVSUUZ3NE1DVEQ0UzBqRFhMNXg5cExSMVY3SmJzWG5qclVObEZFa3huN1pYb2F5dHFueTJ1WXNNQQ?oc=5",
-            "date": "12/20 05:19"
+            "src": "US·SmallCap",
+            "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejlaQnB1RHgxZ3JtYU15U2M3R1JHaXBQQkdKUVZwUTJYZmZObWR0S185WlVNdmRWWVhFZ0EyVjBuZ0ZQcDJBaXVZM1VsZDFLdEVmVVNMRVVRd2F2ZXF4bUpGWEhURnZVQTlYXzhCRHUxX3dEUVBwVW5nU2JMRXVIZ1A5dzctVFpvQ3lLN2ZqU2RzZGZaN2RNVnlPY1NSczROaXNobVRVTXJyalA3dFhNSnVBVQ?oc=5",
+            "date": "12/21 21:03"
+          },
+          {
+            "src": "US·SmallCap",
+            "title": "What's Going On With Ondas Stock Monday?",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3h5VTJGbVZlN19vMHVZODNQWG5YNXJQQWtYdEY5Zmtod2xMZjdRLW10NjZtV3kzdUhOMVZZa2NWcnl2NWNKTzd0YlhRcEtHTkNuTFRIc0hGaTB3bDFBb2ZYS2VGRndSZmJuY2FSVmU1S2tJTGlLcEgxWnRDbXhkd2hib1prUFFndnJ5N0MwOTNMY25EYW1YYkhpUlgwWkN2WklF?oc=5",
+            "date": "12/21 20:38"
           }
         ]
-      },
+      }
+    ],
+    "smallMid": [
       {
         "code": "QUBT",
         "name": "퀀텀컴퓨팅",
@@ -1820,7 +1704,7 @@
         "score": 63,
         "news": [
           {
-            "src": "US·Movers",
+            "src": "US·SmallCap",
             "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
             "date": "12/21 02:09"
@@ -2017,65 +1901,6 @@
             "title": "Should You Buy SoFi Stock at Its Lowest Price Since April 2025?",
             "url": "https://www.fool.com/investing/2026/12/21/should-you-buy-sofi-stock-at-its-lowest-price-since-april-2025/?.tsrc=rss",
             "date": "12/21 22:23"
-          }
-        ]
-      },
-      {
-        "code": "LITE",
-        "name": "루멘텀",
-        "sector": "AI·광통신",
-        "capType": "중소형주",
-        "px": 691.19,
-        "dayChg": -1.18,
-        "prevChg": 10.94,
-        "chg3d": 18.1,
-        "volRatio": 128.2,
-        "tradingValM": 3466.3,
-        "pos52": 45.3,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 -1.2%/3일 +18.1%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $3.5B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 활발 (128%)"
-          }
-        ],
-        "slPx": 663.39,
-        "tpPx": 750.22,
-        "pricePlan": {
-          "buyLow": 677.37,
-          "buyHigh": 694.65,
-          "tp1": 750.22,
-          "tp2": 791.9,
-          "sl": 663.39,
-          "netRR": 1.72,
-          "netTp1Pct": 7.89
-        },
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 60,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMm1KeUFQdUhHVDQ3NTBtOGUxQmo3TS1kRGN6NFpOa05icTJiOE5ZLVNNTksyRGpQalBfbTM1MkZHeWRRby1ucjlDZ3FRd1Q5QVVWM0ZnWjRBeEdKdGFpRUthR0ZrTkN3WkdwR3NTSHAxZERuMDFFQmFFRURKS2hQb0NyX211VHd0YzVKMWVVZlQtNTlPTFNNXzR3UXF5dDJOMTFWckF2M2JqYXZhVjBZSFlMYWdERXFhSkY3R2Q0V3BjRnpwckZ5ZjJXLW8xdlo0WEl6am4yc2RRS1dDMlVlbjRn?oc=5",
-            "date": "12/21 20:00"
           }
         ]
       },
@@ -2446,6 +2271,140 @@
             "title": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0J0c0NwbThzZ29VS092TGpoVWxkRFpsMEZtTC15azFOZkdPX2pOZVVGOHVUbFB2VkFNM3dPaVJROW9vd0kza2tjdHd5RE1nUDd6UlVfSmY2Ym5mUlhISHJ6eEhESlhWYTRuM1FHOHM3dlFWbS1pZkd4cE5COURIRTktektLckpzQlZ3OHFuWTlna0tVMnlF?oc=5",
             "date": "12/20 17:10"
+          }
+        ]
+      },
+      {
+        "code": "HOOD",
+        "name": "로빈후드",
+        "sector": "핀테크",
+        "capType": "중소형주",
+        "px": 73.14,
+        "dayChg": 0.98,
+        "prevChg": 12.12,
+        "chg3d": 14.41,
+        "volRatio": 107.0,
+        "tradingValM": 1505.66,
+        "pos52": 18.1,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": false,
+            "text": "⚠️ 급등피로 (당일 +1.0%/3일 +14.4%)"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.5B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (18%)"
+          }
+        ],
+        "slPx": 70.2,
+        "tpPx": 79.39,
+        "pricePlan": {
+          "buyLow": 71.68,
+          "buyHigh": 73.51,
+          "tp1": 79.39,
+          "tp2": 83.8,
+          "sl": 70.2,
+          "netRR": 1.72,
+          "netTp1Pct": 7.89
+        },
+        "posTags": [
+          "미장 중소형 뉴스 포착"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 48,
+        "news": [
+          {
+            "src": "Yahoo·미중소",
+            "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+            "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
+            "date": "12/21 11:09"
+          },
+          {
+            "src": "Yahoo·미중소",
+            "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
+            "date": "12/21 08:12"
+          }
+        ]
+      },
+      {
+        "code": "ONDS",
+        "name": "온다스홀딩스",
+        "sector": "드론·통신",
+        "capType": "중소형주",
+        "px": 4.68,
+        "dayChg": 10.9,
+        "prevChg": 13.14,
+        "chg3d": 28.93,
+        "volRatio": 152.6,
+        "tradingValM": 266.25,
+        "pos52": 10.2,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": false,
+            "text": "⚠️ 급등피로 (당일 +10.9%/3일 +28.9%)"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $266M"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래량 활발 (153%)"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (10%)"
+          }
+        ],
+        "slPx": 4.34,
+        "tpPx": 4.9,
+        "pricePlan": {
+          "buyLow": 4.4,
+          "buyHigh": 4.54,
+          "tp1": 4.9,
+          "tp2": 5.18,
+          "sl": 4.34,
+          "netRR": 1.74,
+          "netTp1Pct": 7.82
+        },
+        "posTags": [
+          "미장 중소형 뉴스 포착"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 48,
+        "news": [
+          {
+            "src": "US·SmallCap",
+            "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejlaQnB1RHgxZ3JtYU15U2M3R1JHaXBQQkdKUVZwUTJYZmZObWR0S185WlVNdmRWWVhFZ0EyVjBuZ0ZQcDJBaXVZM1VsZDFLdEVmVVNMRVVRd2F2ZXF4bUpGWEhURnZVQTlYXzhCRHUxX3dEUVBwVW5nU2JMRXVIZ1A5dzctVFpvQ3lLN2ZqU2RzZGZaN2RNVnlPY1NSczROaXNobVRVTXJyalA3dFhNSnVBVQ?oc=5",
+            "date": "12/21 21:03"
+          },
+          {
+            "src": "US·SmallCap",
+            "title": "What's Going On With Ondas Stock Monday?",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3h5VTJGbVZlN19vMHVZODNQWG5YNXJQQWtYdEY5Zmtod2xMZjdRLW10NjZtV3kzdUhOMVZZa2NWcnl2NWNKTzd0YlhRcEtHTkNuTFRIc0hGaTB3bDFBb2ZYS2VGRndSZmJuY2FSVmU1S2tJTGlLcEgxWnRDbXhkd2hib1prUFFndnJ5N0MwOTNMY25EYW1YYkhpUlgwWkN2WklF?oc=5",
+            "date": "12/21 20:38"
           }
         ]
       }
@@ -2823,65 +2782,6 @@
             "date": "12/10 14:56"
           }
         ]
-      },
-      {
-        "code": "LITE",
-        "name": "루멘텀",
-        "sector": "AI·광통신",
-        "capType": "중소형주",
-        "px": 691.19,
-        "dayChg": -1.18,
-        "prevChg": 10.94,
-        "chg3d": 18.1,
-        "volRatio": 128.2,
-        "tradingValM": 3466.3,
-        "pos52": 45.3,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 -1.2%/3일 +18.1%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $3.5B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 활발 (128%)"
-          }
-        ],
-        "slPx": 663.39,
-        "tpPx": 750.22,
-        "pricePlan": {
-          "buyLow": 677.37,
-          "buyHigh": 694.65,
-          "tp1": 750.22,
-          "tp2": 791.9,
-          "sl": 663.39,
-          "netRR": 1.72,
-          "netTp1Pct": 7.89
-        },
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 60,
-        "news": [
-          {
-            "src": "WallSt·PT",
-            "title": "Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMm1KeUFQdUhHVDQ3NTBtOGUxQmo3TS1kRGN6NFpOa05icTJiOE5ZLVNNTksyRGpQalBfbTM1MkZHeWRRby1ucjlDZ3FRd1Q5QVVWM0ZnWjRBeEdKdGFpRUthR0ZrTkN3WkdwR3NTSHAxZERuMDFFQmFFRURKS2hQb0NyX211VHd0YzVKMWVVZlQtNTlPTFNNXzR3UXF5dDJOMTFWckF2M2JqYXZhVjBZSFlMYWdERXFhSkY3R2Q0V3BjRnpwckZ5ZjJXLW8xdlo0WEl6am4yc2RRS1dDMlVlbjRn?oc=5",
-            "date": "12/21 20:00"
-          }
-        ]
       }
     ],
     "news": [
@@ -3001,6 +2901,12 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Monday's Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGEtSExaZzh2Y1RUZTFWU1dQbTQ4aXNMeDdOLVl5c25HdXVxLXdJU2tmTmNRVTVscFQ3RTc0RVM3Z2Y2UzBaMEt0TVlfRVUxR2tWSGJYVkxYTEhjbTBfNnVJRjVZWWVXdDZWbjRpSV9PeW91SDdoYjlyTENOZ0NLRmY3VGlzbFVFZnZxa01KR0VESkhXaTdnaTJJdk1tYWpvVWlfbjZMWEMtSHJ1cXlSek9LT3NjYUtQdUVQTFRBdURwTHZ6WUlob29Uck5Tdw?oc=5",
+        "date": "12/21 22:47"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "GIS Stock Is Heading For A Fourth Straight Year Of Losses – But Analysts See Value Despite Margin Pressures",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeTVRUGdvcXc5eXdQdk5XWko5T1g2U19GZ2kyU1RHd0ZIM3c5ZElXcXRzSDZHbDlfZlVzSXZ1bWlLVzhOejhMWG1zTmtIc19uZGtZVUljMjE4S0NJeTU3Sy14M0pIR1FLc0syenc0SXJNZGQ2bC12YzYtZHlKVDNhRHNWR0plTGlzdUJGLUFJWWx6MTY5THhTSzRQaUNhcGtLeTRMVGw1QWE1WHlld0RFT2RLN0JETVdpTV9WanF3U3Jfa0daT1VNYmVtTklaYlRzMnEtc2VEdi1mU2IxeHpEc2RRNmJhN3A1QVJLYlp0MjhlQVUzYUczaXBB?oc=5",
         "date": "12/21 12:27"
@@ -3028,12 +2934,6 @@
         "title": "Why is Micron stock bouncing back after a brutal post-earnings sell-off?",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSGJmalVQd2FmLUFtcDJndk43dS1LeDRmNEthMTFaa09fY0FybXZuYkJfaUhzdG5EbG51ZDNvaWhGeWp4LXV3OHhBbVB5ZGZIcHNDQU5sVFFUSVVMS2N3M05hNmJxQQ?oc=5",
         "date": "12/21 17:15"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Rocket Pharmaceuticals’ FDA Decision Clears ‘Meaningful Regulatory Overhang,’ Says Needham — Sees 150% Upside Potential In RCKT Stock",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXRMOG9SSnhCbDNCeUZneXN0Tl9BZURiNWJpejI3REpUWGlnS3BxcmZtUmNRbUdPakJoREk4RzFwLV9qWnlrT1RqczdNd0REd05OdG5sOWM0VnpaSk9UT29QZkNxMGE3STlKelZOWWVhekdFVTNXYldhcDcyNFFoZi1oTkZCbno5cUl3OUo5d0xna3BGSnlHM251X1NZUDR3ZWtyU05IcXktTUtBMzdrQ2RlTG9ENkxGZ3BBeWl1NkdrWFI5M2RZX3R3?oc=5",
-        "date": "12/20 22:22"
       },
       {
         "src": "WallSt·PT",
@@ -3097,27 +2997,21 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "Stifel reiterates Buy on Alkermes, raises target to $63",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHJaR2Izc0RKMTBlNnpwYnBhNGlfS2ZzOTRPckdsX0QtOGZORkdTU3pxZEhidUJRa3ZVUC01cUhZZjIwMkFLNGJJVVpSZk5fallrd1ZpVEswRl83U0hKYnJCc2RyOVlDMERVVHVOZk96Vm41c0x4RXV6RFMwMXo0VTdhNjNUOXBWNlN1eFNJcWJ6bW9VRHpGSms2TXN5TjN5NkFrV3p4bTU2OF9JNlRZR283djFqd0JLUy1B?oc=5",
+        "date": "12/20 08:36"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "UBS Upgrades Jabil to Buy, Sees 50% AI Revenue Jump Fueled by Amazon and Meta",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZblJBb2ZzX0dudzV1N0pialU1TzdLUEFzcVVkeFYzeEVIb2NmSkhUcXI4aEVaOUlXZGNGU3VLTnN2UmM4V0pzeTRETnNCY193MzVBMFBidjNhYTZYQUNSV2d1Zy1JWTNmVmozY2NsR2xkTjFNTlE?oc=5",
+        "date": "12/21 00:10"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Stocks to buy for long term: BSE, BPCL, Mahindra Lifespaces among top 5 picks by HDFC Securities; check target prices",
         "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQd2JuaV9KQ05Hb0xOTEN6MlpmeDVIcFpBb3UzRjlkT05aLVdnWFUxWVdDMzZTaEltOU1jZldUblpidTFaWHRuclctOHY3SURtR0I5UlFJNkRxYk9SNWh0U2VpRzNVN2JQX3AxRmxUa2xjZkRUZ2VQaDJNU01FSEstemhDbmE4VDZZdEQxNmYyRGdENUotQnNCM1FWZ2dfeGRhUmdXTGtXRVpGaTA3a1dYY09DNGVwTGFOOUM5YXY4aTZEemZNTE5IMVpLM0cyOFBVUXVkMTlad2plM0lrV1QxY1RCNUVkWUthMUJBMmdGMGFGcnpxdGI3NVRhUExZdlo4VC1WbE9Xem1FVmxPU2FkS9IBlgJBVV95cUxOc2ZiekVBQnR2WjlkZWVVNUU5eG1jVHdMd2pIOVVKZjdOT2d3eFdtM0Z1cXNVbC1ndC0wY29adE1wYlhlRUt1eXlFWUw5clBESk9QeE14VjBwNEkwdlB3cFl2Wm9lZHBITTNSQWNkZzdYU0RSNlM4azhJY2JRT1U4c2ZBNUktWm1CYjNUM3JsU2llZjhnSjNkSUhOMlBOdUZ4Vi14ZS1uYmN4TVc2OVVyc19pNHhaWDBMLVAya0lpenVlZkRxQzAtZV9CeGEybGZHaTdZT0s2ZXdxcGZ6MUxoaVJ5QUE2VEphbzVJRlU2bmpvT1NvbVFBM2s1YTE2ZklRa1FadHJRNkUzbl84T0FPY2NKbVdSZw?oc=5",
         "date": "12/21 12:37"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Citigroup raises Ecolab price target to $365, maintains Buy rating",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjI4UUZPbFRTemJ6cEo0eV9MZzlsZW5MV3J3M0tPZlN1S0NBbGtSbnRhakNOX1dmUWpUOHF6Ykw1eHhJSklWRUNjTzRXWTJQMDRPdzNrNXJtTWRqcFN5YVVoQmZfdVl4ajVNRjJ5NFNwN3p2akc3NjZGNGotYUFXOWFjQTlFUXpmZE12U2JlaUl3TUI1eThRdlJ0OVhYVEFrdmhQeU1WVDJVYzA0RFgtNy1lZ0J6N0NqbXc?oc=5",
-        "date": "12/20 06:48"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "UBS maintains Buy on Trade Desk, raises price target to $19",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUdQc29mdkFEckQ4clFkd08wMWtOSzVxeS03RWlHMmxCbDBzUGp3SllaRE9nSTlqZTdDeHFIN1IwMUI5TmJvUXNSYW5sVlhJdl8ydkhQNUVUN3otVUE1em9nd3d2Q2ZxUTQ0eFQ5Vi1UZlJtclNTVER2Z1hKZXVSUUZ3NE1DVEQ0UzBqRFhMNXg5cExSMVY3SmJzWG5qclVObEZFa3huN1pYb2F5dHFueTJ1WXNNQQ?oc=5",
-        "date": "12/20 05:19"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "TD Cowen maintains Hold on Accenture, raises price target to $230",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOW1ZVVNFdzZSbHNaQ3d5cjVOaUJlWllFMDBvS2pWYi1xaXdwNi1ucEU5eDlQTk54Y0RHdmltQWJzMjJ6YllSNno4bHBsTldNTXVDSGZtYlkzRnNBZ1A3T3dVckRiUjFUQ2VESEE3RW1jdHZyeUozbDdaSllGR0tveFpYVjhocEJqeTZXejQ2a1lyUGtlLUtvOVo5cnlvS1JFRTlHb0hQeVFZQ2dnOWlXVWFvVFc?oc=5",
-        "date": "12/20 07:06"
       },
       {
         "src": "WallSt·PT",
@@ -3151,12 +3045,6 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Weekly Recap: MRVL revenue rises 52% and CEO projects higher earnings from Lumentum deal",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMm1KeUFQdUhHVDQ3NTBtOGUxQmo3TS1kRGN6NFpOa05icTJiOE5ZLVNNTksyRGpQalBfbTM1MkZHeWRRby1ucjlDZ3FRd1Q5QVVWM0ZnWjRBeEdKdGFpRUthR0ZrTkN3WkdwR3NTSHAxZERuMDFFQmFFRURKS2hQb0NyX211VHd0YzVKMWVVZlQtNTlPTFNNXzR3UXF5dDJOMTFWckF2M2JqYXZhVjBZSFlMYWdERXFhSkY3R2Q0V3BjRnpwckZ5ZjJXLW8xdlo0WEl6am4yc2RRS1dDMlVlbjRn?oc=5",
-        "date": "12/21 20:00"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "Citi Keeps Their Buy Rating on DuPont de Nemours (DD)",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd2RMUUxnc1U2ZGFyM0hvRlhHdHR4VHUybmlNOS1jVjRZMVZscEI3dDk3XzlMc0dzSVhlZnExYUlmUXQ2NnlVQWZFTFoxTXlVNjZRZ1VIR0wwTTRtOXZObUxVQnNzdGJVWEhZM3E5QjhMV3puOXM5TG1LYTVMaHdOYUpDaDN0bmxucTJudlBTV3JIRm9GQU9iQkVldnhoSDI0UHJYNlBOQVJRMWJ3QVZId01EM3hObmh6QXRZcWFPa1Y4NVJRZzlyd1hCbVFQeHk0TUE?oc=5",
         "date": "12/20 02:22"
@@ -3172,6 +3060,18 @@
         "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX3RHb2FTX1BxbEprLVZDb09iXy1FaUhCbTRPQzloVjk3T3ljLXhsaEZ4ckZHOTNYR01uckU3cnh2RmhmamJFbDV5VjlaZk8wLXBwaHliMHI5c2Z2UDBXWDhRMFJLczVMNlpzMHhmdlV1NHF6NGdmOHh3R0hLbUNDU0VKOFFQU1BZYnZhYmJodnppWmFsV0dnYURFQTNfMW80M0JnZklzU2Z4UmxNaE5jdW1iRXZqdHFjMDZDaUtfNWtnOV8tTTNSMDYtU0lLYWRWVHN5a2lPRkdJeTU4T0Z0Ry1MZ0VBc25RYVE?oc=5",
         "date": "12/21 11:20"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "BMO Capital Sticks to Its Hold Rating for Accenture (ACN)",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlNaR295c2dod3FvaFluR2lrdTdOS0ktM1o4TWttWDU0Y25GRWlnOTlHa0JIR3NZSUtaZEU5c3pOQ1pEUy1IU3doZWxndzdSZlljTXdITy01VzQ2cE9UeEdJUXJzaXJKZEVOWWNuWE5OWmxBaDFvU3lpeUwtS3NCNFhPalpQd2RQaVltZjJ2UVRXYjNzNk8zdzhyYTMtUFhpeXhSa2NoQW05Z0o4ZzdwTUZjUkdobXRGaFFrV19jcW1laVg3LU14cVdiUWZoaVhDSldkV2M1U1I?oc=5",
+        "date": "12/20 03:06"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Mizuho Just Upgraded ExxonMobil. Here’s What Changed",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ1o4MWJ3YVpRaVladk1zNkxQT2xhSGpIQ1c5ZXBpTG5YV25IWkRfck5RbmlNSVFpV0VpM3FZN3k3VDV3T1M3bmZiVU1BUXlrNXp0VDI4RXJ4VU5xZVdXZ0prMFZRdWMxSDEwMzNCNzVWcllqOVhLSHNZSDBScTR0SUt3?oc=5",
+        "date": "12/19 23:59"
       },
       {
         "src": "US·Movers",
@@ -3190,6 +3090,12 @@
         "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0JFQnMtSGNZVnI4VVcwOE1Hd0JzZDgwcHRDTE91aDNqZi1kb3BaWnpwZ3YtWGxEU3hxRTFPcUhnS1VvbWlySDhVMGp1MVljcUhIWllLTUJDUDNWUWd6SU5za1NqdnJBbGVQWVZPTERicHA3TUpSTFFIVVdaQ2dHcjI4bjBTYTUwV241dm1Xa2RUMGZoTG5mamVWdUJvQXduV3BZa1VDNGFYSkN3OVA4VklBV1dWWEV0?oc=5",
         "date": "12/21 10:20"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Weekly Recap: General Mills EPS beats estimates and McNabb to succeed Harmening",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeW9wMFphZ0syZEpqWTlFYnF3U1pMWTNZaUtrRk9kM2ptN1R6Y3ZTUk1LLTI0d29VbmpWM2ZGaVBVcXVVNHpoVzZhUlpRQjZGeURKOWdzeUxrdnFkRHFEUkxZc3BLX09URVFiQVl5YmVremhfSzZ4RnFNR0lyeUp1RHFqdWRfcUhYLVNTODE4M0dZZDNDUUFtaUlwc0lDU0d5MUtUUEJrU0ttS2NyQTQ3NWZ4NHc4UU5WWEpkRVhZUEljZ05iV2I4TmJLN3hnQmpVVUJ5WnJfMA?oc=5",
+        "date": "12/21 20:00"
       },
       {
         "src": "US·Movers",
@@ -3238,12 +3144,6 @@
         "title": "Nvidia Surges 10% as Chip Stocks Drive Second Straight Wall Street Rally",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRG1BblFNc0dYejNsNW1lNjdWZ2xIN1VLOFA4Tzd3dHN4M2trMnNIMDJucEpCR01GaXNKaTVLb0ZsUU15TnRkUEhkVWZCUWhXRTBSSF9kTFlHWXcxWEtKTkpPblhqMXpnRVBLY29yRmVzUUNLMHc?oc=5",
         "date": "12/21 00:15"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
-        "date": "12/21 02:09"
       }
     ]
   },
@@ -9396,22 +9296,22 @@
       "pos52": 88.6
     },
     "futNasdaq": {
-      "px": 28241.0,
-      "pct": 0.44,
+      "px": 28234.0,
+      "pct": 0.41,
       "prevChg": -0.06,
-      "chg3d": 7.59,
-      "volRatio": 104.9,
-      "tradingValM": 3329.87,
-      "pos52": 61.0
+      "chg3d": 7.56,
+      "volRatio": 105.1,
+      "tradingValM": 3335.25,
+      "pos52": 60.9
     },
     "fxKrw": {
-      "px": 1334.38,
-      "pct": -0.72,
+      "px": 1334.5,
+      "pct": -0.71,
       "prevChg": -1.06,
-      "chg3d": -0.49,
+      "chg3d": -0.48,
       "volRatio": 0.0,
       "tradingValM": 0.0,
-      "pos52": 9.2
+      "pos52": 9.3
     }
   },
   "swing": [
@@ -9438,7 +9338,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.9% · 거래대금 3,379억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.9% · 거래대금 3,379억",
         "🆕 최근 속보(12/21 22:01): \"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석...",
         "당일 누적 호재 2건(37/50점): 주주환원",
         "실수급 반영(38점): 거래대금 3,379억 · 거래량 98% · 기관 순매수 · 고점대비 -0.0%",
@@ -9524,7 +9424,7 @@
         "수주·계약"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +4.0% · 거래대금 89억",
+        "🆕 오늘 첫 포착(22:52): 현재 +4.0% · 거래대금 89억",
         "당일 누적 호재 3건(46/50점): 수주·계약",
         "실수급 반영(25점): 거래대금 89억 · 거래량 71% · 기관 순매수 · 고점대비 -2.3%",
         "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
@@ -9556,7 +9456,7 @@
         {
           "src": "종목뉴스",
           "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UkFCZElHbEZ6b05WQXdodnZpNzBwOFlkRk5EbE5WTE14QkdzcTRZaDRrdWR6bHJXSlFpZmZHMFU1YWtJY0daQ0tFMkMwWm9ZOExOdEh2TGozRjh2M1RSbGlIME1Hb0ha?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
           "date": "12/21 11:06"
         },
         {
@@ -9612,7 +9512,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +5.4% · 거래대금 7,593억",
+        "🆕 오늘 첫 포착(22:52): 현재 +5.4% · 거래대금 7,593억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(28점): 거래대금 7,593억 · 거래량 104% · 외인·기관 쌍끌이 · 고점대비 -13.3%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 7,593억 · +5.39%)"
@@ -9699,7 +9599,7 @@
         "외인·기관 수급"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +17.4% · 거래대금 7,032억",
+        "🆕 오늘 첫 포착(22:52): 현재 +17.4% · 거래대금 7,032억",
         "🆕 최근 속보(12/21 22:01): \"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석...",
         "당일 누적 호재 2건(37/50점): 외인·기관 수급",
         "실수급 반영(53점): 거래대금 7,032억 · 🔥거래량 356% · 외인·기관 쌍끌이 · 고점대비 -0.2%",
@@ -9785,7 +9685,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +5.6% · 거래대금 398억",
+        "🆕 오늘 첫 포착(22:52): 현재 +5.6% · 거래대금 398억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 398억 · 거래량 165% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +5.58%)",
@@ -9870,7 +9770,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +10.5% · 거래대금 360억",
+        "🆕 오늘 첫 포착(22:52): 현재 +10.5% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(45점): 거래대금 360억 · 🔥거래량 362% · 기관 순매수 · 고점대비 -3.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +10.50%)"
@@ -9954,7 +9854,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.8% · 거래대금 349억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.8% · 거래대금 349억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 349억 · 거래량 168% · 기관 순매수 · 고점대비 -0.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 349억 · +8.82%)",
@@ -9984,16 +9884,16 @@
           "date": "12/21 14:45"
         },
         {
-          "src": "종목뉴스",
-          "title": "현대모비스·HL만도 달린다…스마트카株에 무슨 호재 있나",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUNTJxcmxrWTJXOGlSRUFwTVhMT2VoejF5djVqRXVkSFV3YkZRX1h5SjkyLV9sZXdRVU9SMnNBc0VCelV5ck1DNEI4VkpnckxYclZsWVdKWFRMSVE1ZllMUTdvSjlHT0ZNSGFwMHQ0N2k5NVnSAXdBVV95cUxNWHA4b1ZwU0d3ck9nbXJ1Nm5wMUZtUzNQU0dsUzNNQ0hqTHZ2YUpXS0lWU2xVNmRXUEJnOGF3YmtMMXJEeVpiLV9rVjVJbU1ZY0czZFlHaTJoeFRRQlppaHBYV3YwNlJFa0RRZWJBNk9vZE9HbENjSQ?oc=5",
-          "date": "12/21 10:41"
-        },
-        {
           "src": "네이버종목",
           "title": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전",
           "url": "https://n.news.naver.com/mnews/article/293/0000095108",
           "date": "12/20 13:00"
+        },
+        {
+          "src": "네이버종목",
+          "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739169",
+          "date": "12/19 08:00"
         }
       ],
       "hasRiskAlert": false,
@@ -10039,7 +9939,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.9% · 거래대금 3,379억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.9% · 거래대금 3,379억",
         "🆕 최근 속보(12/21 22:01): \"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석...",
         "당일 누적 호재 2건(37/50점): 주주환원",
         "실수급 반영(38점): 거래대금 3,379억 · 거래량 98% · 기관 순매수 · 고점대비 -0.0%",
@@ -10125,7 +10025,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +11.0% · 거래대금 360억",
+        "🆕 오늘 첫 포착(22:52): 현재 +11.0% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(40점): 거래대금 360억 · 🔥거래량 534% · 외인·기관 쌍끌이 · 고점대비 -4.3%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +11.02%)",
@@ -10212,7 +10112,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +5.6% · 거래대금 398억",
+        "🆕 오늘 첫 포착(22:52): 현재 +5.6% · 거래대금 398억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 398억 · 거래량 165% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +5.58%)",
@@ -10297,7 +10197,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +10.5% · 거래대금 360억",
+        "🆕 오늘 첫 포착(22:52): 현재 +10.5% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(45점): 거래대금 360억 · 🔥거래량 362% · 기관 순매수 · 고점대비 -3.5%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +10.50%)"
@@ -10381,7 +10281,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.8% · 거래대금 349억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.8% · 거래대금 349억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(44점): 거래대금 349억 · 거래량 168% · 기관 순매수 · 고점대비 -0.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 349억 · +8.82%)",
@@ -10411,16 +10311,16 @@
           "date": "12/21 14:45"
         },
         {
-          "src": "종목뉴스",
-          "title": "현대모비스·HL만도 달린다…스마트카株에 무슨 호재 있나",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUNTJxcmxrWTJXOGlSRUFwTVhMT2VoejF5djVqRXVkSFV3YkZRX1h5SjkyLV9sZXdRVU9SMnNBc0VCelV5ck1DNEI4VkpnckxYclZsWVdKWFRMSVE1ZllMUTdvSjlHT0ZNSGFwMHQ0N2k5NVnSAXdBVV95cUxNWHA4b1ZwU0d3ck9nbXJ1Nm5wMUZtUzNQU0dsUzNNQ0hqTHZ2YUpXS0lWU2xVNmRXUEJnOGF3YmtMMXJEeVpiLV9rVjVJbU1ZY0czZFlHaTJoeFRRQlppaHBYV3YwNlJFa0RRZWJBNk9vZE9HbENjSQ?oc=5",
-          "date": "12/21 10:41"
-        },
-        {
           "src": "네이버종목",
           "title": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전",
           "url": "https://n.news.naver.com/mnews/article/293/0000095108",
           "date": "12/20 13:00"
+        },
+        {
+          "src": "네이버종목",
+          "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739169",
+          "date": "12/19 08:00"
         }
       ],
       "hasRiskAlert": false,
@@ -10466,7 +10366,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +11.0% · 거래대금 360억",
+        "🆕 오늘 첫 포착(22:52): 현재 +11.0% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(40점): 거래대금 360억 · 🔥거래량 534% · 외인·기관 쌍끌이 · 고점대비 -4.3%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +11.02%)",
@@ -10551,7 +10451,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +10.9% · 거래대금 1,435억",
+        "🆕 오늘 첫 포착(22:52): 현재 +10.9% · 거래대금 1,435억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(39점): 거래대금 1,435억 · 거래량 272% · 기관 순매수 · 고점대비 -2.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,435억 · +10.94%)"
@@ -10635,7 +10535,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.4% · 거래대금 629억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.4% · 거래대금 629억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(39점): 거래대금 629억 · 거래량 288% · 기관 순매수 · 고점대비 -2.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 629억 · +8.43%)",
@@ -10653,12 +10553,6 @@
       },
       "news": [
         {
-          "src": "종목뉴스",
-          "title": "쏠리드, 500만 주 넘게 거래되며 7.85% 상승…1만1130원",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jTVRHRXJ4SmlkSktXVGxaMWZKTEFfWW1DeG1lUEs5dWVjVXZsVVFvc0EzMmpBX2E1U0JaS2IxQ0Y4eUoyU2VPejBTTEpLTktIMTloYXBKOTFTTXVlUS1HQmUyY29RaU9nNVYta2JR0gFyQVVfeXFMUGNqSng3akVMazNCRzJ0anR5ZkRnbVNGQ1piU1FUX1Z6cEFSRmx4ZHBGMXRtX2tGOVVyQzg2WmZKeHlsSno0UGdDajF1Z3hiSDN1akhaOTNTQlctcFNDdWJYQzJWS05vQjNteDdES2RZeVpn?oc=5",
-          "date": "12/21 15:04"
-        },
-        {
           "src": "네이버종목",
           "title": "[6G 비전 페스트 2026] K-통신장비, 6G 기술력 뽐냈다…글로벌 시장 선...",
           "url": "https://n.news.naver.com/mnews/article/030/0003495538",
@@ -10675,6 +10569,12 @@
           "title": "양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부",
           "url": "https://n.news.naver.com/mnews/article/277/0005852612",
           "date": "12/07 08:00"
+        },
+        {
+          "src": "네이버종목",
+          "title": "\"8년 만의 무선 호황 온다…통신장비주 집중 매수\"",
+          "url": "https://n.news.naver.com/mnews/article/018/0006420043",
+          "date": "12/04 07:48"
         }
       ],
       "hasRiskAlert": false,
@@ -10720,7 +10620,7 @@
         "수주·계약"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +4.0% · 거래대금 89억",
+        "🆕 오늘 첫 포착(22:52): 현재 +4.0% · 거래대금 89억",
         "당일 누적 호재 3건(46/50점): 수주·계약",
         "실수급 반영(25점): 거래대금 89억 · 거래량 71% · 기관 순매수 · 고점대비 -2.3%",
         "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
@@ -10752,7 +10652,7 @@
         {
           "src": "종목뉴스",
           "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UkFCZElHbEZ6b05WQXdodnZpNzBwOFlkRk5EbE5WTE14QkdzcTRZaDRrdWR6bHJXSlFpZmZHMFU1YWtJY0daQ0tFMkMwWm9ZOExOdEh2TGozRjh2M1RSbGlIME1Hb0ha?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
           "date": "12/21 11:06"
         },
         {
@@ -10805,7 +10705,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +6.1% · 거래대금 337억",
+        "🆕 오늘 첫 포착(22:52): 현재 +6.1% · 거래대금 337억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(38점): 거래대금 337억 · 거래량 122% · 기관 순매수 · 고점대비 -1.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 337억 · +6.11%)",
@@ -10890,7 +10790,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +10.5% · 거래대금 280억",
+        "🆕 오늘 첫 포착(22:52): 현재 +10.5% · 거래대금 280억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(37점): 거래대금 280억 · 거래량 121% · 외인·기관 쌍끌이 · 고점대비 -2.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 280억 · +10.53%)"
@@ -10909,7 +10809,7 @@
         {
           "src": "종목뉴스",
           "title": "장윤정(대표이사), 제이앤티씨 지분 1억5,470만원 ↑",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jdWVLaTYtU21YaTVVR3l0UXB3SWZ3TmxwQ29Xd3FsUF9nWDBBdjZoQTBaU3kwaE1QcXhWcGNSN1JFV1VhcGp4U3U5QTkyUzJYMHFzc01yY0Nla1c3NTJscDVBTUQ5TG1aMVFr0gFvQVVfeXFMUG1iMDJRUWkyamlwamd4REhlMEM0Z3ZBZ3V5enhhT3BQcFVYUExkVEMybkV5N3dlYTFpdGRYMmRnT2ctdHlOMC1FWkFoNFJhOGlTZFhzenF6czVrODA4TTh3WjFjV2NqNWFpVXVNa3Mw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWWVzbEgyN1pIRWdZTldEQlFFRHZlemxoLVhjcVlFb2J5aVdjdVZhTTk2T0tHbjdsakNYaTl0V28ycy1KREhiVEJrWk9lZ2xzTG5ya0NNWkFsRWJrMzVZbTB2MGlEMUpsVnQ1SNIBb0FVX3lxTFBtYjAyUVFpMmppcGpneERIZTBDNGd2QWd1eXp4YU9wUHBVWFBMZFRDMm5FeTd3ZWExaXRkWDJkZ09nLXR5TjAtRVpBaDRSYThpU2RYc3pxenM1azgwOE04d1oxY1djajVhaVV1TWtzMA?oc=5",
           "date": "12/21 16:27"
         },
         {
@@ -10974,7 +10874,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +12.5% · 거래대금 273억",
+        "🆕 오늘 첫 포착(22:52): 현재 +12.5% · 거래대금 273억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(35점): 거래대금 273억 · 🔥거래량 352% · 수급 중립 · 고점대비 -2.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 273억 · +12.48%)",
@@ -11055,7 +10955,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +9.9% · 거래대금 458억",
+        "🆕 오늘 첫 포착(22:52): 현재 +9.9% · 거래대금 458억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 458억 · 거래량 248% · 외인·기관 쌍끌이 · 고점대비 -7.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 458억 · +9.93%)",
@@ -11140,7 +11040,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +5.3% · 거래대금 426억",
+        "🆕 오늘 첫 포착(22:52): 현재 +5.3% · 거래대금 426억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 426억 · 거래량 156% · 외인·기관 쌍끌이 · 고점대비 -5.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 426억 · +5.30%)"
@@ -11224,7 +11124,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +8.7% · 거래대금 398억",
+        "🆕 오늘 첫 포착(22:52): 현재 +8.7% · 거래대금 398억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 398억 · 거래량 274% · 외인·기관 쌍끌이 · 고점대비 -6.7%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +8.73%)"
@@ -11308,7 +11208,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +9.2% · 거래대금 357억",
+        "🆕 오늘 첫 포착(22:52): 현재 +9.2% · 거래대금 357억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(33점): 거래대금 357억 · 거래량 123% · 기관 순매수 · 고점대비 -2.8%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 357억 · +9.22%)",
@@ -11327,6 +11227,12 @@
       "news": [
         {
           "src": "종목뉴스",
+          "title": "PS일렉트로닉스, 두산테스나 주식 교환사채 발행...160억 원 규모 운영자금 조달",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vOUNvMDdhYXFjYWxnby1DdEQwRVhxZk5LRk1raWcxcExhc2hOMTNfTmlLc3dHYWhiNmh5Tk1LbGNaYmluQXY4TnAyZkRsUGQ3YjRQdnhudW0xSVN1UjBsUHQwTUtJZlZsd2QxNkpNZ2loV0U?oc=5",
+          "date": "12/21 18:41"
+        },
+        {
+          "src": "종목뉴스",
           "title": "PS일렉트로닉스, 두산테스나 주식 160억원 규모 처분 결정",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43OXc4eHl3QW8zWjhEcnJxQmlLRXJaeEJISGhuSXMzYS10bmVyQlVrdUJYRDd2ZURTR0Npdm5Ob3VpSlBzZ1FDeWtFaTRkeE1wVE0yalNVNXY1YUdlakxycTEtanVmQ041MkJfNnZzZmx6NFhLXzNZMHNONA?oc=5",
           "date": "12/21 18:32"
@@ -11342,12 +11248,6 @@
           "title": "PS일렉트로닉스, 두산테스나 주식 183,066주 처분 결정… 교환사채 160억 원 발행",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QbE1KdHgtLXVoaWlCazBpd0tpNTUyR2NMMWpqZ19xVlNqSF8ySGtHLUxMVDlkc19wTTVMbVBST01Bd0hxRkVaYnlvak9qRzhzSTVLRDI1VXhVRi13YjdtZjlRUkY4eDMxbVFPVQ?oc=5",
           "date": "12/21 18:00"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "코스닥 '상승'...테스·HLB·펩트론·현대무벡스 '활짝'",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yX0R1QTA5cnFhQXhheVFON29QemtUalVpRXJkS3ZTU0gzdUF5SUV2clNOS21pOFNVTVRNYUgtR1daTllWQnJMWWQ2MUlYVHJRWlh6cmZacGJZaFYxUzBJMmR0LWthN0lhYXptejlnOUjSAXNBVV95cUxOaDBIUGlFOVdwVTFKZ3BqUlJpT0RfM1FvVFN3UUFqbXhxdG1iSGFuSFlidU03RUlDd3ExTWZ4cV9TWFJiY185NC02cVltVEtLOE1kU2VvaC1UZ21INlljOHNDVVd2OHJwSEdjS05Tdm9HbkJn?oc=5",
-          "date": "12/21 16:26"
         }
       ],
       "hasRiskAlert": false,
@@ -11393,7 +11293,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(22:49): 현재 +6.6% · 거래대금 361억",
+        "🆕 오늘 첫 포착(22:52): 현재 +6.6% · 거래대금 361억",
         "🚨 유증·CB 오버행 이력 주의: 성호전자, 1월 전환 물량 87% '매도 안 한다' 확인서…오버행 진화",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(46점): 거래대금 361억 · 거래량 144% · 외인·기관 쌍끌이 · 고점대비 -1.2%",
