@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21 20:22 KST (국장·미장 뉴스 100%)",
+  "updatedAt": "2026-12-21 21:16 KST (국장·미장 뉴스 100%)",
   "us": {
-    "updatedAt": "2026-12-21 20:22 KST (미국 대형·중소형 190+종목)",
+    "updatedAt": "2026-12-21 21:16 KST (미국 대형·중소형 190+종목)",
     "regime": {
       "score": 86,
       "type": "bull",
       "badge": "🟢 미장 지수·뉴스 강세",
       "title": "월가 상향·실적주 적극 분할 매수",
-      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 157건(호재 24 · 주의 0), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
+      "desc": "미국 대형+중소형 192종목과 실시간 월가 기사 164건(호재 24 · 주의 1), S&P500·나스닥·필라델피아 반도체·VIX를 종합 분석한 결과입니다."
     },
     "indices": {
       "sp500": {
@@ -38,79 +38,16 @@
         "pos52": 41.1
       },
       "vix": {
-        "px": 17.7,
-        "pct": 1.78,
+        "px": 17.52,
+        "pct": 0.75,
         "prevChg": -14.67,
-        "chg3d": -25.54,
+        "chg3d": -26.29,
         "volRatio": 0.0,
         "tradingValM": 0.0,
-        "pos52": 16.2
+        "pos52": 15.5
       }
     },
     "picks": [
-      {
-        "code": "MSFT",
-        "name": "마이크로소프트",
-        "sector": "빅테크·AI",
-        "capType": "대형주",
-        "px": 452.15,
-        "dayChg": 2.95,
-        "prevChg": 4.0,
-        "chg3d": 7.07,
-        "volRatio": 201.1,
-        "tradingValM": 28427.16,
-        "pos52": 49.0,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $28.4B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (201%)"
-          }
-        ],
-        "slPx": 425.02,
-        "tpPx": 506.41,
-        "posTags": [
-          "월가 매수·상향",
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 3건 포착: 월가 매수·상향, AI·수주·환원",
-          "핵심 근거: Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 99,
-        "news": [
-          {
-            "src": "US·Movers",
-            "title": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5",
-            "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
-            "url": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          }
-        ]
-      },
       {
         "code": "MU",
         "name": "마이크론",
@@ -148,28 +85,28 @@
         ],
         "why": [
           "미국 실시간 기사 10건 포착: AI·수주·환원",
-          "핵심 근거: Micron Is “Two and a Half Full Percentage Points” of S&P Earnings Growth, Talkington Says. Index Funds Ride Memory Prices",
+          "핵심 근거: Goldman Upgrades Micron but Cuts Its Target, and MU Now Needs a Close Above $810.87",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
         "score": 99,
         "news": [
           {
-            "src": "Yahoo·US",
-            "title": "Micron Is “Two and a Half Full Percentage Points” of S&P Earnings Growth, Talkington Says. Index Funds Ride Memory Prices",
-            "url": "https://www.tikr.com/blog/micron-is-two-and-a-half-full-percentage-points-of-sp-earnings-growth-talkington-says-index-funds-ride-memory-prices?ref=yahoofinance&tlnk=yf-261221-3j96fgr7&.tsrc=rss",
-            "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "Yahoo·US",
-            "title": "Micron Can “Hold Everybody Else Up” for Years, per Andrew Ross Sorkin. His Gouging Complaint Is Also a Bull Case",
-            "url": "https://www.tikr.com/blog/micron-can-hold-everybody-else-up-for-years-per-andrew-ross-sorkin-his-gouging-complaint-is-also-a-bull-case?ref=yahoofinance&tlnk=yf-261221-xg3wj698&.tsrc=rss",
-            "date": "Mon, 21 Dec 2026"
-          },
-          {
             "src": "WallSt·PT",
             "title": "Goldman Upgrades Micron but Cuts Its Target, and MU Now Needs a Close Above $810.87",
             "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMG90eThCNDdienByVTV3SFVudlp1YkxyWHN3bGpYd2JsZzNqZlJJWGIyOEdtRmVqRm9Kb19xMFRtYkJNNnppdnFQbzBJbllmdmd5aFBYb0NkVkhySFVYcVlFdXVjUS1RcDNHQ0xsMzhiZUQxSmRqLVJpbGFYLUN5T1VhWUdLQ1A1WlphV0hsOGhxOHRiSGdjMndrWTlFZU1leFFCOWdJTnllc1UwOWlOY2gycHFKODZpc3ZacEZsTkdSS2lIM1pzdGlkdDkzalpq?oc=5",
             "date": "Sat, 19 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "New Buy Rating for Micron (MU), the Technology Giant",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdnUxY3lKdm5idVVHcUQ1UXJodTVraWtpVWVnWDhKSkJON2t5RTdDLWpyT0tPcXZ1YjhSMHJQUmUzNGJOcVdmelNXeU1aT0d5M2JQNDlDRlp5cU9qeFV4cndKTmpmRVdLeHZUU2ZIOGE3aV9TclZsMkVoaWhJVUdndXpmb2pZWFZlSklqbjFsei1jYjNFVVFvRVV6MG5hMkxGMWNhSVdlWkVBX2dENk9nZ0R0MDJCNlZXX0tTV2RFOEhfVW56aHplb0w4YXk3V2M?oc=5",
+            "date": "Sat, 19 Dec 2026"
+          },
+          {
+            "src": "WallSt·PT",
+            "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX3RHb2FTX1BxbEprLVZDb09iXy1FaUhCbTRPQzloVjk3T3ljLXhsaEZ4ckZHOTNYR01uckU3cnh2RmhmamJFbDV5VjlaZk8wLXBwaHliMHI5c2Z2UDBXWDhRMFJLczVMNlpzMHhmdlV1NHF6NGdmOHh3R0hLbUNDU0VKOFFQU1BZYnZhYmJodnppWmFsV0dnYURFQTNfMW80M0JnZklzU2Z4UmxNaE5jdW1iRXZqdHFjMDZDaUtfNWtnOV8tTTNSMDYtU0lLYWRWVHN5a2lPRkdJeTU4T0Z0Ry1MZ0VBc25RYVE?oc=5",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -241,17 +178,17 @@
         ]
       },
       {
-        "code": "AVGO",
-        "name": "브로드컴",
-        "sector": "AI·반도체",
+        "code": "MSFT",
+        "name": "마이크로소프트",
+        "sector": "빅테크·AI",
         "capType": "대형주",
-        "px": 391.05,
-        "dayChg": 0.51,
-        "prevChg": 7.87,
-        "chg3d": 11.74,
-        "volRatio": 268.0,
-        "tradingValM": 39251.44,
-        "pos52": 52.1,
+        "px": 452.15,
+        "dayChg": 2.95,
+        "prevChg": 4.0,
+        "chg3d": 7.07,
+        "volRatio": 201.1,
+        "tradingValM": 28427.16,
+        "pos52": 49.0,
         "safetyChecks": [
           {
             "ok": true,
@@ -263,37 +200,42 @@
           },
           {
             "ok": true,
-            "text": "✅ 거래대금 $39.3B"
+            "text": "✅ 거래대금 $28.4B"
           },
           {
             "ok": true,
-            "text": "✅ 거래량 폭증 (268%)"
+            "text": "✅ 거래량 폭증 (201%)"
           }
         ],
-        "slPx": 367.59,
-        "tpPx": 437.98,
+        "slPx": 425.02,
+        "tpPx": 506.41,
         "posTags": [
-          "월가 매수·상향",
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: 월가 매수·상향, AI·수주·환원",
-          "핵심 근거: Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
+          "미국 실시간 기사 5건 포착: AI·수주·환원",
+          "핵심 근거: Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 99,
+        "score": 95,
         "news": [
           {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
+            "src": "Yahoo·US",
+            "title": "Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
+            "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-sounds-alarm-ai-115400571.html?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           },
           {
-            "src": "CNBC·US",
-            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-            "date": "Wed, 09 Dec 2026"
+            "src": "Yahoo·US",
+            "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
+            "url": "https://247wallst.com/investing/2026/12/21/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-building/?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
+          },
+          {
+            "src": "Yahoo·US",
+            "title": "Microsoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase",
+            "url": "https://investorshub.advfn.com/market-news/article/42259/microsoft-ceo-satya-nadella-calls-for-earlier-and-lower-cost-access-to-ai-cybersecurity-tools-as-threats-increase?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -561,77 +503,29 @@
           "미장 급등·주목"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원, 미장 급등·주목",
-          "핵심 근거: Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
+          "미국 실시간 기사 3건 포착: AI·수주·환원, 미장 급등·주목",
+          "핵심 근거: Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 87,
+        "score": 81,
         "news": [
           {
             "src": "US·SmallCap",
-            "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmhMYUQ3UGdsdTNXZ3cta1ZWejNtNXZCQi1zc0hkclJIZ3J0aHZMV0tFNXdHaXZlZWFEV3ZsRmtFZ3VYdUdjdF9zdUZhZ0h5MlFTRUpqQmhlQW50WG5UWlFveFV4WUg4NTMyUC1pME52RURTUXVzd2xjQmItNTI1UDg2RjBzcXJiVFFWRk9tNkpjU2Nj?oc=5",
-            "date": "Sat, 19 Dec 2026"
+            "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jcFctNzRDMWJvZTlBbzJMWnBKTDNzU1lvT2FlQmtWNXdnaHZBNjZETk41S29fa0ltZndnOXpvcGNmSkpyZE45WDV3U0lORXB2c05MYkRMOS1nbE4weWZTMFFJRXkyVFE1WXNRQ2ZXc0FVNm5zT3dxZw?oc=5",
+            "date": "Mon, 21 Dec 2026"
           },
           {
             "src": "US·SmallCap",
             "title": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZF82cEYya1dzYUVfWnlJNC0tVllsby01aWJVRldIX2oyUVZoazQ1N1B4OUV5QlpEWlhTdG1iUFJuRF81VkZvV2NSVGJpdHRPRkc0X0V4VExzb09ESFk1a293NG5xRUUyakl0M0JUb2t1a0tHZGFUYU50YklOYndTZUxuck5aaVIxZGdFU19YaG9UQTdwbl92ZndDbWZxOVl4ZGRGZlNycVFGYkJhT3pOYkpKQjF1SkxxNzg2U1Q5RFdLWEVpc2RPcVFTR0k?oc=5",
             "date": "Sat, 19 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "GS",
-        "name": "골드만삭스",
-        "sector": "투자은행",
-        "capType": "대형주",
-        "px": 822.92,
-        "dayChg": 1.03,
-        "prevChg": 2.72,
-        "chg3d": 6.35,
-        "volRatio": 193.7,
-        "tradingValM": 3294.63,
-        "pos52": 13.8,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
           },
           {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $3.3B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (194%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (14%)"
-          }
-        ],
-        "slPx": 773.54,
-        "tpPx": 921.67,
-        "posTags": [
-          "월가 매수·상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 매수·상향",
-          "핵심 근거: Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 79,
-        "news": [
-          {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
+            "src": "US·SmallCap",
+            "title": "What's Going On With Ondas Stock Monday?",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3h5VTJGbVZlN19vMHVZODNQWG5YNXJQQWtYdEY5Zmtod2xMZjdRLW10NjZtV3kzdUhOMVZZa2NWcnl2NWNKTzd0YlhRcEtHTkNuTFRIc0hGaTB3bDFBb2ZYS2VGRndSZmJuY2FSVmU1S2tJTGlLcEgxWnRDbXhkd2hib1prUFFndnJ5N0MwOTNMY25EYW1YYkhpUlgwWkN2WklF?oc=5",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -682,6 +576,56 @@
             "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
             "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
             "date": "Wed, 16 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "AVGO",
+        "name": "브로드컴",
+        "sector": "AI·반도체",
+        "capType": "대형주",
+        "px": 391.05,
+        "dayChg": 0.51,
+        "prevChg": 7.87,
+        "chg3d": 11.74,
+        "volRatio": 268.0,
+        "tradingValM": 39251.44,
+        "pos52": 52.1,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 급등피로 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $39.3B"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래량 폭증 (268%)"
+          }
+        ],
+        "slPx": 367.59,
+        "tpPx": 437.98,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 근거: Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 75,
+        "news": [
+          {
+            "src": "CNBC·US",
+            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+            "date": "Wed, 09 Dec 2026"
           }
         ]
       },
@@ -886,6 +830,56 @@
         ]
       },
       {
+        "code": "UBER",
+        "name": "우버",
+        "sector": "플랫폼·자율주행",
+        "capType": "중소형주",
+        "px": 59.83,
+        "dayChg": 1.53,
+        "prevChg": 1.08,
+        "chg3d": 3.85,
+        "volRatio": 93.6,
+        "tradingValM": 1707.24,
+        "pos52": 11.5,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 급등피로 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.7B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (12%)"
+          }
+        ],
+        "slPx": 56.24,
+        "tpPx": 67.01,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 근거: Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 69,
+        "news": [
+          {
+            "src": "CNBC·US",
+            "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+            "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+            "date": "Fri, 18 Dec 2026"
+          }
+        ]
+      },
+      {
         "code": "RKLB",
         "name": "로켓랩",
         "sector": "우주·방산",
@@ -936,17 +930,17 @@
         ]
       },
       {
-        "code": "HOOD",
-        "name": "로빈후드",
-        "sector": "핀테크",
+        "code": "IONQ",
+        "name": "아이온큐",
+        "sector": "양자컴퓨터",
         "capType": "중소형주",
-        "px": 73.14,
-        "dayChg": 0.98,
-        "prevChg": 12.12,
-        "chg3d": 14.41,
-        "volRatio": 107.0,
-        "tradingValM": 1505.66,
-        "pos52": 18.1,
+        "px": 36.72,
+        "dayChg": 11.1,
+        "prevChg": 10.28,
+        "chg3d": 23.39,
+        "volRatio": 180.1,
+        "tradingValM": 1531.82,
+        "pos52": 30.8,
         "safetyChecks": [
           {
             "ok": true,
@@ -954,7 +948,7 @@
           },
           {
             "ok": false,
-            "text": "⚠️ 급등피로 (당일 +1.0%/3일 +14.4%)"
+            "text": "⚠️ 급등피로 (당일 +11.1%/3일 +23.4%)"
           },
           {
             "ok": true,
@@ -962,38 +956,26 @@
           },
           {
             "ok": true,
-            "text": "💎 52주 바닥권 (18%)"
+            "text": "✅ 거래량 폭증 (180%)"
           }
         ],
-        "slPx": 68.75,
-        "tpPx": 81.92,
+        "slPx": 34.52,
+        "tpPx": 41.13,
         "posTags": [
-          "AI·수주·환원"
+          "미장 중소형 뉴스 포착"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: AI·수주·환원",
-          "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: BofA Securities Research Report: Maintains IonQ \"Buy\" Rating, Lowers Target Price to $50",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 67,
+        "score": 66,
         "news": [
           {
-            "src": "Yahoo·미중소",
-            "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
-            "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
+            "src": "US·Movers",
+            "title": "BofA Securities Research Report: Maintains IonQ \"Buy\" Rating, Lowers Target Price to $50",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk1QbjJrWGJtaUZINkhkVTktaHVoR3V6THNVc3BHeUFFSjVod0VWQTduejNFME95eXdiQ1ZNbkVpd0JNbFlPS2ItQTBwWkk4RWV3RVp6VjdWQTh2bU9aallqVmwxelo5MTNNdnUxcmVSNlFZM1E0QXR3T205VnplTS02bzV2Wlp6VUpyMlNEQkxMVm1k?oc=5",
             "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "Robinhood Applied to Become a National Trust Bank to Expand Crypto Custody Services. Here’s What to Know.",
-            "url": "https://www.barchart.com/story/news/9371645/robinhood-applied-to-become-a-national-trust-bank-to-expand-crypto-custody-services-heres-what-to-know?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
           }
         ]
       },
@@ -1037,12 +1019,18 @@
           "미장 중소형 뉴스 포착"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: D-Wave Quantum (QBTS) Expands Beyond Quantum Annealing. What Its SEC Filing Reveals About Its Gate-Model Ambitions",
+          "미국 실시간 기사 2건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
         "score": 66,
         "news": [
+          {
+            "src": "Yahoo·미중소",
+            "title": "D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
+            "url": "https://finance.yahoo.com/technology/articles/d-wave-quantum-announces-participation-120000174.html?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
+          },
           {
             "src": "US·SmallCap",
             "title": "D-Wave Quantum (QBTS) Expands Beyond Quantum Annealing. What Its SEC Filing Reveals About Its Gate-Model Ambitions",
@@ -1090,9 +1078,65 @@
         "score": 63,
         "news": [
           {
-            "src": "US·Movers",
+            "src": "US·SmallCap",
             "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
+            "date": "Sun, 20 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "HOOD",
+        "name": "로빈후드",
+        "sector": "핀테크",
+        "capType": "중소형주",
+        "px": 73.14,
+        "dayChg": 0.98,
+        "prevChg": 12.12,
+        "chg3d": 14.41,
+        "volRatio": 107.0,
+        "tradingValM": 1505.66,
+        "pos52": 18.1,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": false,
+            "text": "⚠️ 급등피로 (당일 +1.0%/3일 +14.4%)"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.5B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (18%)"
+          }
+        ],
+        "slPx": 68.75,
+        "tpPx": 81.92,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
+          "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 62,
+        "news": [
+          {
+            "src": "Yahoo·미중소",
+            "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+            "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
+          },
+          {
+            "src": "Yahoo·미중소",
+            "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
             "date": "Sun, 20 Dec 2026"
           }
         ]
@@ -1258,17 +1302,17 @@
         ]
       },
       {
-        "code": "ACHR",
-        "name": "아처에비에이션",
-        "sector": "도심항공·eVTOL",
+        "code": "PL",
+        "name": "플래닛랩스",
+        "sector": "우주위성",
         "capType": "중소형주",
-        "px": 2.97,
-        "dayChg": 9.19,
-        "prevChg": 3.82,
-        "chg3d": 8.79,
-        "volRatio": 136.1,
-        "tradingValM": 105.37,
-        "pos52": 6.0,
+        "px": 13.23,
+        "dayChg": 7.65,
+        "prevChg": 4.15,
+        "chg3d": 11.83,
+        "volRatio": 142.4,
+        "tradingValM": 260.25,
+        "pos52": 8.4,
         "safetyChecks": [
           {
             "ok": true,
@@ -1276,38 +1320,38 @@
           },
           {
             "ok": false,
-            "text": "⚠️ 급등피로 (당일 +9.2%/3일 +8.8%)"
+            "text": "⚠️ 급등피로 (당일 +7.7%/3일 +11.8%)"
           },
           {
             "ok": true,
-            "text": "✅ 거래대금 $105M"
+            "text": "✅ 거래대금 $260M"
           },
           {
             "ok": true,
-            "text": "✅ 거래량 활발 (136%)"
+            "text": "✅ 거래량 활발 (142%)"
           },
           {
             "ok": true,
-            "text": "💎 52주 바닥권 (6%)"
+            "text": "💎 52주 바닥권 (8%)"
           }
         ],
-        "slPx": 2.79,
-        "tpPx": 3.33,
+        "slPx": 12.44,
+        "tpPx": 14.82,
         "posTags": [
           "미장 중소형 뉴스 포착"
         ],
         "why": [
           "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: $1,000 Invested in Archer Aviation Today Could Be Worth This Much by 2030 if Its Air Taxis Take Off",
+          "핵심 근거: Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
         "score": 60,
         "news": [
           {
             "src": "Yahoo·미중소",
-            "title": "$1,000 Invested in Archer Aviation Today Could Be Worth This Much by 2030 if Its Air Taxis Take Off",
-            "url": "https://www.fool.com/investing/2026/12/20/usd1-000-invested-in-archer-aviation-today-could-be-worth-this-much-by-2030-if-its-air-taxis-take-off/?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
+            "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
+            "url": "https://www.tikr.com/blog/jim-cramer-saw-a-speculative-bubble-in-planet-labs-its-down-76-from-its-may-high-time-to-buy?ref=yahoofinance&tlnk=yf-261221-8qmpr58m&.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -1358,72 +1402,6 @@
             "title": "SEALSQ (LAES) Stock Surges Despite $150 Million Equity Offering",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjNnNXp2T0lhR09Bb3FmU0RNZFh6OVBkcGN0ZTlYQ1dIS0Zrb2VFeXRHRU5LaWRIZFZXUTRTU2RKME1yS2FZSkxiS2IxanpDMUswOE5pM1JKZFczTlQtVzVielVQbWdhVkhXSTNqZUlYaVR2OEU2WU9oNUU5bnVfNmhyTVp6ZGFBWkNHM0FveVB3Q3V2?oc=5",
             "date": "Mon, 21 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "SMR",
-        "name": "뉴스케일파워",
-        "sector": "소형원전",
-        "capType": "중소형주",
-        "px": 3.1,
-        "dayChg": 15.67,
-        "prevChg": 1.13,
-        "chg3d": 13.97,
-        "volRatio": 240.1,
-        "tradingValM": 201.96,
-        "pos52": 2.7,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 +15.7%/3일 +14.0%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $202M"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (240%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (3%)"
-          }
-        ],
-        "slPx": 2.91,
-        "tpPx": 3.47,
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 3건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 54,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-            "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html?.tsrc=rss",
-            "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
-            "url": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "US·SmallCap",
-            "title": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0J0c0NwbThzZ29VS092TGpoVWxkRFpsMEZtTC15azFOZkdPX2pOZVVGOHVUbFB2VkFNM3dPaVJROW9vd0kza2tjdHd5RE1nUDd6UlVfSmY2Ym5mUlhISHJ6eEhESlhWYTRuM1FHOHM3dlFWbS1pZkd4cE5COURIRTktektLckpzQlZ3OHFuWTlna0tVMnlF?oc=5",
-            "date": "Sun, 20 Dec 2026"
           }
         ]
       }
@@ -1587,23 +1565,29 @@
           "미장 급등·주목"
         ],
         "why": [
-          "미국 실시간 기사 2건 포착: AI·수주·환원, 미장 급등·주목",
-          "핵심 근거: Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
+          "미국 실시간 기사 3건 포착: AI·수주·환원, 미장 급등·주목",
+          "핵심 근거: Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 87,
+        "score": 81,
         "news": [
           {
             "src": "US·SmallCap",
-            "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmhMYUQ3UGdsdTNXZ3cta1ZWejNtNXZCQi1zc0hkclJIZ3J0aHZMV0tFNXdHaXZlZWFEV3ZsRmtFZ3VYdUdjdF9zdUZhZ0h5MlFTRUpqQmhlQW50WG5UWlFveFV4WUg4NTMyUC1pME52RURTUXVzd2xjQmItNTI1UDg2RjBzcXJiVFFWRk9tNkpjU2Nj?oc=5",
-            "date": "Sat, 19 Dec 2026"
+            "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jcFctNzRDMWJvZTlBbzJMWnBKTDNzU1lvT2FlQmtWNXdnaHZBNjZETk41S29fa0ltZndnOXpvcGNmSkpyZE45WDV3U0lORXB2c05MYkRMOS1nbE4weWZTMFFJRXkyVFE1WXNRQ2ZXc0FVNm5zT3dxZw?oc=5",
+            "date": "Mon, 21 Dec 2026"
           },
           {
             "src": "US·SmallCap",
             "title": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZF82cEYya1dzYUVfWnlJNC0tVllsby01aWJVRldIX2oyUVZoazQ1N1B4OUV5QlpEWlhTdG1iUFJuRF81VkZvV2NSVGJpdHRPRkc0X0V4VExzb09ESFk1a293NG5xRUUyakl0M0JUb2t1a0tHZGFUYU50YklOYndTZUxuck5aaVIxZGdFU19YaG9UQTdwbl92ZndDbWZxOVl4ZGRGZlNycVFGYkJhT3pOYkpKQjF1SkxxNzg2U1Q5RFdLWEVpc2RPcVFTR0k?oc=5",
             "date": "Sat, 19 Dec 2026"
+          },
+          {
+            "src": "US·SmallCap",
+            "title": "What's Going On With Ondas Stock Monday?",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3h5VTJGbVZlN19vMHVZODNQWG5YNXJQQWtYdEY5Zmtod2xMZjdRLW10NjZtV3kzdUhOMVZZa2NWcnl2NWNKTzd0YlhRcEtHTkNuTFRIc0hGaTB3bDFBb2ZYS2VGRndSZmJuY2FSVmU1S2tJTGlLcEgxWnRDbXhkd2hib1prUFFndnJ5N0MwOTNMY25EYW1YYkhpUlgwWkN2WklF?oc=5",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -1662,6 +1646,56 @@
         ]
       },
       {
+        "code": "UBER",
+        "name": "우버",
+        "sector": "플랫폼·자율주행",
+        "capType": "중소형주",
+        "px": 59.83,
+        "dayChg": 1.53,
+        "prevChg": 1.08,
+        "chg3d": 3.85,
+        "volRatio": 93.6,
+        "tradingValM": 1707.24,
+        "pos52": 11.5,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 급등피로 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.7B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (12%)"
+          }
+        ],
+        "slPx": 56.24,
+        "tpPx": 67.01,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 근거: Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 69,
+        "news": [
+          {
+            "src": "CNBC·US",
+            "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+            "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+            "date": "Fri, 18 Dec 2026"
+          }
+        ]
+      },
+      {
         "code": "RKLB",
         "name": "로켓랩",
         "sector": "우주·방산",
@@ -1712,17 +1746,17 @@
         ]
       },
       {
-        "code": "HOOD",
-        "name": "로빈후드",
-        "sector": "핀테크",
+        "code": "IONQ",
+        "name": "아이온큐",
+        "sector": "양자컴퓨터",
         "capType": "중소형주",
-        "px": 73.14,
-        "dayChg": 0.98,
-        "prevChg": 12.12,
-        "chg3d": 14.41,
-        "volRatio": 107.0,
-        "tradingValM": 1505.66,
-        "pos52": 18.1,
+        "px": 36.72,
+        "dayChg": 11.1,
+        "prevChg": 10.28,
+        "chg3d": 23.39,
+        "volRatio": 180.1,
+        "tradingValM": 1531.82,
+        "pos52": 30.8,
         "safetyChecks": [
           {
             "ok": true,
@@ -1730,7 +1764,7 @@
           },
           {
             "ok": false,
-            "text": "⚠️ 급등피로 (당일 +1.0%/3일 +14.4%)"
+            "text": "⚠️ 급등피로 (당일 +11.1%/3일 +23.4%)"
           },
           {
             "ok": true,
@@ -1738,38 +1772,26 @@
           },
           {
             "ok": true,
-            "text": "💎 52주 바닥권 (18%)"
+            "text": "✅ 거래량 폭증 (180%)"
           }
         ],
-        "slPx": 68.75,
-        "tpPx": 81.92,
+        "slPx": 34.52,
+        "tpPx": 41.13,
         "posTags": [
-          "AI·수주·환원"
+          "미장 중소형 뉴스 포착"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: AI·수주·환원",
-          "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: BofA Securities Research Report: Maintains IonQ \"Buy\" Rating, Lowers Target Price to $50",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 67,
+        "score": 66,
         "news": [
           {
-            "src": "Yahoo·미중소",
-            "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
-            "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
+            "src": "US·Movers",
+            "title": "BofA Securities Research Report: Maintains IonQ \"Buy\" Rating, Lowers Target Price to $50",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk1QbjJrWGJtaUZINkhkVTktaHVoR3V6THNVc3BHeUFFSjVod0VWQTduejNFME95eXdiQ1ZNbkVpd0JNbFlPS2ItQTBwWkk4RWV3RVp6VjdWQTh2bU9aallqVmwxelo5MTNNdnUxcmVSNlFZM1E0QXR3T205VnplTS02bzV2Wlp6VUpyMlNEQkxMVm1k?oc=5",
             "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "Robinhood Applied to Become a National Trust Bank to Expand Crypto Custody Services. Here’s What to Know.",
-            "url": "https://www.barchart.com/story/news/9371645/robinhood-applied-to-become-a-national-trust-bank-to-expand-crypto-custody-services-heres-what-to-know?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
           }
         ]
       },
@@ -1813,12 +1835,18 @@
           "미장 중소형 뉴스 포착"
         ],
         "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: D-Wave Quantum (QBTS) Expands Beyond Quantum Annealing. What Its SEC Filing Reveals About Its Gate-Model Ambitions",
+          "미국 실시간 기사 2건 포착: 미장 중소형 뉴스 포착",
+          "핵심 근거: D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
         "score": 66,
         "news": [
+          {
+            "src": "Yahoo·미중소",
+            "title": "D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
+            "url": "https://finance.yahoo.com/technology/articles/d-wave-quantum-announces-participation-120000174.html?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
+          },
           {
             "src": "US·SmallCap",
             "title": "D-Wave Quantum (QBTS) Expands Beyond Quantum Annealing. What Its SEC Filing Reveals About Its Gate-Model Ambitions",
@@ -1866,9 +1894,65 @@
         "score": 63,
         "news": [
           {
-            "src": "US·Movers",
+            "src": "US·SmallCap",
             "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
+            "date": "Sun, 20 Dec 2026"
+          }
+        ]
+      },
+      {
+        "code": "HOOD",
+        "name": "로빈후드",
+        "sector": "핀테크",
+        "capType": "중소형주",
+        "px": 73.14,
+        "dayChg": 0.98,
+        "prevChg": 12.12,
+        "chg3d": 14.41,
+        "volRatio": 107.0,
+        "tradingValM": 1505.66,
+        "pos52": 18.1,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": false,
+            "text": "⚠️ 급등피로 (당일 +1.0%/3일 +14.4%)"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.5B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (18%)"
+          }
+        ],
+        "slPx": 68.75,
+        "tpPx": 81.92,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
+          "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 62,
+        "news": [
+          {
+            "src": "Yahoo·미중소",
+            "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
+            "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
+          },
+          {
+            "src": "Yahoo·미중소",
+            "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
             "date": "Sun, 20 Dec 2026"
           }
         ]
@@ -2034,17 +2118,17 @@
         ]
       },
       {
-        "code": "ACHR",
-        "name": "아처에비에이션",
-        "sector": "도심항공·eVTOL",
+        "code": "PL",
+        "name": "플래닛랩스",
+        "sector": "우주위성",
         "capType": "중소형주",
-        "px": 2.97,
-        "dayChg": 9.19,
-        "prevChg": 3.82,
-        "chg3d": 8.79,
-        "volRatio": 136.1,
-        "tradingValM": 105.37,
-        "pos52": 6.0,
+        "px": 13.23,
+        "dayChg": 7.65,
+        "prevChg": 4.15,
+        "chg3d": 11.83,
+        "volRatio": 142.4,
+        "tradingValM": 260.25,
+        "pos52": 8.4,
         "safetyChecks": [
           {
             "ok": true,
@@ -2052,38 +2136,38 @@
           },
           {
             "ok": false,
-            "text": "⚠️ 급등피로 (당일 +9.2%/3일 +8.8%)"
+            "text": "⚠️ 급등피로 (당일 +7.7%/3일 +11.8%)"
           },
           {
             "ok": true,
-            "text": "✅ 거래대금 $105M"
+            "text": "✅ 거래대금 $260M"
           },
           {
             "ok": true,
-            "text": "✅ 거래량 활발 (136%)"
+            "text": "✅ 거래량 활발 (142%)"
           },
           {
             "ok": true,
-            "text": "💎 52주 바닥권 (6%)"
+            "text": "💎 52주 바닥권 (8%)"
           }
         ],
-        "slPx": 2.79,
-        "tpPx": 3.33,
+        "slPx": 12.44,
+        "tpPx": 14.82,
         "posTags": [
           "미장 중소형 뉴스 포착"
         ],
         "why": [
           "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: $1,000 Invested in Archer Aviation Today Could Be Worth This Much by 2030 if Its Air Taxis Take Off",
+          "핵심 근거: Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
         "score": 60,
         "news": [
           {
             "src": "Yahoo·미중소",
-            "title": "$1,000 Invested in Archer Aviation Today Could Be Worth This Much by 2030 if Its Air Taxis Take Off",
-            "url": "https://www.fool.com/investing/2026/12/20/usd1-000-invested-in-archer-aviation-today-could-be-worth-this-much-by-2030-if-its-air-taxis-take-off/?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
+            "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
+            "url": "https://www.tikr.com/blog/jim-cramer-saw-a-speculative-bubble-in-planet-labs-its-down-76-from-its-may-high-time-to-buy?ref=yahoofinance&tlnk=yf-261221-8qmpr58m&.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -2136,126 +2220,6 @@
             "date": "Mon, 21 Dec 2026"
           }
         ]
-      },
-      {
-        "code": "SMR",
-        "name": "뉴스케일파워",
-        "sector": "소형원전",
-        "capType": "중소형주",
-        "px": 3.1,
-        "dayChg": 15.67,
-        "prevChg": 1.13,
-        "chg3d": 13.97,
-        "volRatio": 240.1,
-        "tradingValM": 201.96,
-        "pos52": 2.7,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 +15.7%/3일 +14.0%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $202M"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (240%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (3%)"
-          }
-        ],
-        "slPx": 2.91,
-        "tpPx": 3.47,
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 3건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 54,
-        "news": [
-          {
-            "src": "Yahoo·US",
-            "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-            "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html?.tsrc=rss",
-            "date": "Mon, 21 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
-            "url": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "US·SmallCap",
-            "title": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0J0c0NwbThzZ29VS092TGpoVWxkRFpsMEZtTC15azFOZkdPX2pOZVVGOHVUbFB2VkFNM3dPaVJROW9vd0kza2tjdHd5RE1nUDd6UlVfSmY2Ym5mUlhISHJ6eEhESlhWYTRuM1FHOHM3dlFWbS1pZkd4cE5COURIRTktektLckpzQlZ3OHFuWTlna0tVMnlF?oc=5",
-            "date": "Sun, 20 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "JOBY",
-        "name": "조비에비에이션",
-        "sector": "도심항공·eVTOL",
-        "capType": "중소형주",
-        "px": 3.78,
-        "dayChg": 12.5,
-        "prevChg": 0.3,
-        "chg3d": 11.5,
-        "volRatio": 185.3,
-        "tradingValM": 153.2,
-        "pos52": 4.3,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": false,
-            "text": "⚠️ 급등피로 (당일 +12.5%/3일 +11.5%)"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $153M"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (185%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (4%)"
-          }
-        ],
-        "slPx": 3.55,
-        "tpPx": 4.23,
-        "posTags": [
-          "미장 중소형 뉴스 포착"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 미장 중소형 뉴스 포착",
-          "핵심 근거: Archer and Joby Aviation Had a Brutal 2026, and 2027 Looks Critical for Flying Car Stocks",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 54,
-        "news": [
-          {
-            "src": "US·Movers",
-            "title": "Archer and Joby Aviation Had a Brutal 2026, and 2027 Looks Critical for Flying Car Stocks",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVkQ0d1N5cjA2UjNpaHRuZlhTUXlkRjdLSjZXV0hieFJiYmt5c0ZiUVhLYzh3X1ZZMmhXUjRxSVdsMEdUN0l0ZXRQX05uY3lKbEdpd1JEYjgwQTVKSUVwZXg5aTFJaWxGVVd3UHROYk83d3dwS3pDQlhDcTdIWnlsTXFfSHRjLUJGVm1kNnJpYzNicWxtZnJqVG1QUGgzYXhEYTViTGtmdy0wMFdZLTVIUVdwb0M3NEtpT0ZValhOUW42U09wcTBmb2ZTU2s1SU5kc1J0ZUx4QzRjWVVSOHc?oc=5",
-            "date": "Sat, 19 Dec 2026"
-          }
-        ]
       }
     ],
     "pullback": [
@@ -2292,90 +2256,32 @@
         "slPx": 425.02,
         "tpPx": 506.41,
         "posTags": [
-          "월가 매수·상향",
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: 월가 매수·상향, AI·수주·환원",
-          "핵심 근거: Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+          "미국 실시간 기사 5건 포착: AI·수주·환원",
+          "핵심 근거: Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 99,
+        "score": 95,
         "news": [
           {
-            "src": "US·Movers",
-            "title": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5",
+            "src": "Yahoo·US",
+            "title": "Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
+            "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-sounds-alarm-ai-115400571.html?.tsrc=rss",
             "date": "Mon, 21 Dec 2026"
           },
           {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
+            "src": "Yahoo·US",
+            "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
+            "url": "https://247wallst.com/investing/2026/12/21/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-building/?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           },
           {
-            "src": "Yahoo·미중소",
-            "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
-            "url": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
-          }
-        ]
-      },
-      {
-        "code": "AVGO",
-        "name": "브로드컴",
-        "sector": "AI·반도체",
-        "capType": "대형주",
-        "px": 391.05,
-        "dayChg": 0.51,
-        "prevChg": 7.87,
-        "chg3d": 11.74,
-        "volRatio": 268.0,
-        "tradingValM": 39251.44,
-        "pos52": 52.1,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $39.3B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (268%)"
-          }
-        ],
-        "slPx": 367.59,
-        "tpPx": 437.98,
-        "posTags": [
-          "월가 매수·상향",
-          "AI·수주·환원"
-        ],
-        "why": [
-          "미국 실시간 기사 2건 포착: 월가 매수·상향, AI·수주·환원",
-          "핵심 근거: Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 99,
-        "news": [
-          {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "CNBC·US",
-            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-            "date": "Wed, 09 Dec 2026"
+            "src": "Yahoo·US",
+            "title": "Microsoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase",
+            "url": "https://investorshub.advfn.com/market-news/article/42259/microsoft-ceo-satya-nadella-calls-for-earlier-and-lower-cost-access-to-ai-cybersecurity-tools-as-threats-increase?.tsrc=rss",
+            "date": "Mon, 21 Dec 2026"
           }
         ]
       },
@@ -2486,60 +2392,6 @@
         ]
       },
       {
-        "code": "GS",
-        "name": "골드만삭스",
-        "sector": "투자은행",
-        "capType": "대형주",
-        "px": 822.92,
-        "dayChg": 1.03,
-        "prevChg": 2.72,
-        "chg3d": 6.35,
-        "volRatio": 193.7,
-        "tradingValM": 3294.63,
-        "pos52": 13.8,
-        "safetyChecks": [
-          {
-            "ok": true,
-            "text": "✅ 오퍼링 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 급등피로 없음"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래대금 $3.3B"
-          },
-          {
-            "ok": true,
-            "text": "✅ 거래량 폭증 (194%)"
-          },
-          {
-            "ok": true,
-            "text": "💎 52주 바닥권 (14%)"
-          }
-        ],
-        "slPx": 773.54,
-        "tpPx": 921.67,
-        "posTags": [
-          "월가 매수·상향"
-        ],
-        "why": [
-          "미국 실시간 기사 1건 포착: 월가 매수·상향",
-          "핵심 근거: Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
-        ],
-        "score": 79,
-        "news": [
-          {
-            "src": "US·Movers",
-            "title": "Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMlRQT2ZvM2FYbjVsdjI0aXYtZnhFSXB0UFM4bU83a2NYY0h3UDhkc2REOUpYaUJ3NzctSGU3eHd3OFR6MzY4T080T1ZwZXJ3NUJHcFRfdnpLQ0tkS05xcDVxdmUtcEVzYU1xMjBQVk5MZEk0TGc?oc=5",
-            "date": "Sun, 20 Dec 2026"
-          }
-        ]
-      },
-      {
         "code": "AAPL",
         "name": "애플",
         "sector": "빅테크",
@@ -2590,6 +2442,56 @@
         ]
       },
       {
+        "code": "AVGO",
+        "name": "브로드컴",
+        "sector": "AI·반도체",
+        "capType": "대형주",
+        "px": 391.05,
+        "dayChg": 0.51,
+        "prevChg": 7.87,
+        "chg3d": 11.74,
+        "volRatio": 268.0,
+        "tradingValM": 39251.44,
+        "pos52": 52.1,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 급등피로 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $39.3B"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래량 폭증 (268%)"
+          }
+        ],
+        "slPx": 367.59,
+        "tpPx": 437.98,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 근거: Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 75,
+        "news": [
+          {
+            "src": "CNBC·US",
+            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+            "date": "Wed, 09 Dec 2026"
+          }
+        ]
+      },
+      {
         "code": "TSM",
         "name": "TSMC",
         "sector": "파운드리",
@@ -2636,6 +2538,56 @@
         ]
       },
       {
+        "code": "UBER",
+        "name": "우버",
+        "sector": "플랫폼·자율주행",
+        "capType": "중소형주",
+        "px": 59.83,
+        "dayChg": 1.53,
+        "prevChg": 1.08,
+        "chg3d": 3.85,
+        "volRatio": 93.6,
+        "tradingValM": 1707.24,
+        "pos52": 11.5,
+        "safetyChecks": [
+          {
+            "ok": true,
+            "text": "✅ 오퍼링 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 급등피로 없음"
+          },
+          {
+            "ok": true,
+            "text": "✅ 거래대금 $1.7B"
+          },
+          {
+            "ok": true,
+            "text": "💎 52주 바닥권 (12%)"
+          }
+        ],
+        "slPx": 56.24,
+        "tpPx": 67.01,
+        "posTags": [
+          "AI·수주·환원"
+        ],
+        "why": [
+          "미국 실시간 기사 1건 포착: AI·수주·환원",
+          "핵심 근거: Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
+        ],
+        "score": 69,
+        "news": [
+          {
+            "src": "CNBC·US",
+            "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+            "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+            "date": "Fri, 18 Dec 2026"
+          }
+        ]
+      },
+      {
         "code": "HOOD",
         "name": "로빈후드",
         "sector": "핀테크",
@@ -2671,11 +2623,11 @@
           "AI·수주·환원"
         ],
         "why": [
-          "미국 실시간 기사 3건 포착: AI·수주·환원",
+          "미국 실시간 기사 2건 포착: AI·수주·환원",
           "핵심 근거: Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
           "미국 지수 반영: S&P500 +1.46% · 나스닥 +1.92% · 필라반도체 +0.14%"
         ],
-        "score": 67,
+        "score": 62,
         "news": [
           {
             "src": "Yahoo·미중소",
@@ -2688,12 +2640,6 @@
             "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
             "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html?.tsrc=rss",
             "date": "Sun, 20 Dec 2026"
-          },
-          {
-            "src": "Yahoo·미중소",
-            "title": "Robinhood Applied to Become a National Trust Bank to Expand Crypto Custody Services. Here’s What to Know.",
-            "url": "https://www.barchart.com/story/news/9371645/robinhood-applied-to-become-a-national-trust-bank-to-expand-crypto-custody-services-heres-what-to-know?.tsrc=rss",
-            "date": "Sun, 20 Dec 2026"
           }
         ]
       }
@@ -2701,104 +2647,122 @@
     "news": [
       {
         "src": "Yahoo·US",
-        "title": "Stop buying crap: Stacy London's new rules of smart shopping",
-        "url": "https://finance.yahoo.com/video/stop-buying-crap-stacy-londons-110000419.html?.tsrc=rss",
+        "title": "Jefferies Has a Surprising Message for Nvidia Stock Investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-surprising-message-nvidia-stock-120145786.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html?.tsrc=rss",
+        "title": "Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-sounds-alarm-ai-115400571.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump",
-        "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/?.tsrc=rss",
+        "title": "Stock markets firmer on AI recovery",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Micron Is “Two and a Half Full Percentage Points” of S&P Earnings Growth, Talkington Says. Index Funds Ride Memory Prices",
-        "url": "https://www.tikr.com/blog/micron-is-two-and-a-half-full-percentage-points-of-sp-earnings-growth-talkington-says-index-funds-ride-memory-prices?ref=yahoofinance&tlnk=yf-261221-3j96fgr7&.tsrc=rss",
+        "title": "Worrying News For Nvidia Stock Investors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/worrying-news-nvidia-stock-investors-114717765.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-        "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation?.tsrc=rss",
+        "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
+        "url": "https://247wallst.com/investing/2026/12/21/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-building/?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Micron Can “Hold Everybody Else Up” for Years, per Andrew Ross Sorkin. His Gouging Complaint Is Also a Bull Case",
-        "url": "https://www.tikr.com/blog/micron-can-hold-everybody-else-up-for-years-per-andrew-ross-sorkin-his-gouging-complaint-is-also-a-bull-case?ref=yahoofinance&tlnk=yf-261221-xg3wj698&.tsrc=rss",
+        "title": "Netflix Shares Edge Higher as Barron’s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement",
+        "url": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-        "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html?.tsrc=rss",
+        "title": "Are You Overpaying For AppLovin Stock Versus Its Rivals?",
+        "url": "https://www.trefis.com/stock/app/articles/637039/are-you-overpaying-for-applovin-stock-versus-its-rivals-2/2026-12-21?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "5 winners and 5 losers that helped or hurt your portfolio in 2026",
-        "url": "https://financialpost.com/investing/5-winners-losers-helped-hurt-portfolio-2026/?.tsrc=rss",
+        "title": "Amazon Backs 960 MW Nuclear Expansion in Pennsylvania",
+        "url": "https://finance.yahoo.com/energy/articles/amazon-backs-960-mw-nuclear-114000618.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "‘Bull Markets Die From Too Much Supply,’ Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
-        "url": "https://247wallst.com/investing/2026/12/21/bull-markets-die-from-too-much-supply-jim-cramer-warned-anthropic-joins-the-nasdaq-100-today-with-about-1-billion-more-shares-free-to-sell-by-feb-2/?.tsrc=rss",
+        "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+        "url": "https://investorshub.advfn.com/market-news/article/42261/vistra-and-x-energy-shares-rise-following-amazon-agreement-to-explore-960-mw-nuclear-power-development-at-beaver-valley?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy",
-        "url": "https://beincrypto.com/anthropic-claude-research-limits-backlash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Nvidia Stock's 12% Rally Exposes a Lingering Risk",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-12-rally-exposes-112925700.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
-        "url": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/?.tsrc=rss",
+        "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028",
+        "url": "https://www.fool.com/investing/2026/12/21/prediction-a-usd20-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2028/?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-        "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html?.tsrc=rss",
+        "title": "Microsoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase",
+        "url": "https://investorshub.advfn.com/market-news/article/42259/microsoft-ceo-satya-nadella-calls-for-earlier-and-lower-cost-access-to-ai-cybersecurity-tools-as-threats-increase?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tech-deck-lift-wall-street-110903561.html?.tsrc=rss",
+        "title": "Own An S&P 500 Fund? You Own Nvidia's Fall",
+        "url": "https://www.trefis.com/stock/spy/articles/637147/own-an-s-p-500-fund-you-own-nvidia-s-fall/2026-12-21?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "If I Were in My 20s, I'd Buy This Nasdaq ETF on the Dip and Hold It Forever",
-        "url": "https://www.fool.com/investing/2026/12/21/if-i-were-my-20s-buy-nasdaq-etf-on-dip-hold-forever/?.tsrc=rss",
+        "title": "2026 Was Supposed to Be the Year of the Space Stock. Here's What Went Wrong -- and the 1 Name I'd Still Buy.",
+        "url": "https://www.fool.com/investing/2026/12/21/2026-year-of-space-stock-what-went-wrong-name-id-still-buy-rocket-lab/?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Electric Vehicles Update",
-        "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-australias-charging-infrastructure-103930893.html?.tsrc=rss",
+        "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right.",
+        "url": "https://www.fool.com/investing/2026/12/21/is-usa-rare-earth-next-millionaire-maker-stock-what-has-to-go-right/?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "US Senate Passes Proposed Chip Export Control Legislation",
-        "url": "https://finance.yahoo.com/technology/ai/articles/us-senate-passes-proposed-chip-103030409.html?.tsrc=rss",
+        "title": "AI is exposing errors in human scientific papers",
+        "url": "https://finance.yahoo.com/video/ai-exposing-errors-human-scientific-120000491.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "Yahoo·US",
-        "title": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
-        "url": "https://finance.yahoo.com/technology/ai/articles/global-chip-stocks-climb-asian-105806785.html?.tsrc=rss",
+        "title": "Elon Musk spent an entire lunch telling Charlie Munger why BYD would fail. That same day, Munger doubled his bet",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spent-entire-lunch-120000774.html?.tsrc=rss",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "AI Chips Today - AI-Driven Clinical Trials Revolutionize Data Management in Life Sciences",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-ai-driven-113717959.html?.tsrc=rss",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
+        "url": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500921.html?.tsrc=rss",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "Yahoo·US",
+        "title": "Google Loses Another Veteran AI Researcher as Safety Questions Intensify",
+        "url": "https://finance.yahoo.com/technology/ai/articles/google-loses-another-veteran-ai-114904514.html?.tsrc=rss",
         "date": "Mon, 21 Dec 2026"
       },
       {
@@ -2818,6 +2782,12 @@
         "title": "Wall Street Analysts Are Bullish on Top Financial Picks",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWQxTXlvNXIyVVNUQkJuTTFTeWtGMmUwNFRseGpqWHRrRGVmUnRhNFRNX3lLbUhYRGluUWxFR01EUVM4ZVNYYkJ1R2c4UkNTcmdZbGpoUzY1LVN6VkJZejAwX1A5N0dPcFU1ckwxc0MzazJleERZYlY5ZlMzYTAyQmpWRTloUEhPX2t5c1RuTFoxTmNVVFdSbWRqOWxPaWloT2FQOGx0SGFRVzlYWFVmSFhJR0NqVGtRNk9xVTZkUXdTM1RhVEZfOGVJUmpqRE5SWU5pb3BZUUdidw?oc=5",
         "date": "Sat, 19 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Wells Fargo raises Waste Connections price target to $211",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYW5fZkNFNGpaSGlkVUN1a0lucTNFQzRJNl9PWEN1ZGlrTk55S3ZyTUlIdGE1VjdKRDJXRVVMYVBqRmZGRDJMQlJjZkJQYW1fTFlCYmJ0T3NWX0ZWcW96SnRUUnhBcDI0R3pKRHRJZl9obzFLVjdDNDhOTkhsYjZicFhFR0UwbGl6eXJjVWtlNzl6ZUZrNEh5LUc2eVNuU3hmdmd3LWhxQlhJN291X3J3?oc=5",
+        "date": "Sun, 20 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -2845,15 +2815,15 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Analysts Offer Insights on Energy Companies: APA (APA), Bannerman Energy (OtherBNNLF) and Ampol Limited (OtherCTXAF)",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbFFFLTlXaXJiMjVibkRzRkJWcWxtWl9PNFgyblpHc0hMTHZ0Rnd4WFQ0WnNJV1NCaG5XT09tSFdwdF93ZEVfTlBfOVBGZ1BUempab2stQTVpd2dUcG5lWEJsdzNJMXctbkZmQjBWZDA0N2dRa2RMX2p1c242NnV0TGM2RG9HNnY4MS1adU90Y242RlR3aGxoeDZJSGJuUGhjQ0xIbnd6UTZBaXRNSVNPRnZJLWhRYzBzLXBvT0RHa1htaF9KdEk2NDBnYlpNU1IwU2tmTklXOUxURUF4bW55dWtWNHZJVkR1dDRSRDJ2c2NkU01PaW8zZ1NtTlFwZGlhN2RFNzlMbkJFdnFTVGtwTU8zRGdXRUJzVm9jQU1ZZw?oc=5",
+        "title": "Wall Street Analysts Are Bullish on Top Communication Services Picks",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU2M5V2dLTHlVUWE2U2RtUmhjZFdfQ25kN2NEUE1Da0xuQ3RzSHBvSjZhT2Job09TNGVNWklsN1lPMDlUczM4bklyUXJPaFg1QUFyVmluRzBseE1KUFNLZFdxR21hZEhVdkFDWmhDRW5GNXI5OWRBSzM3QnhIeTBGOWVLSkotNzZSRVJyOUhpTTBrbjYybWxHcjRXeDcyU3hGNnNDZWRDc0FsOGh6SldLY2hLV0dSVlhzSWc4UU90ZmxIbFp2dXVJWDdPWWZlekdhOUNMd0c4SkdoMWFjcGdnTV9DaXNGYmZYM2hB?oc=5",
         "date": "Sat, 19 Dec 2026"
       },
       {
         "src": "WallSt·PT",
-        "title": "Wells Fargo raises Waste Connections price target to $211",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYW5fZkNFNGpaSGlkVUN1a0lucTNFQzRJNl9PWEN1ZGlrTk55S3ZyTUlIdGE1VjdKRDJXRVVMYVBqRmZGRDJMQlJjZkJQYW1fTFlCYmJ0T3NWX0ZWcW96SnRUUnhBcDI0R3pKRHRJZl9obzFLVjdDNDhOTkhsYjZicFhFR0UwbGl6eXJjVWtlNzl6ZUZrNEh5LUc2eVNuU3hmdmd3LWhxQlhJN291X3J3?oc=5",
-        "date": "Sun, 20 Dec 2026"
+        "title": "Analysts Offer Insights on Energy Companies: APA (APA), Bannerman Energy (OtherBNNLF) and Ampol Limited (OtherCTXAF)",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbFFFLTlXaXJiMjVibkRzRkJWcWxtWl9PNFgyblpHc0hMTHZ0Rnd4WFQ0WnNJV1NCaG5XT09tSFdwdF93ZEVfTlBfOVBGZ1BUempab2stQTVpd2dUcG5lWEJsdzNJMXctbkZmQjBWZDA0N2dRa2RMX2p1c242NnV0TGM2RG9HNnY4MS1adU90Y242RlR3aGxoeDZJSGJuUGhjQ0xIbnd6UTZBaXRNSVNPRnZJLWhRYzBzLXBvT0RHa1htaF9KdEk2NDBnYlpNU1IwU2tmTklXOUxURUF4bW55dWtWNHZJVkR1dDRSRDJ2c2NkU01PaW8zZ1NtTlFwZGlhN2RFNzlMbkJFdnFTVGtwTU8zRGdXRUJzVm9jQU1ZZw?oc=5",
+        "date": "Sat, 19 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -2863,20 +2833,8 @@
       },
       {
         "src": "WallSt·PT",
-        "title": "Solaris Energy Infrastructure (SEI) Gets a Buy from Morgan Stanley",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNczNEQklyZkd2bk5GUFl5RWNXMVdyLW1LSkFHU2MwNUR3REJmelk2N1M1WDVwUDRoNGZmbExERkZ3Vk9YSVZyV0pKM0xlWklOWUlRUWI4ZFRkcHdfaUctNVdHcWk0RC05QW5lSVJlT2RGcUpPNWpHTndfeldSOHF0VXB5NVVzdWlvVEpfal96ekFsOEZrbUZyRnhtUzRSWTV2TnR5SjJlb29hQ19GQS1adzdHdUtUeVlJZTBLekY1SS1RdU8zbWxpRVVBYXBXZEtEZ0VFMmJPSWJQb3ZhN0xuT0NqdDQ?oc=5",
-        "date": "Sat, 19 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
         "title": "Roblox Stock Receives Wall Street Upgrade as Growth Expectations Improve",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmVIUXhjdDUzYnc0bHpqcS1DUFFEX2dobGY3RzJXLXBWMjM4SlFUVC1adkN1THRHcElPU2IzS1JnTDN0ZTNkME5ab0haNFVrdVlzUDE3RUg3QnZsZm1aTE9reEhrbXFzekdVY0k1bGVPUGx1RlNpQnQ0eUdEcF9SMVU4bjZneHRYSm5USllCV2FFNUdDbEVVeWptOGRMNTkyekZXOUxBWnBxZXNBU1A0?oc=5",
-        "date": "Sun, 20 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "UBS Upgrades Jabil to Buy, Sees 50% AI Revenue Jump Fueled by Amazon and Meta",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZblJBb2ZzX0dudzV1N0pialU1TzdLUEFzcVVkeFYzeEVIb2NmSkhUcXI4aEVaOUlXZGNGU3VLTnN2UmM4V0pzeTRETnNCY193MzVBMFBidjNhYTZYQUNSV2d1Zy1JWTNmVmozY2NsR2xkTjFNTlE?oc=5",
         "date": "Sun, 20 Dec 2026"
       },
       {
@@ -2896,12 +2854,6 @@
         "title": "Stocks to buy for long term: BSE, BPCL, Mahindra Lifespaces among top 5 picks by HDFC Securities; check target prices",
         "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQd2JuaV9KQ05Hb0xOTEN6MlpmeDVIcFpBb3UzRjlkT05aLVdnWFUxWVdDMzZTaEltOU1jZldUblpidTFaWHRuclctOHY3SURtR0I5UlFJNkRxYk9SNWh0U2VpRzNVN2JQX3AxRmxUa2xjZkRUZ2VQaDJNU01FSEstemhDbmE4VDZZdEQxNmYyRGdENUotQnNCM1FWZ2dfeGRhUmdXTGtXRVpGaTA3a1dYY09DNGVwTGFOOUM5YXY4aTZEemZNTE5IMVpLM0cyOFBVUXVkMTlad2plM0lrV1QxY1RCNUVkWUthMUJBMmdGMGFGcnpxdGI3NVRhUExZdlo4VC1WbE9Xem1FVmxPU2FkS9IBlgJBVV95cUxOc2ZiekVBQnR2WjlkZWVVNUU5eG1jVHdMd2pIOVVKZjdOT2d3eFdtM0Z1cXNVbC1ndC0wY29adE1wYlhlRUt1eXlFWUw5clBESk9QeE14VjBwNEkwdlB3cFl2Wm9lZHBITTNSQWNkZzdYU0RSNlM4azhJY2JRT1U4c2ZBNUktWm1CYjNUM3JsU2llZjhnSjNkSUhOMlBOdUZ4Vi14ZS1uYmN4TVc2OVVyc19pNHhaWDBMLVAya0lpenVlZkRxQzAtZV9CeGEybGZHaTdZT0s2ZXdxcGZ6MUxoaVJ5QUE2VEphbzVJRlU2bmpvT1NvbVFBM2s1YTE2ZklRa1FadHJRNkUzbl84T0FPY2NKbVdSZw?oc=5",
         "date": "Mon, 21 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Accenture upgraded by Jefferies with a new price target",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDRpdVBpZVJWV2Y3ZHdOdVZza19iNXZtWElLbm9RM1Y4cTg3TG1jazdFY2JodFdTTTZ2djNrSjBpM2lzOUNaVHlwX3VTYkNXYURZSTk0N1BiZEs5SFQ1OWFURnY5RDFaVG9Ya0dZSkk1cFlmdWZvMUVHU3RiWkZPeTV3S2JWSDFqako0TVRGU1hXdXJVbXVnSHprRS1LTjQ?oc=5",
-        "date": "Sat, 19 Dec 2026"
       },
       {
         "src": "WallSt·PT",
@@ -2935,6 +2887,12 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "SCSC Upgraded to Buy From Neutral on $58 Target",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNld2TkVWOThxOWs2ZnBmYWhUVjNZbUJZTEgxb2NUSmw0T3YwcENoNDMyYlRUdDFTakFBbENZeXowS2J4NnBtYm8zVkhKUXIwa0tCS21za0RzMGpHYzNVYVNkcDZIb2RmMTF2ZUhoX1Uwczd2dEc4Mk1Nd21tcVJ4emhLMllXbm9WRWhiUl9R?oc=5",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Analysts Conflicted on These Technology Names: Shopify (SHOP) and Onto Innovation (ONTO)",
         "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYk1LMVQwVHBXSlZZWGJHUno1bDloM1ZtWlh6X1JvNTZoRWw3QTlYTmNtTXhmQS1sLUw5eFV3QnZGbF8zMm9kYUhDWFhyRnJiUURrRFpmdHEtLVhsZ3A0bUxpdHRHQWpNdVZlWGlYOE5zblhsTDJRdndWRFJZU2FlS0EybzRmTGgxTTdCWlpRNkR4cWNsN241b3N4U25FV0ZQVEpLZDU0WnZDQlhfSjI5WGVFa1pQX2xYa0hZWTJXTi1LaXlhRGpnbUlNNC1VaGtzb3IzMHAwbU0tN3ZoTGk2TVpUZ3hPQ0U3bGlNb3J5VlRSWnhqUEtuRjU0ZWM?oc=5",
         "date": "Sat, 19 Dec 2026"
@@ -2943,6 +2901,12 @@
         "src": "WallSt·PT",
         "title": "Citi Keeps Their Buy Rating on DuPont de Nemours (DD)",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd2RMUUxnc1U2ZGFyM0hvRlhHdHR4VHUybmlNOS1jVjRZMVZscEI3dDk3XzlMc0dzSVhlZnExYUlmUXQ2NnlVQWZFTFoxTXlVNjZRZ1VIR0wwTTRtOXZObUxVQnNzdGJVWEhZM3E5QjhMV3puOXM5TG1LYTVMaHdOYUpDaDN0bmxucTJudlBTV3JIRm9GQU9iQkVldnhoSDI0UHJYNlBOQVJRMWJ3QVZId01EM3hObmh6QXRZcWFPa1Y4NVJRZzlyd1hCbVFQeHk0TUE?oc=5",
+        "date": "Sat, 19 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "New Buy Rating for Micron (MU), the Technology Giant",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdnUxY3lKdm5idVVHcUQ1UXJodTVraWtpVWVnWDhKSkJON2t5RTdDLWpyT0tPcXZ1YjhSMHJQUmUzNGJOcVdmelNXeU1aT0d5M2JQNDlDRlp5cU9qeFV4cndKTmpmRVdLeHZUU2ZIOGE3aV9TclZsMkVoaWhJVUdndXpmb2pZWFZlSklqbjFsei1jYjNFVVFvRVV6MG5hMkxGMWNhSVdlWkVBX2dENk9nZ0R0MDJCNlZXX0tTV2RFOEhfVW56aHplb0w4YXk3V2M?oc=5",
         "date": "Sat, 19 Dec 2026"
       },
       {
@@ -2959,21 +2923,21 @@
       },
       {
         "src": "WallSt·PT",
+        "title": "DA Davidson maintains Buy on Okta, cuts price target to $230",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2VyQ0Y5Szh1NXJOd1dMMVdQZW5jMjhPalVjTkdMMkdhVzJIdnZ6UGtOc2hqR0lGeGlqYlBWSHBjbDFJdkgxODhjQVBiQVZLRmtXSmZLdVBEeVpBYnpTRU5fQnNwZDVFVzk1dzl1amc0NUVWQ0FPN0VQTTVqcy1sNHVONjRSaUtPLXNyZE1xMUtRNWpValg2UWQxVUV3SlFNNVZORHpMMUxtSFdJS0E?oc=5",
+        "date": "Sat, 19 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
+        "title": "Why is Micron stock bouncing back after a brutal post-earnings sell-off?",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHpIcjlLaDVnZm95NFdibzNER2p1SnRuc2Y0bXI4Z1B0U3Uya0lWMllGVVQyQklLY1NnSHdHX1lDSERqd3FaY3lwRWRQR0hrd3IteVY3SE90Xzh1dXBZNUx5UGRENDZaNmlfNWtJRWR1QXlndTlZcGZQNjRCWDcxamNSenVJb2N0NFNJQUVneHBPcHcxUmdQUmV0M2p4SXkwSmd2QUdJeUVtbTQ2dWlB?oc=5",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "WallSt·PT",
         "title": "Analysts discuss Eli Lilly, Vistra, Meta, and T. Rowe Price",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjZqazlpTXdacmE2Y2paenNrcnI4cTVFODhDTmRtRkxpcV94WElHVGlRaHdjWXJrUnpQc01wTVhMLVhuUUZGemFMdUNQYTJlNXdfOURzZEhmZmw0ZVdsSTZQbzBtd0FJVDdWczlXY20xcWZwRndYcUlXWHFhWE8yRWxCU0RJbk1PU25RaldXajdTTmhpY3dzQlk0THpTMDlMTXBPRW95QTNQMkFZWDZPcHV0cjJTSVFlZkg4?oc=5",
         "date": "Sat, 19 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Coca-Cola Is Up 32% in a Year. Bank of America Sees Another 15%",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVdwbC0zV18xbDBKVXQxamRqQ3hzSG5RVjY4NXotZzVFQVY4UlZhOWpLdkZVMXNVWlZXVlhDZTBTNmpFcEtxVlRFeldGc3U0T045YU5NdThBQ3JuQlp4SGpBQ254SkFFV09MUkNNbWhLb1VaRGRzcnZoblVtendNS1FJUTMtX0o3WWtwa1hvQ0ZpYnNhUlZIUDBEYlcwWmFL?oc=5",
-        "date": "Sat, 19 Dec 2026"
-      },
-      {
-        "src": "WallSt·PT",
-        "title": "Demerger impact? Emkay recommends 'Buy' rating on stock within month of business split; do you own?",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZUNGWFJnT1J3blRvUjk5RGk4V3BxNXBaeDRmRGFGc2FwZmZld2ZmcHFNX2tOLXE0UzZZMHJPN1l2ZFNrZzdKVXRBQlFfWVhPY0RKNHhPVEpXZ0JrZzBNZ0JQT2ZWWEg2dDFDZlMwSXVKYkpCUlU2dkpTQ25oWkpOdjNWRWpxS2NIUk41WFMycHB1WU5EOWlOZHdlVllxdGI3VGg2aWNlSFRyVmFWaDR1NjhoTk40cDNEcXUzVkFYVGV5QjBOLTdvRGV0ZDZLR1VSWEtwYUlfR0FqdDF0R2RMQkxVOWVqTTBoQURIVXk0TjFzZjNLamVJ0gH8AUFVX3lxTE0weExUX19jcEhLdTVQTUVLaDRsajBETWR5Y3JPQUJyT004b3UxT0c2OGRXVkwxSHZROV9YdERFYW81cUEwUmJZNXV0SWRieVo3Smh4c0xiOEw0WHZIVTdZS29nT1kzRXI1T2lNejVOVzNhcm01V3lDbkJ6bkl1QjFjR2ZfQzBCeHliRTRUaVltcUQzVk9wdzJXeEI2c2YzaXpQb1BlVGh3M19jYnROZHd2VnhobTA1M0hGTG5jVERRVnRZZXI2TG1tMGVpenN0WXdvWlVycEYzVUZiUUFicEpJNC02X0xyRFA3OE5kUV9kLVBEWTd2ZUlRaW44OA?oc=5",
-        "date": "Sun, 20 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -2985,6 +2949,12 @@
         "src": "US·Movers",
         "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWJPT1BlSm9rNTFTd2hwOWdWQUtVcFY5QkpTaFVXb1N5Ry1CVHg3QWZ4eWVjME55SlNTdGtHbUhyQndtai1fWVN2SnVTcWlyVVlKeXhxdndyMERFS3E5NWlXZGZpTmtzYXFRX1JvZHNhTzVtRG1tMzlGall3cU9BRjVSVERabHNNZXBiSkJLTmxzdXIyaXdYQUk1N3dFdGlmSEd6Z3M1WXFQcXh1TTQxaWNGVkxYdw?oc=5",
+        "date": "Mon, 21 Dec 2026"
+      },
+      {
+        "src": "US·Movers",
+        "title": "Market Take | The S&P 500 Has Missed Three Santa Rallies. Will 2026 Be Different?",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDFqODQtMk43RnQ1c3ZEVHQzNDRQUHNqaWI5Q0Z0UHk1VlpLRkU0Y3RnZTVnNHkzc1BfY0U3d3RXdmpNYWtRc3huLTcyNHNlbUpXbTB3S0tERWRMVHRxLTd3X2tSaWdnZ0xYUlVwOERYU1pLTnk1d01zSngtYmR6d3N3NUF0WE0zV2xDaWI5ZEdYbFY3SjQ4T2ZaMDVQM19ZWFE?oc=5",
         "date": "Mon, 21 Dec 2026"
       },
       {
@@ -3013,21 +2983,15 @@
       },
       {
         "src": "US·Movers",
-        "title": "Fervo Energy Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUwzQkpkdFRIWWFJWkpGS2QyYUxWWlZyQXAzakVmeEtrVlRxUGdHV0ExcmFweUdLejJIdm5lcGRKMUt0Ym9QOUZOOVFSajEtU0ZHeEZwSTNxbTI3ZTVzMHhsbFVtbjktNFlzc1A1UFZrUnd1OGhQalBjOF91Yy1kSll4bXBzekgtcHBsUWdBM216UUFMQVo0amhQeW1hbXM?oc=5",
-        "date": "Sat, 19 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
         "title": "Anthropic Stock ANT Surges Pre-Nasdaq 100 Debut while Amazon and Google Stakes Soar",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGdwSVJXdEZySFprc2xnWU1yLU9OLWRoNldTdjlZSHZxYlJacHJWaTJhX3BoUVpxX1VoYlVUMlQ3WjBRdDVnZnpTOE5ONzQ3Q0poWHVZekpSbVpxay1iTnhweXVsSWhhQjk3WDhwdEdzZUNobmhSNi1aQXYzMWJ4R0VJR21pdlgxeTQ0dE9wZmF3d1pQLVo0RE90eHlBYm42ZTg3cUw1a1hPOFZqSDRnS3hJOGVfcGRLZC1DMVBlVndpNEs1?oc=5",
         "date": "Mon, 21 Dec 2026"
       },
       {
         "src": "US·Movers",
-        "title": "Australian Shares Close Higher; Electro Optic Systems Surges After Dutch Contract Expansion",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPekdOSmpkcEU1WndJUUlKUGRqRjNNRTdwdnozTDYyUU5ZRUhwLXBDcTdfUDJPS0duTUpOc0tUaDZXajVjV3o4bWFHWTlWM21QYWtPaGdhV09SSmk0cGNjcTRsUmkyZDZDSGpBbU83S0lYQ2hzV205VmtxR3d2MmdZLTdtRmpYYjRJYzc0XzY1ZTM?oc=5",
-        "date": "Mon, 21 Dec 2026"
+        "title": "Fervo Energy Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUwzQkpkdFRIWWFJWkpGS2QyYUxWWlZyQXAzakVmeEtrVlRxUGdHV0ExcmFweUdLejJIdm5lcGRKMUt0Ym9QOUZOOVFSajEtU0ZHeEZwSTNxbTI3ZTVzMHhsbFVtbjktNFlzc1A1UFZrUnd1OGhQalBjOF91Yy1kSll4bXBzekgtcHBsUWdBM216UUFMQVo0amhQeW1hbXM?oc=5",
+        "date": "Sat, 19 Dec 2026"
       },
       {
         "src": "US·Movers",
@@ -3040,24 +3004,6 @@
         "title": "Nvidia Surges 10% as Chip Stocks Drive Second Straight Wall Street Rally",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRG1BblFNc0dYejNsNW1lNjdWZ2xIN1VLOFA4Tzd3dHN4M2trMnNIMDJucEpCR01GaXNKaTVLb0ZsUU15TnRkUEhkVWZCUWhXRTBSSF9kTFlHWXcxWEtKTkpPblhqMXpnRVBLY29yRmVzUUNLMHc?oc=5",
         "date": "Sun, 20 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Viking Therapeutics (VKTX) Rallies As Obesity Pipeline Narrative Points To Undervalued Shares",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1JESkVnLTdiSzBJN1FnZHJwNUotS29EMnZ0SWI3M0l6aW14blRFQlhWemtWbHg1X2pkSFUtVXBRNmI4YTlzcW1VcWtPTUZVNHZ2SWw1SC1MaUtpSnliWENsNnpNSXI1MzRKUWlRUWZobmxMYk1qTjJlam9maC1MMEhSU0QxYmROM3RXVzdtd2VtYjlHdzFPV2F3V0RMR0dCNWlCN09NSTJXb1RzcHlWYURJSmtsMFVhLWJDa0p1cGF6QXBwVXVfb3RzWmM1bDNGS2t6ZXpQNW9jVXJINVAtMVFfaGJMS1hr0gHuAUFVX3lxTE9tc3I4VjM2ZnR6MkV3eHFSOUQ3Yy1LNFVnTWFaX3pfNS16MWxWNUQxeTcyZDU1dWRhWjllNFhSSkZxQWc1VHFnX3NLRTVpcXpJUmJmUWF4dWRpV1Zqc0RpRkdKRnJvNTJ3cWdxZUVKMWc4VThwMUJjVkVMYVpCVHpVM3Ntc1duV3dfV0llYzlIb09WSUZaUUlYbzlyQ2MxWWhTSXZLeEdjNGIteXNUYkxaRC0xbTFIb19XLVlTdkhZS1FmamdpeHhwa3RlN1FLQXJIbkc3NWphR1A5U3hEM3hWQml3QVRFR3JwM3VoSWc?oc=5",
-        "date": "Sun, 20 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmt5dEJBVnVoVEh0V0h3ZnNsbl90VldubGJ3c0gxWXJiTHJYUlg2aTYtU2Jxdk1XLUFRYURRd2J6ZEVhX3N2Q2kzMWVVSnQyUS12b1hicW9DTXpHM0hFUFVBRFN5bm9WRDZSMDhES2N2NXRaTjlkbHE0RXEwamZkek96UXdqTEhQcGJGeUZramtCRjRPN1B1Rnc0TlJtNzNpekY2OUdZUmdiZHNRWkxKNTFUbXY3WnRIS2JLRGdoMk5feFViMFNlNDBvMzF5dzlNejd6MDExY3FpaE0?oc=5",
-        "date": "Sun, 20 Dec 2026"
-      },
-      {
-        "src": "US·Movers",
-        "title": "Global fixed income rallies",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzkwNDVsNy1XbXpYSzhfQ3ltTHpqWTJ2ZDJYTXRHZjVPSUVlcF9RcmdXVWw4dHJnSVpIMWJsOHpWUVhBVFI5ZVJVWUtkUXh5dWVMcHN4VF9hNUpYT2lOeTlxYWtEZEJqRFZQZEJDb1llbDdiWE43U01JMXNTcVBYN0thWVk0SGpSUkppd3NMdlJDS0xyOGpqQ2ZxYVZRZFNjczh0NnJxRTdPRmNhU0NoeTQxdw?oc=5",
-        "date": "Mon, 21 Dec 2026"
       }
     ]
   },
@@ -3130,7 +3076,7 @@
           "dayChg": 4.55,
           "tv": 36137,
           "wickPct": 0.53,
-          "flowLabel": "외인·기관 동반매도",
+          "flowLabel": "기관 순매수",
           "slPx": 180614,
           "tpPx": 199234
         },
@@ -3142,7 +3088,7 @@
           "dayChg": 4.49,
           "tv": 601,
           "wickPct": 1.57,
-          "flowLabel": "외인·기관 동반매도",
+          "flowLabel": "외인·기관 쌍끌이",
           "slPx": 30458,
           "tpPx": 33598
         },
@@ -3154,7 +3100,7 @@
           "dayChg": 3.43,
           "tv": 1235,
           "wickPct": 0.38,
-          "flowLabel": "외국인 순매수",
+          "flowLabel": "외인·기관 쌍끌이",
           "slPx": 152193,
           "tpPx": 167883
         }
@@ -3207,7 +3153,7 @@
           "dayChg": 1.67,
           "tv": 895,
           "wickPct": 0.85,
-          "flowLabel": "기관 순매수",
+          "flowLabel": "외국인 순매수",
           "slPx": 135606,
           "tpPx": 149586
         },
@@ -3219,7 +3165,7 @@
           "dayChg": 1.55,
           "tv": 491,
           "wickPct": 0.51,
-          "flowLabel": "외국인 순매수",
+          "flowLabel": "외인·기관 동반매도",
           "slPx": 28518,
           "tpPx": 31458
         },
@@ -3272,7 +3218,7 @@
         "dayChg": 15.71,
         "tv": 290,
         "wickPct": 8.36,
-        "flowLabel": "외국인 순매수",
+        "flowLabel": "외인·기관 동반매도",
         "holdingHigh": false
       },
       "followers": [
@@ -3308,7 +3254,7 @@
           "dayChg": 1.9,
           "tv": 337,
           "wickPct": 1.83,
-          "flowLabel": "외인·기관 쌍끌이",
+          "flowLabel": "기관 순매수",
           "slPx": 51992,
           "tpPx": 57352
         }
@@ -9072,114 +9018,29 @@
       "prevChg": 0.0,
       "chg3d": 0.0,
       "volRatio": 100.0,
-      "tradingValM": 77.84,
+      "tradingValM": 81.36,
       "pos52": 88.6
     },
     "futNasdaq": {
-      "px": 28268.25,
-      "pct": 0.53,
+      "px": 28288.25,
+      "pct": 0.6,
       "prevChg": -0.06,
-      "chg3d": 7.69,
-      "volRatio": 87.6,
-      "tradingValM": 2783.26,
-      "pos52": 61.3
+      "chg3d": 7.77,
+      "volRatio": 91.6,
+      "tradingValM": 2914.26,
+      "pos52": 61.5
     },
     "fxKrw": {
-      "px": 1332.93,
-      "pct": -0.83,
+      "px": 1333.07,
+      "pct": -0.81,
       "prevChg": -1.06,
-      "chg3d": -0.59,
+      "chg3d": -0.58,
       "volRatio": 0.0,
       "tradingValM": 0.0,
-      "pos52": 8.7
+      "pos52": 8.8
     }
   },
   "swing": [
-    {
-      "code": "083650",
-      "name": "비에이치아이",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 41750.0,
-      "dayChg": 3.99,
-      "slPx": 39662,
-      "tpPx": 45925,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 4.0,
-      "tradingVal": 89,
-      "posTags": [
-        "수주·계약"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +4.0% · 거래대금 89억",
-        "당일 누적 호재 3건(46/50점): 수주·계약",
-        "실수급 반영(33점): 거래대금 89억 · 거래량 71% · 외인·기관 쌍끌이 · 고점대비 -2.3%",
-        "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
-        "🌱 52주 고점 대비 낙폭과대(-63.4%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": 5.19,
-      "volRatio": 71,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "거래대금 부족(89억)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "“사상 최대 실적 앞두고 주가는 -63% ‘곤두박질’…비에이치아이, 신규수주 반토막·부채 368%’에 갇힌 모멘텀”",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcHVlQkhEN3BUNWczSnMxU1N0dVdDeWJwSEdkVXVNVFRtV1IzZzNTbGxlaGZxWXpsSEM4TkE5c1g0c0p6bU0wNWgxSUpTaDFyRW9NZmFCY3gzSC1IbEc1ZkpPNHhtXzduTGZrNWUtSQ?oc=5",
-          "date": "12/21 16:35"
-        },
-        {
-          "src": "네이버종목",
-          "title": "비에이치아이, 수주잔고 2.4조원…글로벌 경영 속도",
-          "url": "https://n.news.naver.com/mnews/article/018/0006428690",
-          "date": "12/21 14:34"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
-          "date": "12/21 11:06"
-        },
-        {
-          "src": "네이버종목",
-          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
-          "url": "https://n.news.naver.com/mnews/article/003/0014395632",
-          "date": "12/21 09:27"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 거래대금 얇음 (89억)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 41124,
-        "buyHigh": 41959,
-        "tp1": 44255,
-        "tp2": 46760,
-        "sl": 40581
-      }
-    },
     {
       "code": "012330",
       "name": "현대모비스",
@@ -9197,7 +9058,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +8.9% · 거래대금 3,379억",
+        "🆕 오늘 첫 포착(21:16): 현재 +8.9% · 거래대금 3,379억",
         "당일 누적 호재 2건(37/50점): 주주환원",
         "실수급 반영(38점): 거래대금 3,379억 · 거래량 98% · 기관 순매수 · 고점대비 -0.0%",
         "핵심 근거: [모닝 리포트] \"현대모비스, 1.6조 매수청구에도 램프 매각…역대 최대 주주환원 기대\"",
@@ -9264,6 +9125,91 @@
         "tp2": 502320,
         "sl": 435942
       }
+    },
+    {
+      "code": "083650",
+      "name": "비에이치아이",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 41750.0,
+      "dayChg": 3.99,
+      "slPx": 39662,
+      "tpPx": 45925,
+      "ev": 2.1,
+      "winRate": 71,
+      "rs60": 4.0,
+      "tradingVal": 89,
+      "posTags": [
+        "수주·계약"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +4.0% · 거래대금 89억",
+        "당일 누적 호재 3건(46/50점): 수주·계약",
+        "실수급 반영(25점): 거래대금 89억 · 거래량 71% · 기관 순매수 · 고점대비 -2.3%",
+        "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
+        "🌱 52주 고점 대비 낙폭과대(-63.4%) — 바닥 반등 구간"
+      ],
+      "score": 71,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": 5.19,
+      "volRatio": 71,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "거래대금 부족(89억)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "“사상 최대 실적 앞두고 주가는 -63% ‘곤두박질’…비에이치아이, 신규수주 반토막·부채 368%’에 갇힌 모멘텀”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcHVlQkhEN3BUNWczSnMxU1N0dVdDeWJwSEdkVXVNVFRtV1IzZzNTbGxlaGZxWXpsSEM4TkE5c1g0c0p6bU0wNWgxSUpTaDFyRW9NZmFCY3gzSC1IbEc1ZkpPNHhtXzduTGZrNWUtSQ?oc=5",
+          "date": "12/21 16:35"
+        },
+        {
+          "src": "네이버종목",
+          "title": "비에이치아이, 수주잔고 2.4조원…글로벌 경영 속도",
+          "url": "https://n.news.naver.com/mnews/article/018/0006428690",
+          "date": "12/21 14:34"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
+          "date": "12/21 11:06"
+        },
+        {
+          "src": "네이버종목",
+          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
+          "url": "https://n.news.naver.com/mnews/article/003/0014395632",
+          "date": "12/21 09:27"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 거래대금 얇음 (89억)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 41124,
+        "buyHigh": 41959,
+        "tp1": 44255,
+        "tp2": 46760,
+        "sl": 40581
+      }
     }
   ],
   "pullback": [],
@@ -9287,8 +9233,8 @@
         "외인·기관 수급"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +17.4% · 거래대금 7,032억",
-        "🆕 최근 속보(12/21 20:09): SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹...",
+        "🆕 오늘 첫 포착(21:16): 현재 +17.4% · 거래대금 7,032억",
+        "🆕 최근 속보(12/21 20:56): [미리보는 이데일리 신문] 'AI산업 온도계'구리가 식었다",
         "당일 누적 호재 2건(37/50점): 외인·기관 수급",
         "실수급 반영(53점): 거래대금 7,032억 · 🔥거래량 356% · 외인·기관 쌍끌이 · 고점대비 -0.2%",
         "핵심 근거: 코스피, 기관 1.4조 순매수에 2.72% 상승…현대차 15%대 급등",
@@ -9307,6 +9253,18 @@
       "news": [
         {
           "src": "🆕네이버속보",
+          "title": "[미리보는 이데일리 신문] 'AI산업 온도계'구리가 식었다",
+          "url": "https://n.news.naver.com/mnews/article/018/0006428912",
+          "date": "12/21 20:56"
+        },
+        {
+          "src": "🆕네이버속보",
+          "title": "휠체어 승객 태우고 고속도로 달린다…현대차, 첫 ‘수소 저상 광역버...",
+          "url": "https://n.news.naver.com/mnews/article/032/0003490354",
+          "date": "12/21 20:24"
+        },
+        {
+          "src": "🆕네이버속보",
           "title": "SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹...",
           "url": "https://n.news.naver.com/mnews/article/022/0004184770",
           "date": "12/21 20:09"
@@ -9316,18 +9274,6 @@
           "title": "코스피, 2%대 강세…CES 앞두고 자동차주 급등",
           "url": "https://n.news.naver.com/mnews/article/422/0000938549",
           "date": "12/21 20:09"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "車부품서 모빌리티로 다각화…국내외 매출 2년새 28% ‘쑥’",
-          "url": "https://n.news.naver.com/mnews/article/658/0000164542",
-          "date": "12/21 19:26"
-        },
-        {
-          "src": "🆕네이버속보",
-          "title": "[기획] 모델Y, 수입차 첫 판매 1위 코앞… 테슬라, 팬덤·가격 ‘넘사...",
-          "url": "https://n.news.naver.com/mnews/article/029/0003065657",
-          "date": "12/21 19:01"
         }
       ],
       "safetyChecks": [
@@ -9373,7 +9319,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +5.6% · 거래대금 398억",
+        "🆕 오늘 첫 포착(21:16): 현재 +5.6% · 거래대금 398억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 398억 · 거래량 165% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +5.58%)",
@@ -9442,62 +9388,61 @@
       }
     },
     {
-      "code": "356860",
-      "name": "티엘비",
+      "code": "073490",
+      "name": "LIG아큐버",
       "market": "코스닥",
       "capType": "중소형주",
-      "px": 47750.0,
-      "dayChg": 6.11,
-      "slPx": 45362,
-      "tpPx": 52525,
-      "ev": 2.8,
-      "winRate": 78,
-      "rs60": 6.1,
-      "tradingVal": 337,
+      "px": 52100.0,
+      "dayChg": 10.5,
+      "slPx": 49495,
+      "tpPx": 57310,
+      "ev": 2.7,
+      "winRate": 77,
+      "rs60": 10.5,
+      "tradingVal": 360,
       "posTags": [
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +6.1% · 거래대금 337억",
+        "🆕 오늘 첫 포착(21:16): 현재 +10.5% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(46점): 거래대금 337억 · 거래량 122% · 외인·기관 쌍끌이 · 고점대비 -1.7%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 337억 · +6.11%)",
-        "🌱 52주 고점 대비 낙폭과대(-66.7%) — 바닥 반등 구간"
+        "실수급 반영(45점): 거래대금 360억 · 🔥거래량 362% · 기관 순매수 · 고점대비 -3.5%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +10.50%)"
       ],
-      "score": 78,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": -0.65,
-      "volRatio": 122,
+      "score": 77,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": 0.53,
+      "volRatio": 362,
       "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +6.1% · 거래대금 337억 · 고점대비 -1.8% · 외인·기관 쌍끌이",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -3.5% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
       },
       "news": [
         {
-          "src": "종목뉴스",
-          "title": "티엘비 4만8000원, 장중 6.67% 상승…3분기 영업이익 166억원",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MamxxVWJFbUkxYzVqWmNSU2YyNHUtenVLRzJkd2xQaUs2LVo4c2xrTWw2X2t5Qi0zY3prVGdwVTJVel9kVzA0SHJzQzB3anM2MGRZczVzbjdnWUlPS1d0YnBNTTZHLTBfSm1PZkpB0gFyQVVfeXFMUDExVC1VZzdibGpFcmRwbzhPdlNNMFVRZzhiVFJ3cGltdS1uSS1hX19PZTdXcU1BRTFwVHBFbmpqako2ckdGalpaRTROSDBYeHZRSzRiZ19BVEhid0QxTzRXWTczTU45czdCRlNMSEFYMFRn?oc=5",
-          "date": "12/21 14:49"
+          "src": "네이버종목",
+          "title": "LIG아큐버, 5G 특수에 역대 최대 영업익 넘본다",
+          "url": "https://n.news.naver.com/mnews/article/417/0001168477",
+          "date": "12/18 16:14"
         },
         {
           "src": "네이버종목",
-          "title": "정기변경 앞둔 코스피200·코스닥150…대덕전자·대한광통신 편입 주목",
-          "url": "https://n.news.naver.com/mnews/article/018/0006421450",
-          "date": "12/07 15:42"
+          "title": "하나증권 &quot;양자암호통신 보안 주류될 것…통신장비주 주목&quot;",
+          "url": "https://n.news.naver.com/mnews/article/001/0016506821",
+          "date": "12/18 08:41"
         },
         {
           "src": "네이버종목",
-          "title": "&quot;티엘비, 4분기 매출 처음으로 1000억 돌파할 것…목표가↑&quot;-대신",
-          "url": "https://n.news.naver.com/mnews/article/015/0005362588",
-          "date": "12/07 07:08"
+          "title": "LIG D&amp;A, 베트남 국제 방산전시회 'VIDEX 2026' 참가",
+          "url": "https://n.news.naver.com/mnews/article/138/0002251692",
+          "date": "12/10 15:41"
         },
         {
           "src": "네이버종목",
-          "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493731",
-          "date": "12/06 16:01"
+          "title": "[6G 비전페스트 2026] 6G 무대 우주로…위성·NTN 기술 한자리에",
+          "url": "https://n.news.naver.com/mnews/article/030/0003495555",
+          "date": "12/10 14:13"
         }
       ],
       "safetyChecks": [
@@ -9506,12 +9451,12 @@
           "text": "✅ 오버행 없음"
         },
         {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 +0.5%/당일 +10.5%)"
         },
         {
           "ok": true,
-          "text": "✅ 거래대금 337억"
+          "text": "✅ 거래대금 360억"
         },
         {
           "ok": true,
@@ -9519,11 +9464,96 @@
         }
       ],
       "pricePlan": {
-        "buyLow": 47034,
-        "buyHigh": 47989,
-        "tp1": 50615,
-        "tp2": 53480,
-        "sl": 46413
+        "buyLow": 49495,
+        "buyHigh": 50798,
+        "tp1": 55226,
+        "tp2": 58352,
+        "sl": 50641
+      }
+    },
+    {
+      "code": "204320",
+      "name": "HL만도",
+      "market": "코스피",
+      "capType": "중소형주",
+      "px": 44400.0,
+      "dayChg": 8.82,
+      "slPx": 42180,
+      "tpPx": 48840,
+      "ev": 2.6,
+      "winRate": 76,
+      "rs60": 8.8,
+      "tradingVal": 349,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +8.8% · 거래대금 349억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(44점): 거래대금 349억 · 거래량 168% · 기관 순매수 · 고점대비 -0.2%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 349억 · +8.82%)",
+        "🌱 52주 고점 대비 낙폭과대(-43.9%) — 바닥 반등 구간"
+      ],
+      "score": 76,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": -1.33,
+      "volRatio": 168,
+      "chase": {
+        "level": "wait",
+        "badge": "🟡 눌림 후 진입 (조건부 추격)",
+        "reason": "등락 +8.8% · 거래대금 349억 · 고점대비 -0.2% · 기관 순매수",
+        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+      },
+      "news": [
+        {
+          "src": "네이버종목",
+          "title": "아틀라스가 들어올렸다…현대차그룹주 동반 질주",
+          "url": "https://n.news.naver.com/mnews/article/015/0005368182",
+          "date": "12/21 17:55"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "상표권부터 물류까지…HL만도, 지주사와 273억 수의계약",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53ZUpybjRDYmFaZ3pqR29hZFdQWnIxbkliRWYwLTJjZzc1MXRMek81RVZHRC0xaUpXQk92d0RPTWxQNUtobDRqWDdQSnhBTS1nMkhHZ01idEtldlZlbUNTNDN1LXhLd2J4Zlow?oc=5",
+          "date": "12/21 14:45"
+        },
+        {
+          "src": "네이버종목",
+          "title": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전",
+          "url": "https://n.news.naver.com/mnews/article/293/0000095108",
+          "date": "12/20 13:00"
+        },
+        {
+          "src": "네이버종목",
+          "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739169",
+          "date": "12/19 08:00"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 -1.3%/당일 +8.8%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 349억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 42180,
+        "buyHigh": 43290,
+        "tp1": 47064,
+        "tp2": 49728,
+        "sl": 43157
       }
     },
     {
@@ -9543,7 +9573,7 @@
         "주주환원"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +8.9% · 거래대금 3,379억",
+        "🆕 오늘 첫 포착(21:16): 현재 +8.9% · 거래대금 3,379억",
         "당일 누적 호재 2건(37/50점): 주주환원",
         "실수급 반영(38점): 거래대금 3,379억 · 거래량 98% · 기관 순매수 · 고점대비 -0.0%",
         "핵심 근거: [모닝 리포트] \"현대모비스, 1.6조 매수청구에도 램프 매각…역대 최대 주주환원 기대\"",
@@ -9612,146 +9642,62 @@
       }
     },
     {
-      "code": "356680",
-      "name": "엑스게이트",
+      "code": "065350",
+      "name": "신성델타테크",
       "market": "코스닥",
       "capType": "중소형주",
-      "px": 32950.0,
-      "dayChg": 10.94,
-      "slPx": 31302,
-      "tpPx": 36245,
-      "ev": 2.1,
-      "winRate": 71,
-      "rs60": 10.9,
-      "tradingVal": 1435,
+      "px": 38800.0,
+      "dayChg": 11.02,
+      "slPx": 36860,
+      "tpPx": 42680,
+      "ev": 2.2,
+      "winRate": 72,
+      "rs60": 11.0,
+      "tradingVal": 360,
       "posTags": [
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +10.9% · 거래대금 1,435억",
+        "🆕 오늘 첫 포착(21:16): 현재 +11.0% · 거래대금 360억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(39점): 거래대금 1,435억 · 거래량 272% · 외국인 순매수 · 고점대비 -2.4%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,435억 · +10.94%)"
+        "실수급 반영(40점): 거래대금 360억 · 🔥거래량 534% · 외인·기관 쌍끌이 · 고점대비 -4.3%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +11.02%)",
+        "🌱 52주 고점 대비 낙폭과대(-53.3%) — 바닥 반등 구간"
       ],
-      "score": 71,
-      "flowLabel": "외국인 순매수",
-      "prevDayChg": 2.59,
-      "volRatio": 272,
+      "score": 72,
+      "flowLabel": "외인·기관 쌍끌이",
+      "prevDayChg": -2.23,
+      "volRatio": 534,
       "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +10.9% · 거래대금 1435억 · 고점대비 -2.4% · 외국인 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "네이버종목",
-          "title": "‘로봇→소부장→보안’ 테마주 열풍…시장경보, 코로나 때보다 많았...",
-          "url": "https://n.news.naver.com/mnews/article/011/0004695165",
-          "date": "12/21 18:02"
-        },
-        {
-          "src": "네이버종목",
-          "title": "보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아",
-          "url": "https://n.news.naver.com/mnews/article/009/0005780916",
-          "date": "12/21 17:44"
-        },
-        {
-          "src": "네이버종목",
-          "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450462",
-          "date": "12/21 17:38"
-        },
-        {
-          "src": "네이버종목",
-          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
-          "url": "https://n.news.naver.com/mnews/article/081/0003710897",
-          "date": "12/21 16:35"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 급등피로 (전일 +2.6%/당일 +10.9%)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 1,435억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 31302,
-        "buyHigh": 32126,
-        "tp1": 34927,
-        "tp2": 36904,
-        "sl": 32027
-      }
-    },
-    {
-      "code": "050890",
-      "name": "쏠리드",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 11190.0,
-      "dayChg": 8.43,
-      "slPx": 10630,
-      "tpPx": 12309,
-      "ev": 2.1,
-      "winRate": 71,
-      "rs60": 8.4,
-      "tradingVal": 629,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +8.4% · 거래대금 629억",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(39점): 거래대금 629억 · 거래량 288% · 외국인 순매수 · 고점대비 -2.2%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 629억 · +8.43%)",
-        "🌱 52주 고점 대비 낙폭과대(-46.5%) — 바닥 반등 구간"
-      ],
-      "score": 71,
-      "flowLabel": "외국인 순매수",
-      "prevDayChg": 0.88,
-      "volRatio": 288,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +8.4% · 거래대금 629억 · 고점대비 -2.2% · 외국인 순매수",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -4.3% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
       },
       "news": [
         {
           "src": "종목뉴스",
-          "title": "쏠리드, 500만 주 넘게 거래되며 7.85% 상승…1만1130원",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jTVRHRXJ4SmlkSktXVGxaMWZKTEFfWW1DeG1lUEs5dWVjVXZsVVFvc0EzMmpBX2E1U0JaS2IxQ0Y4eUoyU2VPejBTTEpLTktIMTloYXBKOTFTTXVlUS1HQmUyY29RaU9nNVYta2JR0gFyQVVfeXFMUGNqSng3akVMazNCRzJ0anR5ZkRnbVNGQ1piU1FUX1Z6cEFSRmx4ZHBGMXRtX2tGOVVyQzg2WmZKeHlsSno0UGdDajF1Z3hiSDN1akhaOTNTQlctcFNDdWJYQzJWS05vQjNteDdES2RZeVpn?oc=5",
-          "date": "12/21 15:04"
+          "title": "초전도체 관련주 전반적 강세…신성델타테크 9%대 껑충",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dFpmNUJBdjlEZll2UGR0eU53bWgzUmdJXzZwN01ZTE9oMGN0ZWRpbmlPdWhGbGVMSWI5T2VWYWd6WGUtY1lNdzNXazBQUzdlRWhIeDBoOFhYcHlIelpXMXJMcHlaeE91?oc=5",
+          "date": "12/21 10:17"
         },
         {
           "src": "네이버종목",
-          "title": "[6G 비전 페스트 2026] K-통신장비, 6G 기술력 뽐냈다…글로벌 시장 선...",
-          "url": "https://n.news.naver.com/mnews/article/030/0003495538",
-          "date": "12/10 14:03"
+          "title": "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739122",
+          "date": "12/18 22:41"
         },
         {
           "src": "네이버종목",
-          "title": "쏠리드, '6G 비전 페스트' 참가…AI-RAN·위성통신 기술 공개",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493867",
-          "date": "12/07 09:50"
+          "title": "연구실 나온 휴머노이드 '시그너스'…내년 제조현장 데뷔",
+          "url": "https://n.news.naver.com/mnews/article/018/0006424947",
+          "date": "12/14 13:03"
         },
         {
           "src": "네이버종목",
-          "title": "양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부",
-          "url": "https://n.news.naver.com/mnews/article/277/0005852612",
-          "date": "12/07 08:00"
+          "title": "&quot;상한가 띄우고 증발&quot; 또 시총 웃도는 매수 주문…시세조종 가능성 주...",
+          "url": "https://n.news.naver.com/mnews/article/008/0005452940",
+          "date": "12/09 14:40"
         }
       ],
       "safetyChecks": [
@@ -9761,11 +9707,11 @@
         },
         {
           "ok": false,
-          "text": "⚠️ 급등피로 (전일 +0.9%/당일 +8.4%)"
+          "text": "⚠️ 급등피로 (전일 -2.2%/당일 +11.0%)"
         },
         {
           "ok": true,
-          "text": "✅ 거래대금 629억"
+          "text": "✅ 거래대금 360억"
         },
         {
           "ok": true,
@@ -9773,11 +9719,11 @@
         }
       ],
       "pricePlan": {
-        "buyLow": 10630,
-        "buyHigh": 10910,
-        "tp1": 11861,
-        "tp2": 12533,
-        "sl": 10877
+        "buyLow": 36860,
+        "buyHigh": 37830,
+        "tp1": 41128,
+        "tp2": 43456,
+        "sl": 37714
       }
     }
   ],
@@ -9799,7 +9745,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +5.6% · 거래대금 398억",
+        "🆕 오늘 첫 포착(21:16): 현재 +5.6% · 거래대금 398억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(52점): 거래대금 398억 · 거래량 165% · 외인·기관 쌍끌이 · 고점대비 -1.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +5.58%)",
@@ -9868,176 +9814,6 @@
       }
     },
     {
-      "code": "083650",
-      "name": "비에이치아이",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 41750.0,
-      "dayChg": 3.99,
-      "slPx": 39662,
-      "tpPx": 45925,
-      "ev": 2.9,
-      "winRate": 79,
-      "rs60": 4.0,
-      "tradingVal": 89,
-      "posTags": [
-        "수주·계약"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +4.0% · 거래대금 89억",
-        "당일 누적 호재 3건(46/50점): 수주·계약",
-        "실수급 반영(33점): 거래대금 89억 · 거래량 71% · 외인·기관 쌍끌이 · 고점대비 -2.3%",
-        "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
-        "🌱 52주 고점 대비 낙폭과대(-63.4%) — 바닥 반등 구간"
-      ],
-      "score": 79,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": 5.19,
-      "volRatio": 71,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "거래대금 부족(89억)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "“사상 최대 실적 앞두고 주가는 -63% ‘곤두박질’…비에이치아이, 신규수주 반토막·부채 368%’에 갇힌 모멘텀”",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcHVlQkhEN3BUNWczSnMxU1N0dVdDeWJwSEdkVXVNVFRtV1IzZzNTbGxlaGZxWXpsSEM4TkE5c1g0c0p6bU0wNWgxSUpTaDFyRW9NZmFCY3gzSC1IbEc1ZkpPNHhtXzduTGZrNWUtSQ?oc=5",
-          "date": "12/21 16:35"
-        },
-        {
-          "src": "네이버종목",
-          "title": "비에이치아이, 수주잔고 2.4조원…글로벌 경영 속도",
-          "url": "https://n.news.naver.com/mnews/article/018/0006428690",
-          "date": "12/21 14:34"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
-          "date": "12/21 11:06"
-        },
-        {
-          "src": "네이버종목",
-          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
-          "url": "https://n.news.naver.com/mnews/article/003/0014395632",
-          "date": "12/21 09:27"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 거래대금 얇음 (89억)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 41124,
-        "buyHigh": 41959,
-        "tp1": 44255,
-        "tp2": 46760,
-        "sl": 40581
-      }
-    },
-    {
-      "code": "356860",
-      "name": "티엘비",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 47750.0,
-      "dayChg": 6.11,
-      "slPx": 45362,
-      "tpPx": 52525,
-      "ev": 2.8,
-      "winRate": 78,
-      "rs60": 6.1,
-      "tradingVal": 337,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +6.1% · 거래대금 337억",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(46점): 거래대금 337억 · 거래량 122% · 외인·기관 쌍끌이 · 고점대비 -1.7%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 337억 · +6.11%)",
-        "🌱 52주 고점 대비 낙폭과대(-66.7%) — 바닥 반등 구간"
-      ],
-      "score": 78,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": -0.65,
-      "volRatio": 122,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +6.1% · 거래대금 337억 · 고점대비 -1.8% · 외인·기관 쌍끌이",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "티엘비 4만8000원, 장중 6.67% 상승…3분기 영업이익 166억원",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MamxxVWJFbUkxYzVqWmNSU2YyNHUtenVLRzJkd2xQaUs2LVo4c2xrTWw2X2t5Qi0zY3prVGdwVTJVel9kVzA0SHJzQzB3anM2MGRZczVzbjdnWUlPS1d0YnBNTTZHLTBfSm1PZkpB0gFyQVVfeXFMUDExVC1VZzdibGpFcmRwbzhPdlNNMFVRZzhiVFJ3cGltdS1uSS1hX19PZTdXcU1BRTFwVHBFbmpqako2ckdGalpaRTROSDBYeHZRSzRiZ19BVEhid0QxTzRXWTczTU45czdCRlNMSEFYMFRn?oc=5",
-          "date": "12/21 14:49"
-        },
-        {
-          "src": "네이버종목",
-          "title": "정기변경 앞둔 코스피200·코스닥150…대덕전자·대한광통신 편입 주목",
-          "url": "https://n.news.naver.com/mnews/article/018/0006421450",
-          "date": "12/07 15:42"
-        },
-        {
-          "src": "네이버종목",
-          "title": "&quot;티엘비, 4분기 매출 처음으로 1000억 돌파할 것…목표가↑&quot;-대신",
-          "url": "https://n.news.naver.com/mnews/article/015/0005362588",
-          "date": "12/07 07:08"
-        },
-        {
-          "src": "네이버종목",
-          "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493731",
-          "date": "12/06 16:01"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 337억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 47034,
-        "buyHigh": 47989,
-        "tp1": 50615,
-        "tp2": 53480,
-        "sl": 46413
-      }
-    },
-    {
       "code": "126340",
       "name": "비나텍",
       "market": "코스닥",
@@ -10046,22 +9822,22 @@
       "dayChg": 8.44,
       "slPx": 108680,
       "tpPx": 125840,
-      "ev": 2.2,
-      "winRate": 72,
+      "ev": 3.0,
+      "winRate": 80,
       "rs60": 8.4,
       "tradingVal": 205,
       "posTags": [
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +8.4% · 거래대금 205억",
+        "🆕 오늘 첫 포착(21:16): 현재 +8.4% · 거래대금 205억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(40점): 거래대금 205억 · 거래량 205% · 기관 순매수 · 고점대비 -0.6%",
+        "실수급 반영(48점): 거래대금 205억 · 거래량 205% · 외인·기관 쌍끌이 · 고점대비 -0.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 205억 · +8.44%)",
         "🌱 52주 고점 대비 낙폭과대(-44.1%) — 바닥 반등 구간"
       ],
-      "score": 72,
-      "flowLabel": "기관 순매수",
+      "score": 80,
+      "flowLabel": "외인·기관 쌍끌이",
       "prevDayChg": -4.0,
       "volRatio": 205,
       "chase": {
@@ -10123,6 +9899,260 @@
       }
     },
     {
+      "code": "073490",
+      "name": "LIG아큐버",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 52100.0,
+      "dayChg": 10.5,
+      "slPx": 49495,
+      "tpPx": 57310,
+      "ev": 2.7,
+      "winRate": 77,
+      "rs60": 10.5,
+      "tradingVal": 360,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +10.5% · 거래대금 360억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(45점): 거래대금 360억 · 🔥거래량 362% · 기관 순매수 · 고점대비 -3.5%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +10.50%)"
+      ],
+      "score": 77,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": 0.53,
+      "volRatio": 362,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -3.5% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "네이버종목",
+          "title": "LIG아큐버, 5G 특수에 역대 최대 영업익 넘본다",
+          "url": "https://n.news.naver.com/mnews/article/417/0001168477",
+          "date": "12/18 16:14"
+        },
+        {
+          "src": "네이버종목",
+          "title": "하나증권 &quot;양자암호통신 보안 주류될 것…통신장비주 주목&quot;",
+          "url": "https://n.news.naver.com/mnews/article/001/0016506821",
+          "date": "12/18 08:41"
+        },
+        {
+          "src": "네이버종목",
+          "title": "LIG D&amp;A, 베트남 국제 방산전시회 'VIDEX 2026' 참가",
+          "url": "https://n.news.naver.com/mnews/article/138/0002251692",
+          "date": "12/10 15:41"
+        },
+        {
+          "src": "네이버종목",
+          "title": "[6G 비전페스트 2026] 6G 무대 우주로…위성·NTN 기술 한자리에",
+          "url": "https://n.news.naver.com/mnews/article/030/0003495555",
+          "date": "12/10 14:13"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 +0.5%/당일 +10.5%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 360억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 49495,
+        "buyHigh": 50798,
+        "tp1": 55226,
+        "tp2": 58352,
+        "sl": 50641
+      }
+    },
+    {
+      "code": "204320",
+      "name": "HL만도",
+      "market": "코스피",
+      "capType": "중소형주",
+      "px": 44400.0,
+      "dayChg": 8.82,
+      "slPx": 42180,
+      "tpPx": 48840,
+      "ev": 2.6,
+      "winRate": 76,
+      "rs60": 8.8,
+      "tradingVal": 349,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +8.8% · 거래대금 349억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(44점): 거래대금 349억 · 거래량 168% · 기관 순매수 · 고점대비 -0.2%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 349억 · +8.82%)",
+        "🌱 52주 고점 대비 낙폭과대(-43.9%) — 바닥 반등 구간"
+      ],
+      "score": 76,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": -1.33,
+      "volRatio": 168,
+      "chase": {
+        "level": "wait",
+        "badge": "🟡 눌림 후 진입 (조건부 추격)",
+        "reason": "등락 +8.8% · 거래대금 349억 · 고점대비 -0.2% · 기관 순매수",
+        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+      },
+      "news": [
+        {
+          "src": "네이버종목",
+          "title": "아틀라스가 들어올렸다…현대차그룹주 동반 질주",
+          "url": "https://n.news.naver.com/mnews/article/015/0005368182",
+          "date": "12/21 17:55"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "상표권부터 물류까지…HL만도, 지주사와 273억 수의계약",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53ZUpybjRDYmFaZ3pqR29hZFdQWnIxbkliRWYwLTJjZzc1MXRMek81RVZHRC0xaUpXQk92d0RPTWxQNUtobDRqWDdQSnhBTS1nMkhHZ01idEtldlZlbUNTNDN1LXhLd2J4Zlow?oc=5",
+          "date": "12/21 14:45"
+        },
+        {
+          "src": "네이버종목",
+          "title": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전",
+          "url": "https://n.news.naver.com/mnews/article/293/0000095108",
+          "date": "12/20 13:00"
+        },
+        {
+          "src": "네이버종목",
+          "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739169",
+          "date": "12/19 08:00"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 -1.3%/당일 +8.8%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 349억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 42180,
+        "buyHigh": 43290,
+        "tp1": 47064,
+        "tp2": 49728,
+        "sl": 43157
+      }
+    },
+    {
+      "code": "065350",
+      "name": "신성델타테크",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 38800.0,
+      "dayChg": 11.02,
+      "slPx": 36860,
+      "tpPx": 42680,
+      "ev": 2.2,
+      "winRate": 72,
+      "rs60": 11.0,
+      "tradingVal": 360,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +11.0% · 거래대금 360억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(40점): 거래대금 360억 · 🔥거래량 534% · 외인·기관 쌍끌이 · 고점대비 -4.3%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +11.02%)",
+        "🌱 52주 고점 대비 낙폭과대(-53.3%) — 바닥 반등 구간"
+      ],
+      "score": 72,
+      "flowLabel": "외인·기관 쌍끌이",
+      "prevDayChg": -2.23,
+      "volRatio": 534,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -4.3% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "초전도체 관련주 전반적 강세…신성델타테크 9%대 껑충",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dFpmNUJBdjlEZll2UGR0eU53bWgzUmdJXzZwN01ZTE9oMGN0ZWRpbmlPdWhGbGVMSWI5T2VWYWd6WGUtY1lNdzNXazBQUzdlRWhIeDBoOFhYcHlIelpXMXJMcHlaeE91?oc=5",
+          "date": "12/21 10:17"
+        },
+        {
+          "src": "네이버종목",
+          "title": "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시...",
+          "url": "https://n.news.naver.com/mnews/article/016/0002739122",
+          "date": "12/18 22:41"
+        },
+        {
+          "src": "네이버종목",
+          "title": "연구실 나온 휴머노이드 '시그너스'…내년 제조현장 데뷔",
+          "url": "https://n.news.naver.com/mnews/article/018/0006424947",
+          "date": "12/14 13:03"
+        },
+        {
+          "src": "네이버종목",
+          "title": "&quot;상한가 띄우고 증발&quot; 또 시총 웃도는 매수 주문…시세조종 가능성 주...",
+          "url": "https://n.news.naver.com/mnews/article/008/0005452940",
+          "date": "12/09 14:40"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 -2.2%/당일 +11.0%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 360억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 36860,
+        "buyHigh": 37830,
+        "tp1": 41128,
+        "tp2": 43456,
+        "sl": 37714
+      }
+    },
+    {
       "code": "356680",
       "name": "엑스게이트",
       "market": "코스닥",
@@ -10139,22 +10169,29 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +10.9% · 거래대금 1,435억",
+        "🆕 오늘 첫 포착(21:16): 현재 +10.9% · 거래대금 1,435억",
+        "🆕 최근 속보(12/21 20:37): [공시] 엑스게이트·아이씨티케이 '거래정지 예고', 틸론·엠비디 '투자경고' 등...52건",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(39점): 거래대금 1,435억 · 거래량 272% · 외국인 순매수 · 고점대비 -2.4%",
+        "실수급 반영(39점): 거래대금 1,435억 · 거래량 272% · 기관 순매수 · 고점대비 -2.4%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,435억 · +10.94%)"
       ],
       "score": 71,
-      "flowLabel": "외국인 순매수",
+      "flowLabel": "기관 순매수",
       "prevDayChg": 2.59,
       "volRatio": 272,
       "chase": {
         "level": "wait",
         "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +10.9% · 거래대금 1435억 · 고점대비 -2.4% · 외국인 순매수",
+        "reason": "등락 +10.9% · 거래대금 1435억 · 고점대비 -2.4% · 기관 순매수",
         "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
       },
       "news": [
+        {
+          "src": "🆕실시간",
+          "title": "[공시] 엑스게이트·아이씨티케이 '거래정지 예고', 틸론·엠비디 '투자경고' 등...52건",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pOFlPZlNDWWxpeDI2bU5uOGV1b2lLSFpfWGxLT1hIbjJENy1jUHVWSkYwZzNVQ0tMVmctU25wcWFjMGt3c3FsTmdhWHBrMHhnVnZqbmdzNmd5N2NVYTg2T3R4T3gzUHNhc3c?oc=5",
+          "date": "12/21 20:37"
+        },
         {
           "src": "네이버종목",
           "title": "‘로봇→소부장→보안’ 테마주 열풍…시장경보, 코로나 때보다 많았...",
@@ -10172,12 +10209,6 @@
           "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
           "url": "https://n.news.naver.com/mnews/article/092/0002450462",
           "date": "12/21 17:38"
-        },
-        {
-          "src": "네이버종목",
-          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
-          "url": "https://n.news.naver.com/mnews/article/081/0003710897",
-          "date": "12/21 16:35"
         }
       ],
       "safetyChecks": [
@@ -10223,20 +10254,20 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +8.4% · 거래대금 629억",
+        "🆕 오늘 첫 포착(21:16): 현재 +8.4% · 거래대금 629억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(39점): 거래대금 629억 · 거래량 288% · 외국인 순매수 · 고점대비 -2.2%",
+        "실수급 반영(39점): 거래대금 629억 · 거래량 288% · 기관 순매수 · 고점대비 -2.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 629억 · +8.43%)",
         "🌱 52주 고점 대비 낙폭과대(-46.5%) — 바닥 반등 구간"
       ],
       "score": 71,
-      "flowLabel": "외국인 순매수",
+      "flowLabel": "기관 순매수",
       "prevDayChg": 0.88,
       "volRatio": 288,
       "chase": {
         "level": "wait",
         "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +8.4% · 거래대금 629억 · 고점대비 -2.2% · 외국인 순매수",
+        "reason": "등락 +8.4% · 거래대금 629억 · 고점대비 -2.2% · 기관 순매수",
         "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
       },
       "news": [
@@ -10292,6 +10323,176 @@
       }
     },
     {
+      "code": "083650",
+      "name": "비에이치아이",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 41750.0,
+      "dayChg": 3.99,
+      "slPx": 39662,
+      "tpPx": 45925,
+      "ev": 2.1,
+      "winRate": 71,
+      "rs60": 4.0,
+      "tradingVal": 89,
+      "posTags": [
+        "수주·계약"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +4.0% · 거래대금 89억",
+        "당일 누적 호재 3건(46/50점): 수주·계약",
+        "실수급 반영(25점): 거래대금 89억 · 거래량 71% · 기관 순매수 · 고점대비 -2.3%",
+        "핵심 근거: [모닝 리포트] iM증권 \"비에이치아이, 대미투자 프로젝트로 수주 가시성 높아진다\"",
+        "🌱 52주 고점 대비 낙폭과대(-63.4%) — 바닥 반등 구간"
+      ],
+      "score": 71,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": 5.19,
+      "volRatio": 71,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "거래대금 부족(89억)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "“사상 최대 실적 앞두고 주가는 -63% ‘곤두박질’…비에이치아이, 신규수주 반토막·부채 368%’에 갇힌 모멘텀”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcHVlQkhEN3BUNWczSnMxU1N0dVdDeWJwSEdkVXVNVFRtV1IzZzNTbGxlaGZxWXpsSEM4TkE5c1g0c0p6bU0wNWgxSUpTaDFyRW9NZmFCY3gzSC1IbEc1ZkpPNHhtXzduTGZrNWUtSQ?oc=5",
+          "date": "12/21 16:35"
+        },
+        {
+          "src": "네이버종목",
+          "title": "비에이치아이, 수주잔고 2.4조원…글로벌 경영 속도",
+          "url": "https://n.news.naver.com/mnews/article/018/0006428690",
+          "date": "12/21 14:34"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "비에이치아이, 수주잔고 2년 연속 2조원대…내년 글로벌 공급망 강화",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xM1A1OUxZRlBrdGVGWXNqdlAwWEtWbW1LVW9UUUFRODg1LW5RV1BVaV9tZm1tR3JCNmtTMUczRUhMMng5Z3I4ZThiejlzYkFTNmFNcTFIaWRad1R2eEppS0tBRDFwNmc?oc=5",
+          "date": "12/21 11:06"
+        },
+        {
+          "src": "네이버종목",
+          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
+          "url": "https://n.news.naver.com/mnews/article/003/0014395632",
+          "date": "12/21 09:27"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 거래대금 얇음 (89억)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 41124,
+        "buyHigh": 41959,
+        "tp1": 44255,
+        "tp2": 46760,
+        "sl": 40581
+      }
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 47750.0,
+      "dayChg": 6.11,
+      "slPx": 45362,
+      "tpPx": 52525,
+      "ev": 2.0,
+      "winRate": 70,
+      "rs60": 6.1,
+      "tradingVal": 337,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +6.1% · 거래대금 337억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(38점): 거래대금 337억 · 거래량 122% · 기관 순매수 · 고점대비 -1.7%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 337억 · +6.11%)",
+        "🌱 52주 고점 대비 낙폭과대(-66.7%) — 바닥 반등 구간"
+      ],
+      "score": 70,
+      "flowLabel": "기관 순매수",
+      "prevDayChg": -0.65,
+      "volRatio": 122,
+      "chase": {
+        "level": "wait",
+        "badge": "🟡 눌림 후 진입 (조건부 추격)",
+        "reason": "등락 +6.1% · 거래대금 337억 · 고점대비 -1.8% · 기관 순매수",
+        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "티엘비 4만8000원, 장중 6.67% 상승…3분기 영업이익 166억원",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MamxxVWJFbUkxYzVqWmNSU2YyNHUtenVLRzJkd2xQaUs2LVo4c2xrTWw2X2t5Qi0zY3prVGdwVTJVel9kVzA0SHJzQzB3anM2MGRZczVzbjdnWUlPS1d0YnBNTTZHLTBfSm1PZkpB0gFyQVVfeXFMUDExVC1VZzdibGpFcmRwbzhPdlNNMFVRZzhiVFJ3cGltdS1uSS1hX19PZTdXcU1BRTFwVHBFbmpqako2ckdGalpaRTROSDBYeHZRSzRiZ19BVEhid0QxTzRXWTczTU45czdCRlNMSEFYMFRn?oc=5",
+          "date": "12/21 14:49"
+        },
+        {
+          "src": "네이버종목",
+          "title": "정기변경 앞둔 코스피200·코스닥150…대덕전자·대한광통신 편입 주목",
+          "url": "https://n.news.naver.com/mnews/article/018/0006421450",
+          "date": "12/07 15:42"
+        },
+        {
+          "src": "네이버종목",
+          "title": "&quot;티엘비, 4분기 매출 처음으로 1000억 돌파할 것…목표가↑&quot;-대신",
+          "url": "https://n.news.naver.com/mnews/article/015/0005362588",
+          "date": "12/07 07:08"
+        },
+        {
+          "src": "네이버종목",
+          "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493731",
+          "date": "12/06 16:01"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 337억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 47034,
+        "buyHigh": 47989,
+        "tp1": 50615,
+        "tp2": 53480,
+        "sl": 46413
+      }
+    },
+    {
       "code": "204270",
       "name": "제이앤티씨",
       "market": "코스닥",
@@ -10308,7 +10509,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +10.5% · 거래대금 280억",
+        "🆕 오늘 첫 포착(21:16): 현재 +10.5% · 거래대금 280억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(37점): 거래대금 280억 · 거래량 121% · 외인·기관 쌍끌이 · 고점대비 -2.6%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 280억 · +10.53%)"
@@ -10392,7 +10593,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +12.5% · 거래대금 273억",
+        "🆕 오늘 첫 포착(21:16): 현재 +12.5% · 거래대금 273억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(35점): 거래대금 273억 · 🔥거래량 352% · 수급 중립 · 고점대비 -2.1%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 273억 · +12.48%)",
@@ -10473,7 +10674,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +9.9% · 거래대금 458억",
+        "🆕 오늘 첫 포착(21:16): 현재 +9.9% · 거래대금 458억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(34점): 거래대금 458억 · 거래량 248% · 외인·기관 쌍끌이 · 고점대비 -7.2%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 458억 · +9.93%)",
@@ -10542,6 +10743,174 @@
       }
     },
     {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 10330.0,
+      "dayChg": 5.3,
+      "slPx": 9814,
+      "tpPx": 11363,
+      "ev": 1.6,
+      "winRate": 66,
+      "rs60": 5.3,
+      "tradingVal": 426,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +5.3% · 거래대금 426억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(34점): 거래대금 426억 · 거래량 156% · 외인·기관 쌍끌이 · 고점대비 -5.6%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 426억 · +5.30%)"
+      ],
+      "score": 66,
+      "flowLabel": "외인·기관 쌍끌이",
+      "prevDayChg": 6.28,
+      "volRatio": 156,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -5.6% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "종목뉴스",
+          "title": "한국정보인증, 아이앤텍 289억 인수…대학증명 사업 강화",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmJ0cGtsMmc3d2E5SWlLcG52bGlEVTFTUjcxaV8xUmFyeUpiV09URU9Qeno4cXJPRkUwU2EtcFBOc2RhY0FxS240VnFFRU1jeWhQR2EtVE5YZFZNUm1JaXRmYzhMYjdGQnFyU1NucjkxY0lzV3pMX29mTnNCWHF3Tg?oc=5",
+          "date": "12/21 06:50"
+        },
+        {
+          "src": "네이버종목",
+          "title": "잇단 은행권 해킹에 들썩이는 보안株…다우데이타 상한가[코주부]",
+          "url": "https://n.news.naver.com/mnews/article/011/0004694505",
+          "date": "12/19 07:01"
+        },
+        {
+          "src": "네이버종목",
+          "title": "“AI 해킹 맞서 위협정보 공유…금융권 공동 대응 강화해야”",
+          "url": "https://n.news.naver.com/mnews/article/011/0004694062",
+          "date": "12/17 18:22"
+        },
+        {
+          "src": "네이버종목",
+          "title": "“금융권 해킹, 기본부터 뚫렸다…경영진·현장 단절이 문제”",
+          "url": "https://n.news.naver.com/mnews/article/009/0005779377",
+          "date": "12/17 17:14"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 급등피로 없음"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 426억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 10175,
+        "buyHigh": 10382,
+        "tp1": 10950,
+        "tp2": 11570,
+        "sl": 10041
+      }
+    },
+    {
+      "code": "158430",
+      "name": "아톤",
+      "market": "코스닥",
+      "capType": "중소형주",
+      "px": 8720.0,
+      "dayChg": 8.73,
+      "slPx": 8284,
+      "tpPx": 9592,
+      "ev": 1.6,
+      "winRate": 66,
+      "rs60": 8.7,
+      "tradingVal": 398,
+      "posTags": [
+        "중소형 수급·강세 포착"
+      ],
+      "why": [
+        "🆕 오늘 첫 포착(21:16): 현재 +8.7% · 거래대금 398억",
+        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
+        "실수급 반영(34점): 거래대금 398억 · 거래량 274% · 외인·기관 쌍끌이 · 고점대비 -6.7%",
+        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 398억 · +8.73%)"
+      ],
+      "score": 66,
+      "flowLabel": "외인·기관 쌍끌이",
+      "prevDayChg": 3.75,
+      "volRatio": 274,
+      "chase": {
+        "level": "no",
+        "badge": "🔴 추격 금지 (설거지·과열 주의)",
+        "reason": "고점 대비 -6.7% 윗꼬리(매도세 출회)",
+        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
+      },
+      "news": [
+        {
+          "src": "네이버종목",
+          "title": "은행권 연쇄 해킹에 보안주 급등…드림시큐리티 19%↑[핫종목]",
+          "url": "https://n.news.naver.com/mnews/article/421/0009355976",
+          "date": "12/21 10:19"
+        },
+        {
+          "src": "종목뉴스",
+          "title": "특징주, 아톤-양자암호/양자컴퓨팅 테마 상승세에 4.41% ↑",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ubG90a3FLV0N3cDVjR2lDZy00OUUzbGozeWdDdTJGOW5MaGtVUFBOcDZmVUNWV2NFQkttSFhwYnFRWXVfVHl3TDNtOUVmQnZzVmc?oc=5",
+          "date": "12/21 09:05"
+        },
+        {
+          "src": "네이버종목",
+          "title": "[서울데이터랩]코스닥 거래상위 종목 강세…엔키화이트햇 상한가·화...",
+          "url": "https://n.news.naver.com/mnews/article/081/0003708660",
+          "date": "12/14 13:44"
+        },
+        {
+          "src": "네이버종목",
+          "title": "아톤, 디지털자산 플랫폼 ‘밴티지’ 보안 강화…AI 에이전트 결제 환...",
+          "url": "https://n.news.naver.com/mnews/article/243/0000107148",
+          "date": "12/14 11:20"
+        }
+      ],
+      "safetyChecks": [
+        {
+          "ok": true,
+          "text": "✅ 오버행 없음"
+        },
+        {
+          "ok": false,
+          "text": "⚠️ 급등피로 (전일 +3.8%/당일 +8.7%)"
+        },
+        {
+          "ok": true,
+          "text": "✅ 거래대금 398억"
+        },
+        {
+          "ok": true,
+          "text": "✅ 외인·기관 수급"
+        }
+      ],
+      "pricePlan": {
+        "buyLow": 8284,
+        "buyHigh": 8502,
+        "tp1": 9243,
+        "tp2": 9766,
+        "sl": 8476
+      }
+    },
+    {
       "code": "095610",
       "name": "테스",
       "market": "코스닥",
@@ -10558,8 +10927,7 @@
         "중소형 수급·강세 포착"
       ],
       "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +9.2% · 거래대금 357억",
-        "🆕 최근 속보(12/21 18:32): PS일렉트로닉스, 두산테스나 주식 160억원 규모 처분 결정",
+        "🆕 오늘 첫 포착(21:16): 현재 +9.2% · 거래대금 357억",
         "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
         "실수급 반영(33점): 거래대금 357억 · 거래량 123% · 기관 순매수 · 고점대비 -2.8%",
         "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 357억 · +9.22%)",
@@ -10577,7 +10945,7 @@
       },
       "news": [
         {
-          "src": "🆕실시간",
+          "src": "종목뉴스",
           "title": "PS일렉트로닉스, 두산테스나 주식 160억원 규모 처분 결정",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43OXc4eHl3QW8zWjhEcnJxQmlLRXJaeEJISGhuSXMzYS10bmVyQlVrdUJYRDd2ZURTR0Npdm5Ob3VpSlBzZ1FDeWtFaTRkeE1wVE0yalNVNXY1YUdlakxycTEtanVmQ041MkJfNnZzZmx6NFhLXzNZMHNONA?oc=5",
           "date": "12/21 18:32"
@@ -10626,430 +10994,6 @@
         "tp2": 124768,
         "sl": 108281
       }
-    },
-    {
-      "code": "203650",
-      "name": "드림시큐리티",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 3925.0,
-      "dayChg": 9.33,
-      "slPx": 3729,
-      "tpPx": 4318,
-      "ev": 1.4,
-      "winRate": 64,
-      "rs60": 9.3,
-      "tradingVal": 2391,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +9.3% · 거래대금 2,391억",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(40점): 거래대금 2,391억 · 🔥거래량 725% · 외인·기관 쌍끌이 · 고점대비 -15.9%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 2,391억 · +9.33%)"
-      ],
-      "score": 64,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": 9.12,
-      "volRatio": 725,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "고점 대비 -15.9% 윗꼬리(매도세 출회)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "네이버종목",
-          "title": "보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아",
-          "url": "https://n.news.naver.com/mnews/article/009/0005780916",
-          "date": "12/21 17:44"
-        },
-        {
-          "src": "네이버종목",
-          "title": "오르는 척하다 또 빠진다? 보안·로봇 냉정한 전략은 [오후장 체크포...",
-          "url": "https://n.news.naver.com/mnews/article/374/0000550565",
-          "date": "12/21 15:47"
-        },
-        {
-          "src": "네이버종목",
-          "title": "드림시큐리티, 정관에 '가상자산·무기체계' 추가…신사업 대거 수혈",
-          "url": "https://n.news.naver.com/mnews/article/293/0000095156",
-          "date": "12/21 15:20"
-        },
-        {
-          "src": "네이버종목",
-          "title": "40만원 코앞서 미끄러진 안랩…오후 들어 보안주 줄줄이 상승분 반납...",
-          "url": "https://n.news.naver.com/mnews/article/014/0005622321",
-          "date": "12/21 13:54"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 급등피로 (전일 +9.1%/당일 +9.3%)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 2,391억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 3729,
-        "buyHigh": 3827,
-        "tp1": 4160,
-        "tp2": 4396,
-        "sl": 3815
-      }
-    },
-    {
-      "code": "065350",
-      "name": "신성델타테크",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 38800.0,
-      "dayChg": 11.02,
-      "slPx": 36860,
-      "tpPx": 42680,
-      "ev": 1.4,
-      "winRate": 64,
-      "rs60": 11.0,
-      "tradingVal": 360,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +11.0% · 거래대금 360억",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(32점): 거래대금 360억 · 🔥거래량 534% · 기관 순매수 · 고점대비 -4.3%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 360억 · +11.02%)",
-        "🌱 52주 고점 대비 낙폭과대(-53.3%) — 바닥 반등 구간"
-      ],
-      "score": 64,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -2.23,
-      "volRatio": 534,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "고점 대비 -4.3% 윗꼬리(매도세 출회)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "초전도체 관련주 전반적 강세…신성델타테크 9%대 껑충",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dFpmNUJBdjlEZll2UGR0eU53bWgzUmdJXzZwN01ZTE9oMGN0ZWRpbmlPdWhGbGVMSWI5T2VWYWd6WGUtY1lNdzNXazBQUzdlRWhIeDBoOFhYcHlIelpXMXJMcHlaeE91?oc=5",
-          "date": "12/21 10:17"
-        },
-        {
-          "src": "네이버종목",
-          "title": "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시...",
-          "url": "https://n.news.naver.com/mnews/article/016/0002739122",
-          "date": "12/18 22:41"
-        },
-        {
-          "src": "네이버종목",
-          "title": "연구실 나온 휴머노이드 '시그너스'…내년 제조현장 데뷔",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424947",
-          "date": "12/14 13:03"
-        },
-        {
-          "src": "네이버종목",
-          "title": "&quot;상한가 띄우고 증발&quot; 또 시총 웃도는 매수 주문…시세조종 가능성 주...",
-          "url": "https://n.news.naver.com/mnews/article/008/0005452940",
-          "date": "12/09 14:40"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 급등피로 (전일 -2.2%/당일 +11.0%)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 360억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 36860,
-        "buyHigh": 37830,
-        "tp1": 41128,
-        "tp2": 43456,
-        "sl": 37714
-      }
-    },
-    {
-      "code": "043260",
-      "name": "성호전자",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 20000.0,
-      "dayChg": 6.61,
-      "slPx": 19000,
-      "tpPx": 22000,
-      "ev": 2.8,
-      "winRate": 78,
-      "rs60": 6.6,
-      "tradingVal": 361,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +6.6% · 거래대금 361억",
-        "🚨 유증·CB 오버행 이력 주의: 성호전자, 1월 전환 물량 87% '매도 안 한다' 확인서…오버행 진화",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(46점): 거래대금 361억 · 거래량 144% · 외인·기관 쌍끌이 · 고점대비 -1.2%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 361억 · +6.61%)",
-        "🌱 52주 고점 대비 낙폭과대(-66.4%) — 바닥 반등 구간"
-      ],
-      "score": 63,
-      "flowLabel": "외인·기관 쌍끌이",
-      "prevDayChg": 2.12,
-      "volRatio": 144,
-      "chase": {
-        "level": "wait",
-        "badge": "🟡 눌림 후 진입 (조건부 추격)",
-        "reason": "등락 +6.6% · 거래대금 361억 · 고점대비 -1.2% · 외인·기관 쌍끌이",
-        "orderbookTip": "바로 시장가 추격 대신 1~3% 눌림에서 호가창 매수벽 지지 확인 후 진입"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "성호전자, 보유주식 66,028,483주·66.74% 유지…특별관계자 지분계약 변경",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Dai1nVU55bkF2WWIya2s4bi1MbTl1ajF3Q3p0b3FvM0E4RzBrYzAwUHhaUk1uVWZzTHZwNV9VRDhWN1N0X3FNSWc4VzJqc0g1Rm1iVGYzNElCVEdnei1iRDFYS2w2dXM4TjVoVg?oc=5",
-          "date": "12/21 15:50"
-        },
-        {
-          "src": "네이버종목",
-          "title": "성호전자, 1월 전환 물량 87% '매도 안 한다' 확인서…오버행 진화",
-          "url": "https://n.news.naver.com/mnews/article/008/0005458273",
-          "date": "12/21 15:29"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "성호전자, CB·BW 전환 앞두고 오버행 관리…자회사 수주 확대",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQzBKYkp2NnpsNFhIWnoyeGZaVnNYSm5WMFVPY0syM0M5RDBMamJUOUcwUHBBdGFGOXBJbzBueHI5R25Vd1p5WkRid1FsT3R2R2NhdGFHVVVYZ1pYRjEzWW1kZXAybFBfMjQ0?oc=5",
-          "date": "12/21 15:00"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "성호전자, 오버행 잠재물량 87% 묶었다…자회사 수주 '1000억 눈앞' 날개까지",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oVlBxTEZRNVNTbEhOd2o2dDFMTXdZTW43VXVQa3lETUlQRXh4RTk4MWprN3hGM0VMSm8yS1cwWnBuUWtuYnNrcFVhaEJfSWFMRUhnWkVrQXRNdWJWMWkzMzBoUmowVnc0RVVHMVJoeUQ?oc=5",
-          "date": "12/21 13:29"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": false,
-          "text": "🚨 유증·CB 오버행 주의"
-        },
-        {
-          "ok": true,
-          "text": "✅ 급등피로 없음"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 361억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 19700,
-        "buyHigh": 20100,
-        "tp1": 21200,
-        "tp2": 22400,
-        "sl": 19440
-      }
-    },
-    {
-      "code": "181710",
-      "name": "NHN",
-      "market": "코스피",
-      "capType": "중소형주",
-      "px": 71700.0,
-      "dayChg": 9.63,
-      "slPx": 68115,
-      "tpPx": 78870,
-      "ev": 1.0,
-      "winRate": 60,
-      "rs60": 9.6,
-      "tradingVal": 267,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +9.6% · 거래대금 267억",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(28점): 거래대금 267억 · 🔥거래량 311% · 기관 순매수 · 고점대비 -5.2%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 267억 · +9.63%)"
-      ],
-      "score": 60,
-      "flowLabel": "기관 순매수",
-      "prevDayChg": -3.65,
-      "volRatio": 311,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "거래대금 부족(267억) · 고점 대비 -5.2% 윗꼬리(매도세 출회)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "종목뉴스",
-          "title": "NHN 주가 14%대 급등…현재가 7만 4,900원 기록",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45ZkgwQ2lHQXlzY1NxbFpBSmpaQ05zaERkaUZDN2RBV2lDcDJDZDNYSFdlbE9Vb0xKRmdDMG5aUnRBbWhLaGFraXZFQQ?oc=5",
-          "date": "12/21 10:24"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "[특징주] NHN, AIDC 투자 확대 분위기에 주가 14%대 상승",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBURmkzeE43a2ZVQmcwWWxxUDlhUlpqa3owZjhQT3R0bDdJWVVGc2xJc1g1aVA0MmtwZ3lZdm9Sa1N0M2xtSXVvUE0yRGVZbTNCbUJObnF0X2hDd9IBWEFVX3lxTE43czRsS1RRMTZRYUpPb1lEdFRPTEtSREVqRDdwZXN6Nm9OdHNEdG5SYUZMN0xXVlVZZ2twNzlHeGZ4eVpVMDNvdGJiR3pDQzhNZFdySnhWSHM?oc=5",
-          "date": "12/21 10:22"
-        },
-        {
-          "src": "네이버종목",
-          "title": "[NHN KCP 10년]㊤ 페이코 우군서 그룹 핵심 축…게임 넘은 결제",
-          "url": "https://n.news.naver.com/mnews/article/293/0000094814",
-          "date": "12/15 16:42"
-        },
-        {
-          "src": "네이버종목",
-          "title": "신입사원에서 IT·게임 CEO 오른 80년대생…‘세대교체’ 확산될까",
-          "url": "https://n.news.naver.com/mnews/article/028/0002836663",
-          "date": "12/13 18:16"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 급등피로 (전일 -3.6%/당일 +9.6%)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 267억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 68115,
-        "buyHigh": 69908,
-        "tp1": 76002,
-        "tp2": 80304,
-        "sl": 69692
-      }
-    },
-    {
-      "code": "456010",
-      "name": "아이씨티케이",
-      "market": "코스닥",
-      "capType": "중소형주",
-      "px": 39550.0,
-      "dayChg": 9.1,
-      "slPx": 37572,
-      "tpPx": 43505,
-      "ev": 0.8,
-      "winRate": 58,
-      "rs60": 9.1,
-      "tradingVal": 1075,
-      "posTags": [
-        "중소형 수급·강세 포착"
-      ],
-      "why": [
-        "🆕 오늘 첫 포착(20:22): 현재 +9.1% · 거래대금 1,075억",
-        "🆕 최근 속보(12/21 20:07): 아이씨티케이, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
-        "당일 누적 호재 0건(32/50점): 중소형 수급·강세 포착",
-        "실수급 반영(26점): 거래대금 1,075억 · 거래량 229% · 외국인 순매수 · 고점대비 -4.0%",
-        "핵심 근거: 당일 중소형 수급 급증 포착 (거래대금 1,075억 · +9.10%)"
-      ],
-      "score": 58,
-      "flowLabel": "외국인 순매수",
-      "prevDayChg": 2.55,
-      "volRatio": 229,
-      "chase": {
-        "level": "no",
-        "badge": "🔴 추격 금지 (설거지·과열 주의)",
-        "reason": "고점 대비 -4.0% 윗꼬리(매도세 출회)",
-        "orderbookTip": "매도벽 쏟아지거나 윗꼬리 길어지면 절대 추격 금지 · 다음 날 눌림 대기"
-      },
-      "news": [
-        {
-          "src": "🆕실시간",
-          "title": "아이씨티케이, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uZ3VsckVaRy1FQXl6SjFzZERFelhIN1lfdVRmeEp6RlFuZm1ZZnVwZXVjMWJKN1B5UExGOThibXd5ai0xZ19FQVJWZzFTX2F6aVRScDB5Rkp6bTN1MUc0YmUteXBjbjhSSmVtNE9hQmxKUQ?oc=5",
-          "date": "12/21 20:07"
-        },
-        {
-          "src": "네이버종목",
-          "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450462",
-          "date": "12/21 17:38"
-        },
-        {
-          "src": "네이버종목",
-          "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 21일)",
-          "url": "https://n.news.naver.com/mnews/article/015/0005368084",
-          "date": "12/21 16:42"
-        },
-        {
-          "src": "종목뉴스",
-          "title": "[특징주] 외국인 '우리로·한온시스템', 기관 '한국전력·아이씨티케이'…삼성전자는 동반 매수",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UQkRrNk9USmxQVENuLUV3LVV5TVlRX1U2bnpSN3RqZ2VFSkhsSWhMdnl6ZHlxUjB3YjhFSHduMlFiNnR0MERuSjJHaWZIbEc0dVhreHRrVTA1WTdxd0VFbzczWm4tMDZkbmc?oc=5",
-          "date": "12/21 14:54"
-        }
-      ],
-      "safetyChecks": [
-        {
-          "ok": true,
-          "text": "✅ 오버행 없음"
-        },
-        {
-          "ok": false,
-          "text": "⚠️ 급등피로 (전일 +2.5%/당일 +9.1%)"
-        },
-        {
-          "ok": true,
-          "text": "✅ 거래대금 1,075억"
-        },
-        {
-          "ok": true,
-          "text": "✅ 외인·기관 수급"
-        }
-      ],
-      "pricePlan": {
-        "buyLow": 37572,
-        "buyHigh": 38561,
-        "tp1": 41923,
-        "tp2": 44296,
-        "sl": 38443
-      }
     }
   ],
   "rankedTable": [
@@ -11072,22 +11016,31 @@
       "ev": 3.4
     },
     {
-      "code": "083650",
-      "name": "비에이치아이",
+      "code": "126340",
+      "name": "비나텍",
       "market": "코스닥",
-      "px": 41750.0,
-      "dayChg": 3.99,
-      "rs60": 79,
-      "ev": 2.9
+      "px": 114400.0,
+      "dayChg": 8.44,
+      "rs60": 80,
+      "ev": 3.0
     },
     {
-      "code": "356860",
-      "name": "티엘비",
+      "code": "073490",
+      "name": "LIG아큐버",
       "market": "코스닥",
-      "px": 47750.0,
-      "dayChg": 6.11,
-      "rs60": 78,
-      "ev": 2.8
+      "px": 52100.0,
+      "dayChg": 10.5,
+      "rs60": 77,
+      "ev": 2.7
+    },
+    {
+      "code": "204320",
+      "name": "HL만도",
+      "market": "코스피",
+      "px": 44400.0,
+      "dayChg": 8.82,
+      "rs60": 76,
+      "ev": 2.6
     },
     {
       "code": "012330",
@@ -11099,11 +11052,11 @@
       "ev": 2.5
     },
     {
-      "code": "126340",
-      "name": "비나텍",
+      "code": "065350",
+      "name": "신성델타테크",
       "market": "코스닥",
-      "px": 114400.0,
-      "dayChg": 8.44,
+      "px": 38800.0,
+      "dayChg": 11.02,
       "rs60": 72,
       "ev": 2.2
     },
@@ -11124,6 +11077,24 @@
       "dayChg": 8.43,
       "rs60": 71,
       "ev": 2.1
+    },
+    {
+      "code": "083650",
+      "name": "비에이치아이",
+      "market": "코스닥",
+      "px": 41750.0,
+      "dayChg": 3.99,
+      "rs60": 71,
+      "ev": 2.1
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "px": 47750.0,
+      "dayChg": 6.11,
+      "rs60": 70,
+      "ev": 2.0
     },
     {
       "code": "204270",
@@ -11153,6 +11124,24 @@
       "ev": 1.6
     },
     {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "코스닥",
+      "px": 10330.0,
+      "dayChg": 5.3,
+      "rs60": 66,
+      "ev": 1.6
+    },
+    {
+      "code": "158430",
+      "name": "아톤",
+      "market": "코스닥",
+      "px": 8720.0,
+      "dayChg": 8.73,
+      "rs60": 66,
+      "ev": 1.6
+    },
+    {
       "code": "095610",
       "name": "테스",
       "market": "코스닥",
@@ -11160,24 +11149,6 @@
       "dayChg": 9.22,
       "rs60": 65,
       "ev": 1.5
-    },
-    {
-      "code": "203650",
-      "name": "드림시큐리티",
-      "market": "코스닥",
-      "px": 3925.0,
-      "dayChg": 9.33,
-      "rs60": 64,
-      "ev": 1.4
-    },
-    {
-      "code": "065350",
-      "name": "신성델타테크",
-      "market": "코스닥",
-      "px": 38800.0,
-      "dayChg": 11.02,
-      "rs60": 64,
-      "ev": 1.4
     },
     {
       "code": "043260",
@@ -11189,11 +11160,29 @@
       "ev": 2.8
     },
     {
+      "code": "136540",
+      "name": "윈스테크넷",
+      "market": "코스닥",
+      "px": 27350.0,
+      "dayChg": 8.75,
+      "rs60": 60,
+      "ev": 1.0
+    },
+    {
       "code": "181710",
       "name": "NHN",
       "market": "코스피",
       "px": 71700.0,
       "dayChg": 9.63,
+      "rs60": 60,
+      "ev": 1.0
+    },
+    {
+      "code": "005500",
+      "name": "삼진제약",
+      "market": "코스피",
+      "px": 22700.0,
+      "dayChg": 8.35,
       "rs60": 60,
       "ev": 1.0
     },
@@ -11207,22 +11196,22 @@
       "ev": 0.8
     },
     {
-      "code": "053300",
-      "name": "한국정보인증",
-      "market": "코스닥",
-      "px": 10330.0,
-      "dayChg": 5.3,
+      "code": "457190",
+      "name": "이수스페셜티케미컬",
+      "market": "코스피",
+      "px": 92400.0,
+      "dayChg": 6.7,
       "rs60": 58,
       "ev": 0.8
     },
     {
-      "code": "158430",
-      "name": "아톤",
+      "code": "203650",
+      "name": "드림시큐리티",
       "market": "코스닥",
-      "px": 8720.0,
-      "dayChg": 8.73,
-      "rs60": 58,
-      "ev": 0.8
+      "px": 3925.0,
+      "dayChg": 9.33,
+      "rs60": 56,
+      "ev": 0.6
     }
   ],
   "news": [
@@ -11348,7 +11337,7 @@
     },
     {
       "src": "매일경제",
-      "title": "이찬진 “소규모 단종레 상장 유지 의미 없어”…상폐 간소화 논의",
+      "title": "이찬진 “소규모 단종레 상장 유지 의미 없어”",
       "url": "https://www.mk.co.kr/news/stock/12239275",
       "date": "12/22 00:25"
     },
@@ -11468,27 +11457,27 @@
     },
     {
       "src": "구글·리포트",
-      "title": "[리포트 브리핑]와이지엔터테인먼트, '텐센트 지분 변동과 2027년 높은 모멘텀' 목표가 63,000원 - 하나증권",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FM3gxdnNQMjNXV3hhbGVTemU1dXFDOWVqdkttOFBTWDB2TFp0ams5X3JuQ09kWWQ5bnNvYy1KOW9WU1hZTGRGWjJsMThSdUJxREhCZEo0MWFuLVZx?oc=5",
-      "date": "12/21 08:30"
-    },
-    {
-      "src": "구글·리포트",
       "title": "[모닝 리포트] \"케이쓰리아이, 비용 구조 재정비로 내년 실적 개선 기대\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40MDNVTVpQZE54T01mSGl3eDJUcGprR3pFbEk2SnQxNjdDTmFXb0lDQ1NtSWRnVldNeEdwLXRQNzZfQzlIekpUUU5xdjJ0M1FQdTQ2NUczVkJqMDF1?oc=5",
       "date": "12/21 08:20"
     },
     {
       "src": "구글·리포트",
-      "title": "비에이치아이, 내년 경영 비전 발표 \"수주잔고 2조원 돌파·글로벌 경영 가속\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMVpPdWQ3OU4temZVN1lGQjFCU0ZhRjZvbG9qaW5vdmxGTUROM0ZKTFpIc0hmbEI3cHc4Rk1Oa19FNkk3ellQdmZHRjlJb3JUQUVteVZYMDV6Z1Rk?oc=5",
-      "date": "12/21 10:37"
+      "title": "[리포트 브리핑]와이지엔터테인먼트, '텐센트 지분 변동과 2027년 높은 모멘텀' 목표가 63,000원 - 하나증권",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FM3gxdnNQMjNXV3hhbGVTemU1dXFDOWVqdkttOFBTWDB2TFp0ams5X3JuQ09kWWQ5bnNvYy1KOW9WU1hZTGRGWjJsMThSdUJxREhCZEo0MWFuLVZx?oc=5",
+      "date": "12/21 08:30"
     },
     {
       "src": "구글·리포트",
       "title": "[리포트 브리핑]비에이치아이, '대미투자 관련 수주 가시성 높아질 듯' NR - iM증권",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rb1hqblNvQUpjSHNlN1lNVDJqY3JqYlNNWjRSVWtoRW51YVEzcDhpSHVlWFRzSTU4NjNJZFlrZXpOdHdmRTg5akdldXdqVTZoV3NqTGRZX0JhT2hz?oc=5",
       "date": "12/21 08:36"
+    },
+    {
+      "src": "구글·리포트",
+      "title": "비에이치아이, 내년 경영 비전 발표 \"수주잔고 2조원 돌파·글로벌 경영 가속\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMVpPdWQ3OU4temZVN1lGQjFCU0ZhRjZvbG9qaW5vdmxGTUROM0ZKTFpIc0hmbEI3cHc4Rk1Oa19FNkk3ellQdmZHRjlJb3JUQUVteVZYMDV6Z1Rk?oc=5",
+      "date": "12/21 10:37"
     },
     {
       "src": "구글·리포트",
