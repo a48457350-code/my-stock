@@ -317,7 +317,7 @@
     <div class="strat-card">
       <label class="chk-item"><input type="checkbox" onchange="updateChk()"><span><b>1. 오늘 장세 확인</b>: 미국 반도체/나스닥 급락 직후라면 09:00 시초 추격 대신 10시 이후 저점 확인 후 분할 매수</span></label>
       <label class="chk-item"><input type="checkbox" onchange="updateChk()"><span><b>2. 재료의 지속성</b>: 단발성 테마가 아닌 증권사 목표가 상향·영업이익 급증·대규모 수주·자사주 매입 등 숫자가 뒷받침되는가?</span></label>
-      <label class="chk-item"><input type="checkbox" onchange="updateChk()"><span><b>3. 손절가 미리 확정</b>: 진입과 동시에 -5%(단타 -2.5%) 자동감시 손절 주문을 증권사 MTS에 걸어둘 준비가 되었는가?</span></label>
+      <label class="chk-item"><input type="checkbox" onchange="updateChk()"><span><b>3. 손절가 미리 확정</b>: 진입과 동시에 국장 -2.8%(후속주 -3.0%)·미장 -4.5% 자동감시 손절 주문을 MTS에 걸어둘 준비가 되었는가?</span></label>
       <label class="chk-item"><input type="checkbox" onchange="updateChk()"><span><b>4. 비중 분산 준수</b>: 한 종목에 내 시드의 25% 이상 몰빵하지 않고 2~3회 나눠 진입하는가?</span></label>
       <div id="chkStatus" style="margin-top:9px;font-size:12px;font-weight:800;color:var(--warn)">0 / 4 체크 완료 — 4개 모두 체크 후 매수하세요</div>
     </div>
@@ -336,14 +336,14 @@
       <h3>☀️ 09:00~09:30 · 시초가베팅 골든타임</h3>
       <ul>
         <li>실적·리포트 호재 종목 중 시초 갭이 <b>+0.5% ~ +4.5%</b>인 건강한 출발만 공략 (+6%↑ 과열 갭 추격 금지).</li>
-        <li>당일 <b>+3.5% 익절 / -2.5% 손절</b>, 미도달 시 15:20 전 정리.</li>
+        <li>당일 <b>1차 +6.0% 익절 / -2.8% 손절</b>, 미도달 시 15:20 전 정리.</li>
       </ul>
     </div>
     <div class="strat-card">
       <h3>📈 10:00~14:30 · 스윙 주도주 눌림 분할 매수</h3>
       <ul>
         <li>아침 변동성이 진정된 뒤 외국인·기관 순매수가 유지되는 종목을 2회 분할 매수.</li>
-        <li>1차 목표가(+8~12%) 도달 시 절반 익절 후 손절가를 본절로 상향.</li>
+        <li>1차 목표가(국장 +6%, 미장 +8%) 도달 시 절반 익절 후 손절가를 본절로 상향.</li>
       </ul>
     </div>
     <div class="strat-card">
@@ -367,9 +367,9 @@
     <div class="ctrl-card" style="margin-top:12px">
       <div style="font-size:13px;font-weight:800;margin-bottom:8px">➕ 매수 종목 직접 기록</div>
       <div class="ctrl-grid" style="margin-bottom:8px">
-        <div class="field"><label for="mName">종목명</label><input id="mName" type="text" placeholder="예: 한화엔진"></div>
-        <div class="field"><label for="mPrice">매입가 (원)</label><input id="mPrice" type="number" placeholder="예: 45000"></div>
-        <div class="field"><label for="mQty">수량 (주)</label><input id="mQty" type="number" value="10" min="1"></div>
+        <div class="field"><label for="mName">종목명</label><input id="mName" type="text" placeholder="예: 한화엔진 또는 NVDA"></div>
+        <div class="field"><label for="mPrice">매입가</label><input id="mPrice" type="number" step="any" placeholder="예: 45000 또는 135.5"></div>
+        <div class="field"><label for="mCurr">통화 / 수량</label><div style="display:flex;gap:4px"><select id="mCurr" style="width:76px"><option value="KRW">원</option><option value="USD">USD</option></select><input id="mQty" type="number" value="10" min="1"></div></div>
       </div>
       <button class="btn primary" style="width:100%" onclick="addManualPos()">포지션 저장</button>
     </div>
@@ -586,6 +586,18 @@ const APP = {
 
 const $ = s => document.querySelector(s);
 function esc(t){ const d=document.createElement('div'); d.textContent=t==null?'':t; return d.innerHTML; }
+function safeUrl(u){
+  const s = String(u || '').trim();
+  return /^https?:\/\//i.test(s) ? s : '#';
+}
+function roundKrTick(px){
+  const v = Number(px || 0);
+  if (!(v > 0)) return 0;
+  const step = v < 2000 ? 1 : v < 5000 ? 5 : v < 20000 ? 10 : v < 50000 ? 50 : v < 200000 ? 100 : v < 500000 ? 500 : 1000;
+  return Math.max(step, Math.floor(v / step) * step);
+}
+const RISK_CANCEL_RE = /(?:거래\s*정지|관리\s*종목|투자\s*(?:경고|위험)|단기\s*과열)\s*(?:지정\s*)?해제|(?:유상\s*증자|전환\s*사채|신주\s*인수권부\s*사채|물적\s*분할|감자)\s*(?:결정\s*)?철회|소송\s*승소|과징금\s*취소/i;
+const DENIAL_RE = /사실\s*무근|사실이\s*아니|부인|결정된\s*바\s*없|허위\s*사실|무혐의/i;
 function fmtWon(v){ return Math.round(v).toLocaleString('ko-KR') + '원'; }
 
 let _tt = null;
@@ -791,6 +803,7 @@ async function fetchAllLiveNews(manual){
       APP.futUsd = m.fxKrw.pct;
       if ($('#futUsd')) $('#futUsd').value = APP.futUsd;
     }
+    if (m.fxKrw && Number(m.fxKrw.px) > 0) APP.fxRate = Number(m.fxKrw.px);
     const tag = $('#futAutoTag');
     if (tag) tag.textContent = `(🟢 ${raw.updatedAt ? raw.updatedAt.slice(5,16) : '실시간'} 자동 반영)`;
     APP.futNewsHint = `GitHub 서버 자동 수신 (${raw.updatedAt || '최신'})`;
@@ -846,13 +859,12 @@ async function fetchAllLiveNews(manual){
           flowLabel: p.flowLabel || '',
           chase: p.chase || null,
           safetyChecks: Array.isArray(p.safetyChecks) ? p.safetyChecks : [],
-          pricePlan: p.pricePlan || (Number(p.px || 0) > 0 ? {
-            buyLow: Math.round(Number(p.px) * (chg >= 7 ? 0.95 : 0.985)),
-            buyHigh: Math.round(Number(p.px) * (chg >= 7 ? 0.975 : 1.005)),
-            tp1: Math.round(Number(p.px) * 1.06),
-            tp2: Math.round(Number(p.px) * 1.12),
-            sl: Math.round(Number(p.px) * 0.972)
-          } : null),
+          pricePlan: p.pricePlan || (Number(p.px || 0) > 0 ? (() => {
+            const bLow = roundKrTick(Number(p.px) * (chg >= 7 ? 0.95 : 0.985));
+            const bHigh = roundKrTick(Number(p.px) * (chg >= 7 ? 0.975 : 1.005));
+            const ref = bHigh || Number(p.px);
+            return { buyLow: bLow, buyHigh: bHigh, tp1: roundKrTick(ref * 1.06), tp2: roundKrTick(ref * 1.12), sl: roundKrTick(ref * 0.972) };
+          })() : null),
           style: styleName,
           nxt: (p.tradingVal || 0) >= 300,
           buckets: { [bucketKey]: true },
@@ -917,6 +929,7 @@ async function fetchAllLiveNews(manual){
       });
       const rawUsList = [];
       const seenUs = new Set();
+      const usPullCodes = new Set((Array.isArray(u.pullback) ? u.pullback : []).map(x => x && x.code).filter(Boolean));
       [...(Array.isArray(u.picks) ? u.picks : []), ...(Array.isArray(u.smallMid) ? u.smallMid : [])].forEach(p => {
         if (p && p.code && !seenUs.has(p.code)){ seenUs.add(p.code); rawUsList.push(p); }
       });
@@ -945,12 +958,13 @@ async function fetchAllLiveNews(manual){
           safetyChecks: Array.isArray(p.safetyChecks) ? p.safetyChecks : [],
           style: 'swing',
           nxt: false,
+          buckets: { pullback: usPullCodes.has(p.code) },
           targetText: `현재가 ${pxStr} (${chg>=0?'+':''}${chg.toFixed(2)}%) · 점수 ${sc}점`,
           tags: Array.isArray(p.posTags) && p.posTags.length ? p.posTags.slice() : ['월가 기사 포착'],
           why: (p.why || []).map(w => `<b>핵심 근거</b>: ${esc(w)}`),
           risk: isOverheated
             ? '당일 +7% 이상 급등한 과열 구간입니다. 미국 정규장 추격 매수는 피하고 눌림을 기다리세요.'
-            : '미국장은 상·하한가 제한이 없으므로 진입과 동시에 -6% 손절 기준을 꼭 지켜주세요.',
+            : '미국장은 상·하한가 제한이 없으므로 진입과 동시에 -4.5% 손절 기준을 꼭 지켜주세요.',
           pricePlan: pxNum > 0 ? {
             buyLow: +(pxNum * (isOverheated ? 0.94 : 0.98)).toFixed(2),
             buyHigh: +(pxNum * (isOverheated ? 0.97 : 1.005)).toFixed(2),
@@ -1230,7 +1244,7 @@ function renderConvictionBanner(){
       <div class="strat-card" style="padding:10px 12px;margin-bottom:10px;border-color:rgba(56,189,248,.38);background:rgba(14,165,233,.07)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap">
           <div style="font-size:12px;font-weight:900;color:#38bdf8">📊 직전 거래일(${esc(pr.date)}) 추천주 복기 성적표</div>
-          <div style="font-size:11.5px;font-weight:800;color:${avgCol}">승률 ${pr.winRate}% · 평균 ${(pr.avgRet>=0?'+':'')}${pr.avgRet}%</div>
+          <div style="font-size:11.5px;font-weight:800;color:${avgCol}">승률 ${pr.winRate}% · 평균 ${(pr.avgRet>=0?'+':'')}${pr.avgRet}%${pr.avgNetRet!=null ? ' (비용후 '+(pr.avgNetRet>=0?'+':'')+pr.avgNetRet+'%)' : ''}</div>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:6px">${pills}</div>
       </div>`);
@@ -1315,9 +1329,9 @@ function renderHero(){
   el.innerHTML = `
     <div class="hero-top">
       <div>
-        <div class="hero-badge">${d.regimeBadge}</div>
-        <div class="hero-title">${d.regimeTitle}</div>
-        <div class="hero-desc">${d.regimeDesc}</div>
+        <div class="hero-badge">${esc(d.regimeBadge)}</div>
+        <div class="hero-title">${esc(d.regimeTitle)}</div>
+        <div class="hero-desc">${esc(d.regimeDesc)}</div>
       </div>
       <div class="hero-score">
         <div class="num" style="color:${scColor}">${d.sentimentScore}</div>
@@ -1336,7 +1350,7 @@ function renderHero(){
 function isPullbackPick(p){
   const chg = typeof p.dayChg === 'number' ? p.dayChg : null;
   if (chg === null || (p.score || 0) < 60) return false;
-  if (p.isUs) return chg >= 0.0 && chg <= 4.0;
+  if (p.isUs) return !!(p.buckets && p.buckets.pullback) || (chg >= -2.0 && chg <= 3.0 && (p.score || 0) >= 60);
   return chg >= 0.0 && chg <= 4.0 && (p.tradingVal || 0) >= 300;
 }
 function isCloseBetPick(p){
@@ -1363,7 +1377,8 @@ function isNoChasePick(p){
 function renderLeadingSectors(){
   const listEl = $('#pickList');
   const secs = APP.sectorsData || [];
-  $('#pickCountHint').textContent = `오늘 주도 섹터 TOP ${secs.length} · 소액 1타 후속주 공략`;
+  const secMinTv = (secs[0] && secs[0].minTv) || 200;
+  $('#pickCountHint').textContent = `오늘 주도 섹터 TOP ${secs.length} · 기준 ${secMinTv}억↑`;
   if (!secs.length){
     listEl.innerHTML = '<div class="empty">아직 주도 섹터 데이터가 없습니다.<br>최신 <b>main.py</b> 업로드 후 <b>[🔄 실시간 갱신]</b>을 1회 눌러주세요. (장중 상승률 +1.5%↑·거래대금 200억↑ 섹터 자동 포착)</div>';
     return;
@@ -1412,7 +1427,7 @@ function renderLeadingSectors(){
 
     const newsHtml = (s.news && s.news.length)
       ? `<div class="news-links" style="margin-bottom:0">${s.news.map(n => `
-          <a class="nlink" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">
+          <a class="nlink" href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer">
             <span>📰 ${esc(n.title)}</span>
             <span class="src">${esc(n.src)} ↗</span>
           </a>`).join('')}</div>`
@@ -1458,8 +1473,11 @@ function renderPicks(){
   const pf = APP.pickFilter || 'all';
   const srcPicks = isUs ? ((APP.usData && APP.usData.picks) || []) : (APP.data.picks || []);
   const basePicks = isUs ? srcPicks : srcPicks.filter(p => {
+    const b = p.buckets || {};
     if (f === 'all') return true;
-    if (f === 'nxt') return !!p.nxt;
+    if (f === 'nxt') return !!p.nxt || !!b.nxt;
+    if (f === 'swing') return !!(b.swing || b.pullback || b.smallMid || p.style === 'swing');
+    if (f === 'short') return !!(b.closeBet || b.openBet || p.style === 'short');
     return p.style === f;
   });
 
@@ -1518,7 +1536,9 @@ function renderPicks(){
   listEl.innerHTML = picks.map((p, idx) => {
     const adjWeight = Math.round(p.plan.weight * activeScale);
     const allocAmt = Math.round(APP.seed * (adjWeight / 100));
+    const allocUsd = +(allocAmt / Math.max(1000, APP.fxRate || 1400)).toFixed(2);
     const maxLoss = Math.round(APP.seed * (APP.riskPct / 100) * Math.max(0.5, activeScale));
+    const maxLossUsd = +(maxLoss / Math.max(1000, APP.fxRate || 1400)).toFixed(2);
     const link1Url = isUs ? `https://finance.yahoo.com/quote/${encodeURIComponent(p.code)}` : `https://m.stock.naver.com/domestic/stock/${p.code}/total`;
     const link1Lbl = isUs ? '💹 야후 시세' : '💹 네이버 시세';
     const link2Url = isUs ? `https://www.google.com/finance/?q=${encodeURIComponent(p.code)}` : `https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=${encodeURIComponent(p.name)}`;
@@ -1560,7 +1580,7 @@ function renderPicks(){
 
         ${(p.safetyChecks && p.safetyChecks.length) ? `
         <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px">
-          ${p.safetyChecks.map(c => `<span style="font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:${c.ok?'rgba(34,197,94,.12)':'rgba(239,68,68,.15)'};color:${c.ok?'#86efac':'#fca5a5'};border:1px solid ${c.ok?'rgba(34,197,94,.28)':'rgba(239,68,68,.35)'}">${esc(c.text)}</span>`).join('')}
+          ${p.safetyChecks.map(c => `<span style="font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:${c.ok===true?'rgba(34,197,94,.12)':c.ok===false?'rgba(239,68,68,.15)':'rgba(148,163,184,.14)'};color:${c.ok===true?'#86efac':c.ok===false?'#fca5a5':'#cbd5e1'};border:1px solid ${c.ok===true?'rgba(34,197,94,.28)':c.ok===false?'rgba(239,68,68,.35)':'rgba(148,163,184,.3)'}">${esc(c.text)}</span>`).join('')}
         </div>` : ''}
 
         <div class="thesis-box">
@@ -1585,18 +1605,18 @@ function renderPicks(){
         <div class="plan-grid">
           <div class="pbox buy">
             <div class="k">권장 투입금 (${isUs ? '미장반영' : '선물반영'} ${adjWeight}%)</div>
-            <div class="v">${activeScale === 0 ? '관망 (0원)' : fmtWon(allocAmt)}</div>
+            <div class="v">${activeScale === 0 ? '관망 (0)' : (isUs ? '$' + allocUsd.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}) : fmtWon(allocAmt))}</div>
             <div class="r">${activeScale === 0 ? '지수 급락 → 반등 대기' : esc(p.plan.buyGuide)}</div>
           </div>
           <div class="pbox tp">
             <div class="k">🎯 목표 수익 구간</div>
             <div class="v">${esc(p.plan.tp)}</div>
-            <div class="r">1차 도달 시 50% 분할익절</div>
+            <div class="r">${(p.pricePlan && p.pricePlan.netRR) ? '비용 후 손익비 ' + p.pricePlan.netRR + '배 · 50% 익절' : '1차 도달 시 50% 분할익절'}</div>
           </div>
           <div class="pbox sl">
             <div class="k">🛑 손절 원칙</div>
             <div class="v">${esc(p.plan.sl)}</div>
-            <div class="r">허용 손실 -${fmtWon(maxLoss)}</div>
+            <div class="r">허용 손실 -${isUs ? '$' + maxLossUsd.toFixed(2) : fmtWon(maxLoss)}</div>
           </div>
         </div>
 
@@ -1633,7 +1653,7 @@ function renderNews(){
                  : n.sentiment === 'neg' ? '<span class="tag bad">경계/변동성</span>'
                  : '<span class="tag">중립/정보</span>';
     return `
-      <a class="news-item" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">
+      <a class="news-item" href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer">
         <div class="nt">${esc(n.title)}</div>
         <div class="nm">
           <span>${sBadge} ${esc(n.src)}</span>
@@ -1726,8 +1746,8 @@ function renderPositions(){
   const cards = APP.positions.map((p, i) => {
     const live = lookupPositionLive(p);
     const fmtPx = (v) => live.isUs ? `$${Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2})}` : fmtWon(v);
-    const slPx = p.price * (live.isUs ? 0.94 : 0.95);
-    const tpPx = p.price * (live.isUs ? 1.12 : 1.10);
+    const slPx = Number(p.slPx) > 0 ? Number(p.slPx) : p.price * (live.isUs ? 0.955 : 0.972);
+    const tpPx = Number(p.tpPx) > 0 ? Number(p.tpPx) : p.price * (live.isUs ? 1.08 : 1.06);
     let pnlPct = null, pnlAmt = null, statusBadge = '<span class="tag">📡 시세 대기 (다음 갱신 반영)</span>', borderColor = 'var(--accent)';
 
     if (live.curPx > 0 && p.price > 0){
@@ -1756,7 +1776,7 @@ function renderPositions(){
 
     const newsHtml = live.news.length
       ? `<div class="news-links" style="margin-top:9px;margin-bottom:8px">${live.news.map(n => `
-          <a class="nlink" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">
+          <a class="nlink" href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer">
             <span>📰 ${esc(n.title)}</span>
             <span class="src">${esc(n.src || '속보')} ↗</span>
           </a>`).join('')}</div>`
@@ -1777,8 +1797,8 @@ function renderPositions(){
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:11.5px;color:var(--dim);background:rgba(8,12,21,.5);border-radius:9px;padding:8px">
           <div>매입단가<br><b style="color:var(--text)">${fmtPx(p.price)}</b></div>
-          <div>손절(${live.isUs?'-6%':'-5%'})<br><b style="color:#f87171">${fmtPx(slPx)}</b></div>
-          <div>1차익절(${live.isUs?'+12%':'+10%'})<br><b style="color:#4ade80">${fmtPx(tpPx)}</b></div>
+          <div>손절가<br><b style="color:#f87171">${fmtPx(slPx)}</b></div>
+          <div>1차익절가<br><b style="color:#4ade80">${fmtPx(tpPx)}</b></div>
         </div>
         ${pnlAmt !== null ? `<div style="font-size:11.5px;margin-top:6px;color:${pnlAmt>=0?'#4ade80':'#f87171'};font-weight:800">평가손익: ${pnlAmt>=0?'+':''}${fmtPx(pnlAmt)} (${pnlPct>=0?'+':''}${pnlPct.toFixed(2)}%)</div>` : ''}
         ${newsHtml}
@@ -1845,10 +1865,12 @@ function updateChk(){
   }
 }
 
-function quickSavePos(name, code, unitPx, allocAmt, isUs){
-  const px = unitPx > 0 ? unitPx : (allocAmt > 0 ? allocAmt : 0);
-  const qty = (!isUs && unitPx > 0 && allocAmt > 0) ? Math.max(1, Math.floor(allocAmt / unitPx)) : 1;
-  APP.positions.unshift({ name, code, price: px, qty, isUs: !!isUs, date: new Date().toISOString().slice(0,10) });
+function quickSavePos(name, code, unitPx, allocAmt, isUs, slPx, tpPx){
+  if (!(unitPx > 0)){ toast('유효한 시세가 없어 저장할 수 없습니다'); return; }
+  const fx = Math.max(1000, APP.fxRate || 1400);
+  const budget = isUs ? (allocAmt / fx) : allocAmt;
+  const qty = budget > 0 ? Math.max(1, Math.floor(budget / unitPx)) : 1;
+  APP.positions.unshift({ name, code, price: unitPx, qty, isUs: !!isUs, slPx: Number(slPx)||0, tpPx: Number(tpPx)||0, date: new Date().toISOString().slice(0,10) });
   saveStore(); renderPositions();
   toast(`${name} (${qty}주) 포지션 추적 시작!`);
 }
@@ -1857,8 +1879,9 @@ function addManualPos(){
   const name = ($('#mName').value || '').trim();
   const price = Number($('#mPrice').value);
   const qty = Math.max(1, Math.round(Number($('#mQty').value) || 1));
+  const isUs = ($('#mCurr') && $('#mCurr').value) === 'USD';
   if (!name || !(price > 0)){ toast('종목명과 매입가를 입력해 주세요'); return; }
-  APP.positions.unshift({ name, code:'', price, qty, date: new Date().toISOString().slice(0,10) });
+  APP.positions.unshift({ name, code:'', price, qty, isUs, date: new Date().toISOString().slice(0,10) });
   $('#mName').value = ''; $('#mPrice').value = '';
   saveStore(); renderPositions();
   toast(`${name} 저장 완료!`);

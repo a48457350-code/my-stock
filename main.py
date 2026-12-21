@@ -8,6 +8,7 @@ import email.utils
 import json
 import os
 import re
+import html
 import urllib.parse
 import xml.etree.ElementTree as ET
 import requests
@@ -38,31 +39,136 @@ NEG_RULES = [
 ]
 
 FUND_RE = re.compile(r"^(?:KODEX|TIGER|RISE|PLUS|SOL|ACE|HANARO|TIME|KIWOOM|1Q|WON|KoAct|FOCUS|HK|BNK|UNICORN|VITA|TREX|ITFOLIO|DAISHIN|TRUSTON)\s|ETF|ETN", re.I)
-RISK_RE = re.compile(r"해지|해제|취소|철회|파기|무산|불발|유상증자|전환사채|(?<![A-Za-z])CB(?![A-Za-z])|오버행|적자\s*전환|거래정지|횡령|승인\s*거절|임상\s*실패", re.I)
+RISK_RE = re.compile(r"해지|취소|철회|파기|무산|불발|유상증자|전환사채|(?<![A-Za-z])(?:CB|BW)(?![A-Za-z])|오버행|적자\s*전환|거래정지(?!\s*(?:지정\s*)?해제)|횡령|승인\s*거절|임상\s*실패", re.I)
+RISK_CANCEL_RE = re.compile(
+    r"(?:거래\s*정지|관리\s*종목|투자\s*(?:경고|위험)|단기\s*과열)\s*(?:지정\s*)?해제"
+    r"|(?:유상\s*증자|전환\s*사채|신주\s*인수권부\s*사채|물적\s*분할|감자)\s*(?:결정\s*)?철회"
+    r"|소송\s*승소|과징금\s*취소",
+    re.I,
+)
+DENIAL_RE = re.compile(r"사실\s*무근|사실이\s*아니|부인|결정된\s*바\s*없|허위\s*사실|무혐의", re.I)
+UNCERTAIN_RE = re.compile(r"가능성|기대감|검토|추진|협의|추정|의혹|소문|미정|앞두고", re.I)
+REALTIME_RISK_RE = re.compile(
+    r"유상증자|전환사채|(?<![A-Za-z])(?:CB|BW)(?![A-Za-z])|오버행|급락|폭락|악재|(?:영업|당기순)?적자(?!\s*(?:탈출|축소|벗어나))",
+    re.I,
+)
+OVERHANG_RE = re.compile(
+    r"유상\s*증자|전환\s*사채|영구\s*전환\s*사채|신주\s*인수권|관리\s*종목|오버행|자사주\s*처분|(?<![A-Za-z])(?:CB|BW)(?![A-Za-z])",
+    re.I,
+)
+KR_BUY_COST = 0.00015
+KR_SELL_COST = 0.00215
+KR_ROUND_TRIP_COST = KR_BUY_COST + KR_SELL_COST
+US_BUY_COST = 0.0005
+US_SELL_COST = 0.0005
+FX_EMERGENCY_LEVEL = 1500.0
+FX_DAILY_SPIKE_PCT = 0.8
 
+SHORT_KR_AFFILIATES = {
+    "LG": re.compile(r"^(?:전자|에너지\s*솔루션|화학|이노텍|생활건강|디스플레이|유플러스|헬로비전|CNS\b)", re.I),
+    "SK": re.compile(r"^(?:하이닉스|이노베이션|텔레콤|스퀘어|바이오|가스|네트웍스|케미칼|리츠|디스커버리|C\s*&\s*C)", re.I),
+    "KT": re.compile(r"^(?:&\s*G\b|스카이라이프|클라우드|알파|텔레캅|is\b|cs\b)", re.I),
+}
+KR_INTRADAY_CUM_SHARE = [
+    (9 * 60 + 30, 0.22),
+    (10 * 60 + 30, 0.42),
+    (12 * 60, 0.59),
+    (14 * 60, 0.75),
+    (15 * 60, 0.87),
+    (15 * 60 + 30, 1.00),
+]
+
+def clean_news_text(text):
+    t = html.unescape(str(text or ""))
+    t = re.sub(r"<[^>]*>", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+def round_kr_tick(price, mode="floor"):
+    px = float(price or 0.0)
+    if px <= 0:
+        return 0
+    if px < 2000: step = 1
+    elif px < 5000: step = 5
+    elif px < 20000: step = 10
+    elif px < 50000: step = 50
+    elif px < 200000: step = 100
+    elif px < 500000: step = 500
+    else: step = 1000
+    q = px / step
+    if mode == "ceil": ticks = int(-(-q // 1))
+    elif mode == "round": ticks = int(q + 0.5)
+    else: ticks = int(q // 1)
+    return max(step, ticks * step)
+
+def build_kr_price_plan(px, day_chg):
+    px = float(px or 0.0)
+    if px <= 0: return None
+    buy_low = round_kr_tick(px * (0.95 if day_chg >= 7.0 else 0.985), "floor")
+    buy_high = round_kr_tick(px * (0.975 if day_chg >= 7.0 else 1.005), "floor")
+    entry_ref = buy_high if buy_high > 0 else px
+    tp1 = round_kr_tick(entry_ref * 1.06, "floor")
+    tp2 = round_kr_tick(entry_ref * 1.12, "floor")
+    sl = round_kr_tick(entry_ref * 0.972, "floor")
+    outlay = entry_ref * (1.0 + KR_BUY_COST)
+    net_reward = tp1 * (1.0 - KR_SELL_COST) - outlay
+    net_risk = outlay - sl * (1.0 - KR_SELL_COST)
+    return {
+        "buyLow": buy_low, "buyHigh": buy_high, "tp1": tp1, "tp2": tp2, "sl": sl,
+        "netRR": round(net_reward / net_risk, 2) if net_risk > 0 else 0.0,
+        "netTp1Pct": round(net_reward / outlay * 100.0, 2) if outlay > 0 else 0.0,
+    }
+
+def build_us_price_plan(px, day_chg):
+    px = float(px or 0.0)
+    if px <= 0: return None
+    buy_low = round(px * (0.94 if day_chg >= 7.0 else 0.98), 2)
+    buy_high = round(px * (0.97 if day_chg >= 7.0 else 1.005), 2)
+    entry_ref = buy_high if buy_high > 0 else px
+    tp1 = round(entry_ref * 1.08, 2)
+    tp2 = round(entry_ref * 1.14, 2)
+    sl = round(entry_ref * 0.955, 2)
+    outlay = entry_ref * (1.0 + US_BUY_COST)
+    net_reward = tp1 * (1.0 - US_SELL_COST) - outlay
+    net_risk = outlay - sl * (1.0 - US_SELL_COST)
+    return {
+        "buyLow": buy_low, "buyHigh": buy_high, "tp1": tp1, "tp2": tp2, "sl": sl,
+        "netRR": round(net_reward / net_risk, 2) if net_risk > 0 else 0.0,
+        "netTp1Pct": round(net_reward / outlay * 100.0, 2) if outlay > 0 else 0.0,
+    }
 
 def kr_subject(name, title):
-    if name not in title:
+    norm_name = html.unescape(str(name or "")).strip()
+    norm_title = clean_news_text(title)
+    if not norm_name or not norm_title:
         return False
-    if name.endswith("증권") and (
-        re.search(re.escape(name) + r'\s*["\'“‘]', title)
-        or re.search(r"[-–—]\s*" + re.escape(name) + r"\s*$", title)
+    if norm_name.upper() in SHORT_KR_AFFILIATES:
+        aff_re = SHORT_KR_AFFILIATES[norm_name.upper()]
+        for m in re.finditer(r"(?<![A-Za-z0-9&])" + re.escape(norm_name) + r"(?![A-Za-z0-9&])", norm_title, re.I):
+            tail = norm_title[m.end():].lstrip()
+            if tail.startswith("&") or aff_re.match(tail):
+                continue
+            return True
+        return False
+    if norm_name not in norm_title:
+        return False
+    if norm_name.endswith("증권") and (
+        re.search(re.escape(norm_name) + r"\s*[\"\'\u201c\u2018]", norm_title)
+        or re.search(r"[-\u2013\u2014]\s*" + re.escape(norm_name) + r"\s*$", norm_title)
     ):
         return False
-    return bool(re.search(r"(?<![가-힣a-zA-Z0-9])" + re.escape(name) + r"(?:은|는|이|가|의|도|를|을|에|와|과|에서|으로|로)?(?![가-힣a-zA-Z0-9])", title))
-
+    return bool(re.search(r"(?<![가-힣a-zA-Z0-9&])" + re.escape(norm_name) + r"(?:은|는|이|가|의|도|를|을|에|와|과|에서|으로|로)?(?![가-힣a-zA-Z0-9&])", norm_title))
 
 def us_subject(aliases, title):
+    norm_title = clean_news_text(title)
     for al in aliases:
         flags = 0 if (al.isascii() and len(al) <= 5) else re.I
-        for m in re.finditer(r"(?<!\w)" + re.escape(al) + r"(?!\w)", title, flags):
-            if re.search(r"\b(?:by|at|from)\s+$", title[:m.start()], re.I) and re.search(r"target|upgrade|downgrade|rating", title, re.I):
+        for m in re.finditer(r"(?<!\w)" + re.escape(al) + r"(?!\w)", norm_title, flags):
+            if re.search(r"\b(?:by|at|from)\s+$", norm_title[:m.start()], re.I) and re.search(r"target|upgrade|downgrade|rating", norm_title, re.I):
                 continue
-            if re.match(r"\s+(?:raises|cuts|upgrades|downgrades|initiates)\b", title[m.end():], re.I):
+            if re.match(r"\s+(?:raises|cuts|upgrades|downgrades|initiates)\b", norm_title[m.end():], re.I):
                 continue
             return True
     return False
-
 
 def to_num(v):
     try:
@@ -185,6 +291,95 @@ def check_market_events(today):
         "warns": warns,
     }
 
+
+CACHE_FILE = "daily_cache.json"
+
+
+def parse_pub_kst(pub_str, now_kst):
+    """RSS pubDate를 KST 시각 문자열(MM/DD HH:MM), 타임스탬프, 최근 2시간 이내 여부로 변환."""
+    try:
+        dt = email.utils.parsedate_to_datetime(pub_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        dt_kst = dt.astimezone(KST)
+        age_min = (now_kst - dt_kst).total_seconds() / 60.0
+        return dt_kst.strftime("%m/%d %H:%M"), dt_kst.timestamp(), (0 <= age_min <= 120)
+    except Exception:
+        return (pub_str or "")[:16], 0.0, False
+
+
+def fetch_stock_realtime_news(code, name, now_kst):
+    """추천 종목 전용 최신 기사(네이버 종목뉴스 + Google News 24h) 및 최근 14일 유증/CB 오버행 이력 조회."""
+    out = []
+    overhang_hits = []
+    seen_t = set()
+    checked = False
+    cutoff_ts = (now_kst - datetime.timedelta(days=14)).timestamp()
+    try:
+        nj = fetch_json(f"https://m.stock.naver.com/api/news/stock/{code}?pageSize=10&page=1", timeout=5)
+        if isinstance(nj, list):
+            checked = True
+            for grp in nj:
+                for it in (grp.get("items") or []):
+                    title = clean_news_text(it.get("title") or "")
+                    if not title or title in seen_t:
+                        continue
+                    if re.search(r"장중수급포착|로보뉴스|체결강도\s*강세", title):
+                        continue
+                    oid = str(it.get("officeId") or "")
+                    aid = str(it.get("articleId") or "")
+                    link = f"https://n.news.naver.com/mnews/article/{oid}/{aid}" if (oid and aid) else "#"
+                    dt_raw = str(it.get("datetime") or "")
+                    pub_lbl, pub_ts, is_fresh = dt_raw, 0.0, False
+                    if len(dt_raw) >= 12 and dt_raw[:12].isdigit():
+                        try:
+                            dt_kst = datetime.datetime.strptime(dt_raw[:12], "%Y%m%d%H%M").replace(tzinfo=KST)
+                            age_min = (now_kst - dt_kst).total_seconds() / 60.0
+                            pub_lbl = dt_kst.strftime("%m/%d %H:%M")
+                            pub_ts = dt_kst.timestamp()
+                            is_fresh = (0 <= age_min <= 120)
+                        except Exception:
+                            pass
+                    if (
+                        OVERHANG_RE.search(title)
+                        and not RISK_CANCEL_RE.search(title)
+                        and not DENIAL_RE.search(title)
+                        and (pub_ts == 0.0 or pub_ts >= cutoff_ts)
+                    ):
+                        overhang_hits.append(title)
+                    seen_t.add(title)
+                    out.append({"src": "🆕네이버속보" if is_fresh else "네이버종목", "title": title, "url": link, "date": pub_lbl, "pubTs": pub_ts, "isFresh": is_fresh})
+    except Exception:
+        pass
+    try:
+        q_str = f'"{name}" (주가 OR 특징주 OR 수주 OR 공시 OR 실적 OR 리포트 OR 전환사채 OR 유상증자) when:1d'
+        url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(q_str) + "&hl=ko&gl=KR&ceid=KR:ko"
+        r = requests.get(url, headers=HEADERS, timeout=5)
+        if r.ok:
+            checked = True
+            root = ET.fromstring(r.content)
+            for it in root.findall(".//item")[:5]:
+                title = re.sub(r"\s+-\s+[^-]+$", "", clean_news_text(it.findtext("title") or "")).strip()
+                link = (it.findtext("link") or "#").strip()
+                raw_pub = (it.findtext("pubDate") or "").strip()
+                if not title or not kr_subject(name, title) or title in seen_t:
+                    continue
+                if re.search(r"장중수급포착|로보뉴스|체결강도\s*강세", title):
+                    continue
+                pub_lbl, pub_ts, is_fresh = parse_pub_kst(raw_pub, now_kst)
+                if (
+                    OVERHANG_RE.search(title)
+                    and not RISK_CANCEL_RE.search(title)
+                    and not DENIAL_RE.search(title)
+                    and (pub_ts == 0.0 or pub_ts >= cutoff_ts)
+                ):
+                    overhang_hits.append(title)
+                seen_t.add(title)
+                out.append({"src": "🆕실시간" if is_fresh else "종목뉴스", "title": title, "url": link, "date": pub_lbl, "pubTs": pub_ts, "isFresh": is_fresh})
+    except Exception:
+        pass
+    out.sort(key=lambda item: float(item.get("pubTs") or 0.0), reverse=True)
+    return {"news": out[:6], "overhang": overhang_hits[:2], "checked": checked}
 
 CACHE_FILE = "daily_cache.json"
 
@@ -388,7 +583,7 @@ def collect_universe_300():
         for idx, st in enumerate((j or {}).get("stocks", [])):
             code = str(st.get("itemCode") or "").strip()
             name = str(st.get("stockName") or "").strip()
-            if not re.fullmatch(r"\d{6}", code) or code in seen:
+            if not re.fullmatch(r"[0-9A-Z]{6}", code) or code in seen:
                 continue
             if re.search(r"(우$|우B$|스팩|SPAC|ETF|ETN|리츠)", name) or FUND_RE.search(name):
                 continue
@@ -621,22 +816,24 @@ US_SMALL_MID_TICKERS = {x[0] for x in US_SMALL_MID_EXTRA} | {
 }
 US_UNIVERSE = US_UNIVERSE + [x for x in US_SMALL_MID_EXTRA if x[0] not in {u[0] for u in US_UNIVERSE}]
 
+US_NEG_CONTEXT_RE = re.compile(
+    r"\b(?:loses?|lost|cancels?|canceled|cancelled|terminates?|scraps?|halts?|delays?|denied|rejected|misses?|cuts?|lowers?)\b",
+    re.I,
+)
 US_POS_RULES = [
     (r"price target (?:raised|hiked|lifted|boosted)|raises (?:price )?target|PT raised|목표가\s*상향|목표주가\s*상향", 32, "월가 목표가 상향"),
     (r"upgrade[sd]? to (?:buy|outperform|overweight)|top pick|strong buy|initiates.*buy|투자의견\s*상향|최선호주|매수\s*의견", 24, "월가 매수·상향"),
     (r"earnings beat|beats? (?:estimates|expectations|q[1-4])|raises? guidance|record revenue|어닝\s*서프라이즈|실적\s*호조|최대\s*실적", 25, "실적 서프라이즈"),
-    (r"contract|partnership|deal|buyback|ai demand|ai chip|data center|수주|공급계약|자사주", 20, "AI·수주·환원"),
-
+    (r"\b(?:buyback|ai demand|ai chip|data center)\b|수주|공급계약|자사주", 20, "AI·수주·환원"),
 ]
 US_SM_POS_RULES = US_POS_RULES + [
-    (r"FDA|approval|launch|awarded|order|expansion|breakthrough|특허|승인|임상|출시", 20, "신규계약·기술호재"),
-    (r"surges?|rallies|soars?|jumps?|breakout|급등|강세|특징주|폭등", 14, "미장 급등·주목"),
+    (r"\b(?:FDA|approval|launch|awarded|order|expansion|breakthrough)\b|특허|승인|임상|출시", 20, "신규계약·기술호재"),
+    (r"\b(?:surges?|rallies|soars?|jumps?|breakout)\b|급등|강세|특징주|폭등", 14, "미장 급등·주목"),
 ]
 US_NEG_RULES = [
-    (r"downgrade[sd]?|cut[s]? price target|underweight|sell rating|목표가\s*하향|투자의견\s*하향", -25, "월가 하향 주의"),
-    (r"earnings miss|misses estimates|cuts? guidance|lawsuit|probe|recall|tariff hit|어닝\s*쇼크|실적\s*부진|급락|폭락", -28, "악재·변동성 주의"),
+    (r"\b(?:downgrade[sd]?|underweight|sell rating)\b|cut[s]? (?:\w+\s+){0,2}price target|목표가\s*하향|투자의견\s*하향", -25, "월가 하향 주의"),
+    (r"\b(?:earnings miss|misses? (?:earnings|estimates|expectations|revenue|sales|eps|forecasts?|targets?)|cuts? (?:\w+\s+){0,2}guidance|lowers? (?:\w+\s+){0,2}guidance|lawsuit|probe|recall|tariff hit)\b|어닝\s*쇼크|실적\s*부진|급락|폭락", -28, "악재·변동성 주의"),
 ]
-
 
 def fetch_us_news():
     feeds = [
@@ -656,17 +853,19 @@ def fetch_us_news():
                 continue
             root = ET.fromstring(r.content)
             for it in root.findall(".//item")[:30]:
-                raw_t = (it.findtext("title") or "").strip()
-                title = re.sub(r"\s+-\s+[^-]+$", "", raw_t).strip()
+                title = re.sub(r"\s+-\s+[^-]+$", "", clean_news_text(it.findtext("title") or "")).strip()
                 link = (it.findtext("link") or "#").strip()
-                pub = (it.findtext("pubDate") or "")[:16]
+                raw_pub = (it.findtext("pubDate") or "").strip()
+                pub, pub_ts, is_fresh = parse_pub_kst(raw_pub, datetime.datetime.now(KST))
                 if not title or title in seen:
                     continue
                 seen.add(title)
-                pos_s = sum(pts for pat, pts, _ in US_POS_RULES if re.search(pat, title, re.IGNORECASE))
+                has_neg_ctx = bool(US_NEG_CONTEXT_RE.search(title))
+                pos_s = 0 if has_neg_ctx else sum(pts for pat, pts, _ in US_POS_RULES if re.search(pat, title, re.IGNORECASE))
                 neg_s = sum(pts for pat, pts, _ in US_NEG_RULES if re.search(pat, title, re.IGNORECASE))
                 items.append({
                     "src": src, "title": title, "url": link, "date": pub,
+                    "pubTs": pub_ts, "isFresh": is_fresh,
                     "pos": pos_s, "neg": neg_s, "net": pos_s + neg_s
                 })
         except Exception:
@@ -792,8 +991,9 @@ def build_us_section(now_kst, cached_us_news=None):
         chg = q["pct"]
         # 주가 $60 이하 소액 매수 가능 종목은 중소형주/저가주 태그 보강
         cap_type = "중소형주" if (item["capType"] == "중소형주" or (0 < px <= 60)) else "대형주"
-        sl_px = round(px * 0.94, 2) if px > 0 else 0
-        tp_px = round(px * 1.12, 2) if px > 0 else 0
+        price_plan_u = build_us_price_plan(px, chg)
+        sl_px = price_plan_u["sl"] if price_plan_u else 0
+        tp_px = price_plan_u["tp1"] if price_plan_u else 0
         matched = item["matched"]
         pos_tags = item["posTags"]
         neg_tags = item["negTags"]
@@ -809,8 +1009,10 @@ def build_us_section(now_kst, cached_us_news=None):
         if offering_hits:
             sc_u = max(10, sc_u - 18)
             us_checks.append({"ok": False, "text": "🚨 오퍼링·희석 주의"})
-        else:
+        elif matched:
             us_checks.append({"ok": True, "text": "✅ 오퍼링 없음"})
+        else:
+            us_checks.append({"ok": None, "text": "⚪ 오퍼링 미확인"})
 
         if chg >= 7.0 or prev_chg_u >= 10.0 or chg3d_u >= 15.0:
             if chg >= 12.0 or prev_chg_u >= 12.0:
@@ -865,6 +1067,7 @@ def build_us_section(now_kst, cached_us_news=None):
             "safetyChecks": us_checks,
             "slPx": sl_px,
             "tpPx": tp_px,
+            "pricePlan": price_plan_u,
             "posTags": pos_tags,
             "why": why,
             "score": sc_u,
@@ -943,7 +1146,16 @@ def fetch_kr_flow_and_intraday(code, today_ymd="", today_vol=0.0):
                 prev_day = trends[prev_idx]
                 prev_vol = to_num(prev_day.get("accumulatedTradingVolume"))
                 if today_vol > 0 and prev_vol > 0:
-                    info["volRatio"] = round((today_vol / prev_vol) * 100.0)
+                    raw_ratio = (today_vol / prev_vol) * 100.0
+                    info["volRawRatio"] = round(raw_ratio)
+                    now_hm = datetime.datetime.now(KST).hour * 60 + datetime.datetime.now(KST).minute
+                    share = next((s for end_hm, s in KR_INTRADAY_CUM_SHARE if now_hm <= end_hm), 1.0)
+                    if 9 * 60 + 5 <= now_hm < 15 * 60 + 30:
+                        info["volRatio"] = round(raw_ratio / max(0.15, share))
+                        info["volMethod"] = "intraday_pace"
+                    else:
+                        info["volRatio"] = round(raw_ratio)
+                        info["volMethod"] = "full_day"
                 if len(trends) > prev_idx + 1:
                     p1 = to_num(prev_day.get("closePrice"))
                     p2 = to_num(trends[prev_idx + 1].get("closePrice"))
@@ -954,7 +1166,7 @@ def fetch_kr_flow_and_intraday(code, today_ymd="", today_vol=0.0):
     return info
 
 
-def evaluate_chase_verdict(px, day_chg, tv_eok, pos_tags, score, flow_info):
+def evaluate_chase_verdict(px, day_chg, tv_eok, pos_tags, score, flow_info, has_risk_alert=False):
     """호재 강도 + 거래대금 + 고가유지율(윗꼬리) + 외인/기관 매수세로 추격매수 가능 여부 판정."""
     strong_catalyst = any(t in pos_tags for t in ("목표가 상향", "수주·계약", "실적 성장", "증권사 매수", "외인·기관 수급"))
     high = flow_info.get("high") or 0.0
@@ -974,8 +1186,11 @@ def evaluate_chase_verdict(px, day_chg, tv_eok, pos_tags, score, flow_info):
         }
 
     prev_chg = flow_info.get("prevDayChg", 0.0)
-    # 추격 금지 조건: 거래대금 빈약, 윗꼬리 심함(-3.5%↑ 밀림), 외인·기관 동반 매도, 과열(+18%↑), 전일 폭등(+12%↑) 피로감
-    if tv_eok < 300 or wick_pct >= 3.5 or double_sell or day_chg >= 18.0 or prev_chg >= 12.0:
+    low = flow_info.get("low") or 0.0
+    wick_range_ratio = ((high - px) / (high - low)) if (high > low > 0 and high >= px) else 0.0
+    if has_risk_alert:
+        return {"level": "no", "badge": "🔴 추격 금지 (오버행·실시간 악재)", "reason": "유증·CB 오버행 또는 실시간 악재 경보 감지", "orderbookTip": "악재·오버행 해소 전까지 추격 진입 보류"}
+    if tv_eok < 300 or wick_pct >= 3.5 or wick_range_ratio > 0.65 or double_sell or day_chg >= 18.0 or prev_chg >= 12.0:
         reasons = []
         if prev_chg >= 12.0:
             reasons.append(f"전일 급등 피로감(전일 {prev_chg:+.1f}% · 차익매물 주의)")
@@ -1148,27 +1363,35 @@ def build_leading_sectors(universe, news_list, is_premarket=False, min_tv=200):
     sectors_raw.sort(key=lambda x: x["heatScore"], reverse=True)
     top_sectors = sectors_raw[:4]
 
-    # TOP 4 주도 섹터의 대장주 + 후속주에만 네이버 고가유지율(윗꼬리) & 외인/기관 수급 보강
+    now_ymd = datetime.datetime.now(KST).strftime("%Y%m%d")
+    targets = []
+    for sec in top_sectors:
+        sec["minTv"] = min_tv
+        targets.append(sec["leader"])
+        targets.extend(sec["followers"])
+    fl_map = {}
+    if targets:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(fetch_kr_flow_and_intraday, t["code"], now_ymd, 0.0): t["code"] for t in targets}
+            for fut in concurrent.futures.as_completed(futs):
+                cd = futs[fut]
+                try: fl_map[cd] = fut.result() or {}
+                except Exception: fl_map[cd] = {}
     for sec in top_sectors:
         ld = sec["leader"]
-        ld_fl = fetch_kr_flow_and_intraday(ld["code"])
+        ld_fl = fl_map.get(ld["code"]) or {}
         ld_high = ld_fl.get("high") or 0.0
-        ld_wick = round(((ld_high - ld["px"]) / ld_high) * 100.0, 2) if (ld_high > 0 and ld_high >= ld["px"]) else 0.0
-        ld["wickPct"] = ld_wick
+        ld["wickPct"] = round(((ld_high - ld["px"]) / ld_high) * 100.0, 2) if (ld_high > 0 and ld_high >= ld["px"]) else 0.0
         ld["flowLabel"] = ld_fl.get("flowLabel", "")
-        ld["holdingHigh"] = (ld_wick <= 2.5)
-
+        ld["holdingHigh"] = (ld["wickPct"] <= 2.5)
         for fw in sec["followers"]:
-            fw_fl = fetch_kr_flow_and_intraday(fw["code"])
+            fw_fl = fl_map.get(fw["code"]) or {}
             fw_high = fw_fl.get("high") or 0.0
-            fw_wick = round(((fw_high - fw["px"]) / fw_high) * 100.0, 2) if (fw_high > 0 and fw_high >= fw["px"]) else 0.0
-            fw["wickPct"] = fw_wick
+            fw["wickPct"] = round(((fw_high - fw["px"]) / fw_high) * 100.0, 2) if (fw_high > 0 and fw_high >= fw["px"]) else 0.0
             fw["flowLabel"] = fw_fl.get("flowLabel", "")
-            fw["slPx"] = round(fw["px"] * 0.97)   # 소액 1타 후속주 칼손절 (-3%)
-            fw["tpPx"] = round(fw["px"] * 1.07)   # 키맞추기 1차 익절 (+7%)
-
+            fw["slPx"] = round_kr_tick(fw["px"] * 0.97, "floor")
+            fw["tpPx"] = round_kr_tick(fw["px"] * 1.07, "floor")
     return top_sectors
-
 
 def build_watchlist_section(universe, news_list, us_section):
     """저장소에 watchlist.txt가 있으면 한 줄에 1종목씩 읽어 전용 시세+전용 뉴스(Google RSS)를 별도 추적."""
@@ -1210,7 +1433,7 @@ def build_watchlist_section(universe, news_list, us_section):
             is_us, code, name = True, item.upper(), item.upper()
             q = fetch_yahoo_change(code)
             px, chg = q["px"], q["pct"]
-        elif re.fullmatch(r"\d{6}", item):
+        elif re.fullmatch(r"[0-9A-Z]{6}", item):
             code = item
             j = fetch_json(f"https://m.stock.naver.com/api/stock/{code}/basic") or {}
             name = str(j.get("stockName") or code)
@@ -1220,7 +1443,7 @@ def build_watchlist_section(universe, news_list, us_section):
         # 전용 뉴스: 기존 뉴스 매칭 + 종목별 Google News RSS 직접 검색
         w_news, seen_t = [], set()
         for n in news_list:
-            if name in n["title"] or (code and code in n["title"]):
+            if (us_subject([code, name], n["title"]) if is_us else kr_subject(name, n["title"])):
                 if n["title"] not in seen_t:
                     seen_t.add(n["title"])
                     w_news.append({"src": n["src"], "title": n["title"], "url": n["url"], "date": n["date"]})
@@ -1326,25 +1549,34 @@ def main():
         news_pts = 15
         pos_tags, neg_tags = [], []
         for n in matched:
-            if not RISK_RE.search(n["title"]):
-                for pat, p, tg in rules:
-                    if re.search(pat, n["title"]):
-                        news_pts += p
-                        if tg not in pos_tags:
-                            pos_tags.append(tg)
+            t_clean = clean_news_text(n["title"])
+            is_cancelled = bool(RISK_CANCEL_RE.search(t_clean))
+            is_denied = bool(DENIAL_RE.search(t_clean))
+            has_risk = bool(RISK_RE.search(t_clean)) and not is_cancelled and not is_denied
+            has_uncertain = bool(UNCERTAIN_RE.search(t_clean))
+            if not has_risk:
+                if not is_denied and not has_uncertain:
+                    for pat, p, tg in rules:
+                        if re.search(pat, t_clean):
+                            news_pts += p
+                            if tg not in pos_tags: pos_tags.append(tg)
             else:
-                news_pts -= 30
-                if "계약취소·악재 주의" not in neg_tags:
-                    neg_tags.append("계약취소·악재 주의")
-            for pat, p, tg in NEG_RULES:
-                if re.search(pat, n["title"]):
-                    news_pts += p
-                    if tg not in neg_tags:
-                        neg_tags.append(tg)
+                if has_uncertain:
+                    news_pts -= 15
+                    if "미확정 위험 주의" not in neg_tags: neg_tags.append("미확정 위험 주의")
+                else:
+                    news_pts -= 30
+                    if "계약취소·악재 주의" not in neg_tags: neg_tags.append("계약취소·악재 주의")
+            if not is_cancelled and not is_denied:
+                neg_hit_pts = 0
+                for pat, p, tg in NEG_RULES:
+                    if re.search(pat, t_clean):
+                        neg_hit_pts = max(neg_hit_pts, abs(p))
+                        if tg not in neg_tags: neg_tags.append(tg)
+                if neg_hit_pts:
+                    news_pts -= (neg_hit_pts // 2 if has_uncertain else neg_hit_pts)
             news_pts += 3
-
         if is_sm:
-            # 중소형주는 (1) 호재/특징주 기사 매칭 OR (2) 기사 누락 시에도 실수급(거래대금 150억↑ + 당일 +2~15% 강세) 포착!
             if matched and (pos_tags or news_pts >= 20):
                 if not pos_tags:
                     pos_tags.append("중소형 뉴스 포착")
@@ -1355,12 +1587,9 @@ def main():
             else:
                 continue
         else:
-            # 대형주는 팩트 호재 태그가 1개 이상 있어야 통과
             if not matched or not pos_tags or news_pts < 28:
                 continue
-
         news_pts = min(50, news_pts)
-        # 중소형주는 거래대금 200억만 넘어도 대형주 1000억급 탄력 + 당일 상승 탄력(+3~18%) 가점
         tv_bonus = min(16, tv_eok / (30.0 if is_sm else 100.0))
         mom_bonus = min(14, max(0.0, st["dayChg"]) * 1.2) if (is_sm and 3.0 <= st["dayChg"] <= 20.0) else 0.0
         candidates.append({
@@ -1418,16 +1647,14 @@ def main():
 
         # 전일 급등 피로감 강력 감점 (어제 +10~15%↑ 이미 뛴 '어제 테마' 횡보·설거지 방지!)
         fatigue_pen = -25 if prev_chg >= 15.0 else (-16 if prev_chg >= 10.0 else (-8 if prev_chg >= 7.0 else 0))
-        # 당일 거래량 폭발력 가점/급감 감점 (전일비 300%↑ 폭발 가점, 10시 이후 65% 미만 급감 감점)
-        vol_pts = 12 if vol_ratio >= 300 else (6 if vol_ratio >= 150 else (-12 if (not is_premarket and hm >= 10 * 60 and 0 < vol_ratio < 65) else 0))
-
+        vol_pts = 12 if vol_ratio >= 300 else (6 if vol_ratio >= 150 else (-12 if (not is_premarket and hm >= 9 * 60 + 30 and 0 < vol_ratio < 65) else 0))
         total_pts = max(10, min(99, round(news_pts + tv_pts + flow_pts + struct_pts + vol_pts + fatigue_pen)))
         if total_pts < (55 if is_sm else 60):
             continue
-
-        cv = evaluate_chase_verdict(px, st["dayChg"], tv_eok, pos_tags, total_pts, fl)
-        sl_px = round(px * 0.95)
-        tp_px = round(px * 1.10)
+        price_plan = build_kr_price_plan(px, st["dayChg"])
+        cv = evaluate_chase_verdict(px, st["dayChg"], tv_eok, pos_tags, total_pts, fl, has_risk_alert=bool(neg_tags))
+        sl_px = price_plan["sl"] if price_plan else round_kr_tick(px * 0.972, "floor")
+        tp_px = price_plan["tp1"] if price_plan else round_kr_tick(px * 1.06, "floor")
         fl_txt = fl.get("flowLabel") or "수급 중립"
         vol_txt = f" · 🔥거래량 {vol_ratio:,}%" if vol_ratio >= 300 else (f" · 거래량 {vol_ratio:,}%" if vol_ratio > 0 else "")
         headline_txt = matched[0]["title"] if matched else f"당일 중소형 수급 급증 포착 (거래대금 {tv_eok:,}억 · {st['dayChg']:+.2f}%)"
@@ -1447,12 +1674,10 @@ def main():
             why.append(f"⚠️ 전일 급등 피로감(전일 {prev_chg:+.1f}%) — 당일 차익매물·횡보 주의")
         if neg_tags:
             why.append(f"⚠️ 주의 키워드 동반({', '.join(neg_tags[:2])}) — 눌림 분할 필수")
-
         scored.append({
             "code": st["code"], "name": nm, "market": st["market"], "capType": st.get("capType", "대형주"),
             "px": px, "dayChg": st["dayChg"], "slPx": sl_px, "tpPx": tp_px,
-            "ev": round((total_pts - 50) / 10.0, 1), "winRate": min(95, total_pts),
-            "rs60": round(st["dayChg"], 1), "tradingVal": tv_eok,
+            "pricePlan": price_plan, "tradingVal": tv_eok,
             "posTags": pos_tags, "why": why, "score": total_pts,
             "flowLabel": fl.get("flowLabel", ""), "prevDayChg": prev_chg, "volRatio": vol_ratio, "chase": cv,
             "news": [{"src": n["src"], "title": n["title"], "url": n["url"], "date": n["date"]} for n in matched[:3]],
@@ -1503,84 +1728,69 @@ def main():
         # (B) 종목 전용 최신 기사 병합 (네이버 종목뉴스 + Google News 최신순 + 유증/CB 오버행 자동 지뢰탐지!)
         rt_pack = rt_news_map.get(code) or {}
         rt_list = rt_pack.get("news", []) if isinstance(rt_pack, dict) else []
+        rt_checked = bool(rt_pack.get("checked")) if isinstance(rt_pack, dict) else False
         overhang_hits = rt_pack.get("overhang", []) if isinstance(rt_pack, dict) else []
+        fresh_risk_hits = []
         if overhang_hits:
             x["score"] = max(10, x["score"] - 15)
             x["why"].insert(1, f"🚨 유증·CB 오버행 이력 주의: {overhang_hits[0]}")
         if rt_list:
-            combined = []
-            seen_t = set()
+            combined, seen_t = [], set()
             for n in (rt_list + x.get("news", [])):
-                t = (n.get("title") or "").strip()
+                t = clean_news_text(n.get("title") or "")
                 if not t or t in seen_t:
                     continue
                 seen_t.add(t)
-                combined.append(n)
+                combined.append({**n, "title": t})
             combined.sort(key=lambda item: float(item.get("pubTs") or 0.0), reverse=True)
             x["news"] = [{"src": n["src"], "title": n["title"], "url": n["url"], "date": n["date"]} for n in combined[:4]]
             fresh_hits = [n for n in combined if n.get("isFresh")]
             if fresh_hits:
                 top_f = fresh_hits[0]
                 x["why"].insert(1, f"🆕 최근 속보({top_f['date']}): {top_f['title']}")
-                # 방금 뜬 속보에 유상증자·전환사채·급락 등 신규 악재가 있으면 즉시 감점 & 경고!
-                if re.search(r"유상증자|전환사채|CB|오버행|급락|폭락|적자|악재", top_f["title"]):
+                if REALTIME_RISK_RE.search(top_f["title"]) and not RISK_CANCEL_RE.search(top_f["title"]) and not DENIAL_RE.search(top_f["title"]):
+                    fresh_risk_hits.append(top_f["title"])
                     x["score"] = max(10, x["score"] - 20)
                     x["why"].insert(1, f"🚨 실시간 악재/물량 주의: {top_f['title']}")
-
-        # (C) 확신도 강화: 지뢰 사전 검증 배지(safetyChecks) + 구체적 가격 플랜(pricePlan)
+        x["hasRiskAlert"] = bool(overhang_hits or fresh_risk_hits)
+        if x["hasRiskAlert"]:
+            x["chase"] = evaluate_chase_verdict(
+                x["px"], x["dayChg"], x["tradingVal"], x["posTags"], x["score"],
+                {"high": 0.0, "low": 0.0, "foreignNet": 0, "instNet": 0, "flowLabel": x.get("flowLabel", ""), "prevDayChg": x.get("prevDayChg", 0.0)},
+                has_risk_alert=True,
+            )
         checks = []
-        if overhang_hits:
-            checks.append({"ok": False, "text": "🚨 유증·CB 오버행 주의"})
-        else:
-            checks.append({"ok": True, "text": "✅ 오버행 없음"})
+        if overhang_hits: checks.append({"ok": False, "text": "🚨 유증·CB 오버행 주의"})
+        elif rt_checked: checks.append({"ok": True, "text": "✅ 오버행 없음"})
+        else: checks.append({"ok": None, "text": "⚪ 오버행 미조회"})
         prev_c = float(x.get("prevDayChg", 0) or 0)
         day_c = float(x.get("dayChg", 0) or 0)
-        if prev_c >= 10.0 or day_c >= 7.0:
-            checks.append({"ok": False, "text": f"⚠️ 급등피로 (전일 {prev_c:+.1f}%/당일 {day_c:+.1f}%)"})
-        else:
-            checks.append({"ok": True, "text": "✅ 급등피로 없음"})
+        checks.append({"ok": False, "text": f"⚠️ 급등피로 (전일 {prev_c:+.1f}%/당일 {day_c:+.1f}%)"} if (prev_c >= 10.0 or day_c >= 7.0) else {"ok": True, "text": "✅ 급등피로 없음"})
         tv_val = int(x.get("tradingVal", 0) or 0)
-        if tv_val >= 100:
-            checks.append({"ok": True, "text": f"✅ 거래대금 {tv_val:,}억"})
-        else:
-            checks.append({"ok": False, "text": f"⚠️ 거래대금 얇음 ({tv_val:,}억)"})
+        checks.append({"ok": True, "text": f"✅ 거래대금 {tv_val:,}억"} if tv_val >= 100 else {"ok": False, "text": f"⚠️ 거래대금 얇음 ({tv_val:,}억)"})
         fl_lbl = str(x.get("flowLabel") or "")
         if any(k in fl_lbl for k in ("쌍끌이", "순매수", "외인+", "기관+")):
             checks.append({"ok": True, "text": "✅ 외인·기관 수급"})
-        if any("계약해지" in w or "악재" in w for w in x.get("why", [])):
+        if fresh_risk_hits or any("계약해지" in w or "악재" in w for w in x.get("why", [])):
             checks.append({"ok": False, "text": "🚨 악재·해지 기사 주의"})
         x["safetyChecks"] = checks
-
         px_cur = float(x.get("px", 0) or 0)
         if px_cur > 0:
-            if day_c >= 7.0:
-                buy_lo, buy_hi = round(px_cur * 0.95), round(px_cur * 0.975)
-            else:
-                buy_lo, buy_hi = round(px_cur * 0.985), round(px_cur * 1.005)
-            x["pricePlan"] = {
-                "buyLow": buy_lo,
-                "buyHigh": buy_hi,
-                "tp1": round(px_cur * 1.06),
-                "tp2": round(px_cur * 1.12),
-                "sl": round(px_cur * 0.972),
-            }
+            pp = build_kr_price_plan(px_cur, day_c)
+            x["pricePlan"] = pp
+            if pp:
+                x["slPx"] = pp["sl"]
+                x["tpPx"] = pp["tp1"]
 
     scored.sort(key=lambda x: (x["score"], x["tradingVal"]), reverse=True)
 
-    # 3) 전략별 자동 배치 (기사·선물·만기 100% + 거래대금 300억/500억 실수급 필터 적용)
-    swing = [x for x in scored if any(t in x["posTags"] for t in ("목표가 상향", "실적 성장", "수주·계약", "증권사 매수", "주주환원"))][:8] or scored[:6]
-    pullback = sorted(
-        [x for x in scored if 0.0 <= x["dayChg"] <= 4.0 and x.get("prevDayChg", 0) < 10.0 and x["tradingVal"] >= 300 and x["score"] >= 60],
-        key=lambda x: x["score"] + min(20, x["tradingVal"] / 100.0),
-        reverse=True,
-    )[:10]
-    close_bet = sorted(
-        [x for x in scored if 1.5 <= x["dayChg"] <= 6.5 and x["tradingVal"] >= 500 and x["score"] >= 60 and ev_cal["eventScale"] > 0.75],
-        key=lambda x: x["score"] + min(25, x["tradingVal"] / 100.0),
-        reverse=True,
-    )[:8]
-    open_bet = [x for x in scored if 0.0 <= x["dayChg"] <= 5.0 and x.get("prevDayChg", 0) < 10.0 and x["tradingVal"] >= 300][:6]
-    nxt = [x for x in scored if x["tradingVal"] >= 300][:6]
+    # 3) 전략별 자동 배치 (위험·오버행 종목 제외)
+    safe_scored = [x for x in scored if not x.get("hasRiskAlert")]
+    swing = [x for x in safe_scored if any(t in x["posTags"] for t in ("목표가 상향", "실적 성장", "수주·계약", "증권사 매수", "주주환원"))][:8] or safe_scored[:6]
+    pullback = sorted([x for x in safe_scored if 0.0 <= x["dayChg"] <= 4.0 and x.get("prevDayChg", 0) < 10.0 and x["tradingVal"] >= 300 and x["score"] >= 60], key=lambda x: x["score"] + min(20, x["tradingVal"] / 100.0), reverse=True)[:10]
+    close_bet = sorted([x for x in safe_scored if 1.5 <= x["dayChg"] <= 6.5 and x["tradingVal"] >= 500 and x["score"] >= 60 and ev_cal["eventScale"] > 0.75], key=lambda x: x["score"] + min(25, x["tradingVal"] / 100.0), reverse=True)[:8]
+    open_bet = [x for x in safe_scored if 0.0 <= x["dayChg"] <= 5.0 and x.get("prevDayChg", 0) < 10.0 and x["tradingVal"] >= 300][:6]
+    nxt = [x for x in safe_scored if x["tradingVal"] >= 300][:6]
     small_mid = [x for x in scored if x.get("capType") == "중소형주"][:15]
 
     us_section, merged_us_news = build_us_section(now_kst, daily_cache.get("us_news", []))
@@ -1594,47 +1804,51 @@ def main():
         pick_history = {}
     today_hist = pick_history.get(today_str, [])
     existing_codes = {it["code"] for it in today_hist if isinstance(it, dict) and it.get("code")}
-    for cand in scored[:6]:
-        if cand["code"] not in existing_codes and cand.get("px", 0) > 0:
-            today_hist.append({
-                "code": cand["code"],
-                "name": cand["name"],
-                "entryPx": round(float(cand["px"])),
-                "score": int(cand["score"]),
-                "tag": (cand.get("posTags") or ["뉴스 포착"])[0],
-            })
-            existing_codes.add(cand["code"])
-    if today_hist:
-        pick_history[today_str] = today_hist[:6]
-    # 최근 5거래일만 유지
+    if hm >= 9 * 60:
+        for cand in safe_scored[:6]:
+            if cand["code"] not in existing_codes and cand.get("px", 0) > 0:
+                today_hist.append({"code": cand["code"], "name": cand["name"], "entryPx": round(float(cand["px"])), "score": int(cand["score"]), "tag": (cand.get("posTags") or ["뉴스 포착"])[0]})
+                existing_codes.add(cand["code"])
+        if today_hist:
+            pick_history[today_str] = today_hist[:6]
     keep_dates = sorted(pick_history.keys())[-5:]
     pick_history = {d: pick_history[d] for d in keep_dates}
-
     prev_dates = [d for d in sorted(pick_history.keys()) if d < today_str]
     prev_day_report = None
     if prev_dates:
         pdate = prev_dates[-1]
-        pitems = []
-        for it in pick_history.get(pdate, []):
+        prev_entries = pick_history.get(pdate, [])
+        missing_codes = [it["code"] for it in prev_entries if it.get("code") and it["code"] not in kr_prices]
+        fallback_px = {}
+        if missing_codes:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+                futs = {ex.submit(fetch_json, f"https://m.stock.naver.com/api/stock/{cd}/basic", 5): cd for cd in missing_codes}
+                for fut in concurrent.futures.as_completed(futs):
+                    cd = futs[fut]
+                    try:
+                        px_v = to_num((fut.result() or {}).get("closePrice"))
+                        if px_v > 0: fallback_px[cd] = px_v
+                    except Exception: pass
+        pitems, missing_cnt = [], 0
+        for it in prev_entries:
             cur_info = kr_prices.get(it["code"])
-            cur_px = float(cur_info["px"]) if cur_info and cur_info.get("px") else 0.0
+            cur_px = float(cur_info["px"]) if cur_info and cur_info.get("px") else float(fallback_px.get(it["code"], 0.0))
             ent_px = float(it.get("entryPx") or 0.0)
             ret_pct = round((cur_px - ent_px) / ent_px * 100.0, 2) if (ent_px > 0 and cur_px > 0) else None
-            pitems.append({
-                "code": it["code"],
-                "name": it["name"],
-                "entryPx": round(ent_px),
-                "curPx": round(cur_px) if cur_px > 0 else 0,
-                "retPct": ret_pct,
-                "tag": it.get("tag", ""),
-            })
+            net_ret_pct = round(ret_pct - KR_ROUND_TRIP_COST * 100.0, 2) if ret_pct is not None else None
+            if ret_pct is None: missing_cnt += 1
+            pitems.append({"code": it["code"], "name": it["name"], "entryPx": round(ent_px), "curPx": round(cur_px) if cur_px > 0 else 0, "retPct": ret_pct, "netRetPct": net_ret_pct, "tag": it.get("tag", "")})
         valid_rets = [x["retPct"] for x in pitems if x["retPct"] is not None]
+        valid_net_rets = [x["netRetPct"] for x in pitems if x["netRetPct"] is not None]
         if valid_rets:
-            wins = sum(1 for r in valid_rets if r > 0)
             prev_day_report = {
                 "date": pdate,
-                "winRate": round(wins / len(valid_rets) * 100),
+                "winRate": round(sum(1 for r in valid_rets if r > 0) / len(valid_rets) * 100),
                 "avgRet": round(sum(valid_rets) / len(valid_rets), 2),
+                "netWinRate": round(sum(1 for r in valid_net_rets if r > 0) / len(valid_net_rets) * 100),
+                "avgNetRet": round(sum(valid_net_rets) / len(valid_net_rets), 2),
+                "costPct": round(KR_ROUND_TRIP_COST * 100.0, 2),
+                "missingCount": missing_cnt,
                 "items": pitems,
             }
 
@@ -1645,8 +1859,11 @@ def main():
     reg_sc = int((regime or {}).get("score") or 50)
     if fk_pct <= -1.2:
         nt_reasons.append(f"코스피200 선물 {fk_pct:+.2f}% 급락")
-    if fx_px >= 1350.0:
-        nt_reasons.append(f"원/달러 환율 {fx_px:,.1f}원 돌파 (1,350원↑ 경계)")
+    fx_pct = float((fx_krw or {}).get("pct") or 0.0)
+    if fx_px >= FX_EMERGENCY_LEVEL:
+        nt_reasons.append(f"원/달러 환율 {fx_px:,.1f}원 비상구간 돌파")
+    elif fx_pct >= FX_DAILY_SPIKE_PCT:
+        nt_reasons.append(f"원/달러 환율 당일 {fx_pct:+.2f}% 급등 (외인 수급 경계)")
     if reg_sc <= 35:
         nt_reasons.append(f"시장 심리 {reg_sc}점 극단적 위축")
     no_trade_alert = {
@@ -1676,7 +1893,7 @@ def main():
         "openBet": open_bet,
         "nxt": nxt,
         "smallMid": small_mid,
-        "rankedTable": [{"code": x["code"], "name": x["name"], "market": x["market"], "px": x["px"], "dayChg": x["dayChg"], "rs60": x["score"], "ev": x["ev"]} for x in scored[:40]],
+        "rankedTable": [{"code": x["code"], "name": x["name"], "market": x["market"], "px": x["px"], "dayChg": x["dayChg"], "score": x["score"], "netRR": (x.get("pricePlan") or {}).get("netRR")} for x in scored[:40]],
         "news": [{"src": n["src"], "title": n["title"], "url": n["url"], "date": n["date"]} for n in news_list[:80]],
     }
 
